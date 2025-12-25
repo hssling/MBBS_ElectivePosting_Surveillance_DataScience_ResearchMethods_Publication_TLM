@@ -1,0 +1,26 @@
+District,Disease,Case Count
+Central,Chikungunya,7
+Central,Cholera,8
+Central,Dengue,16
+Central,Malaria,6
+Central,Typhoid,7
+East District,Chikungunya,12
+East District,Cholera,14
+East District,Dengue,11
+East District,Malaria,5
+East District,Typhoid,8
+North District,Chikungunya,3
+North District,Cholera,10
+North District,Dengue,14
+North District,Malaria,3
+North District,Typhoid,6
+South District,Chikungunya,9
+South District,Cholera,7
+South District,Dengue,9
+South District,Malaria,7
+South District,Typhoid,7
+West District,Chikungunya,7
+West District,Cholera,7
+West District,Dengue,12
+West District,Malaria,3
+West District,Typhoid,2

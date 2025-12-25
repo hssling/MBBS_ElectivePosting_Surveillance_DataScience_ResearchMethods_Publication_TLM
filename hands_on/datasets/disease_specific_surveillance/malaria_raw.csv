@@ -1,0 +1,261 @@
+case_id,district,reporting_unit,subarea,village,age_years,sex,onset_date,report_date,travel_history_14d,rdt_result,microscopy_species,lab_confirmed,severe_malaria,treatment_given,admitted,outcome,epi_week,report_delay_days,report_month
+MAL-0001,East,CHC-1,Area-5,Village-16,19,F,30-09-2025,01-10-2025,Yes,Negative,Negative,No,No,None,No,Recovered,40,1,2025-10
+MAL-0002,North,PHC-A,Area-3,Village-10,0,M,23-10-2025,25-10-2025,No,Negative,Not done,No,No,None,No,Recovered,43,2,2025-10
+MAL-0003,East,UPHC-2,Area-5,Village-19,18,F,20-09-2025,20-09-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,38,0,2025-09
+MAL-0004,North,PHC-A,Area-1,Village-12,16,M,30-04-2025,30-04-2025,Yes,Negative,Negative,No,No,None,Yes,Referred,18,0,2025-04
+MAL-0005,West,DH-1,Area-4,Village-9,12,F,08-09-2025,12-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,4,2025-09
+MAL-0006,Central,UPHC-2,Area-1,Village-5,26,M,03-11-2025,03-11-2025,No,Negative,Negative,No,No,None,No,Recovered,45,0,2025-11
+MAL-0007,North,PHC-C,Area-4,Village-9,0,F,17-03-2025,17-03-2025,No,Negative,Negative,No,No,None,No,Recovered,12,0,2025-03
+MAL-0008,East,PHC-A,Area-4,Village-1,23,F,29-11-2025,01-12-2025,No,Negative,Negative,No,No,None,No,Recovered,49,2,2025-12
+MAL-0009,West,UPHC-2,Area-1,Village-4,32,M,06-08-2025,06-08-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,32,0,2025-08
+MAL-0010,North,CHC-1,Area-3,Village-19,45,F,29-11-2025,29-11-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,48,0,2025-11
+MAL-0011,East,PHC-B,Area-7,Village-4,26,F,18-01-2025,19-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,3,1,2025-01
+MAL-0012,North,CHC-1,Area-10,Village-12,38,M,16-06-2025,16-06-2025,No,Negative,Negative,No,No,None,No,Recovered,25,0,2025-06
+MAL-0013,Central,DH-1,Area-7,Village-3,13,M,07-08-2025,08-08-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,32,1,2025-08
+MAL-0014,East,UPHC-1,Area-8,Village-13,15,F,07-08-2025,07-08-2025,No,Negative,Negative,No,No,None,No,Recovered,32,0,2025-08
+MAL-0015,East,UPHC-1,Area-7,Village-20,43,M,31-10-2025,02-11-2025,No,Negative,Negative,No,No,None,No,Recovered,44,2,2025-11
+MAL-0016,Central,CHC-2,Area-10,Village-10,0,M,06-11-2025,07-11-2025,No,Negative,Not done,No,No,None,No,Recovered,45,1,2025-11
+MAL-0017,West,PHC-B,Area-10,Village-3,14,F,10-04-2025,10-04-2025,No,Negative,Negative,No,No,None,Yes,Recovered,15,0,2025-04
+MAL-0018,South,DH-1,Area-2,Village-1,40,F,29-11-2025,30-11-2025,No,Negative,Negative,No,No,None,No,Recovered,48,1,2025-11
+MAL-0019,West,UPHC-1,Area-5,Village-16,17,F,26-08-2025,26-08-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,35,0,2025-08
+MAL-0020,South,CHC-2,Area-10,Village-3,16,F,30-08-2025,02-09-2025,No,Negative,Negative,No,No,None,No,Referred,36,3,2025-09
+MAL-0021,East,UPHC-1,Area-9,Village-7,16,M,18-06-2025,19-06-2025,No,Negative,Not done,No,No,None,No,Recovered,25,1,2025-06
+MAL-0022,Central,PHC-C,Area-6,Village-17,22,F,06-04-2025,08-04-2025,No,Negative,Negative,No,No,None,No,Recovered,15,2,2025-04
+MAL-0023,Central,UPHC-1,Area-5,Village-11,39,M,13-07-2025,13-07-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,28,0,2025-07
+MAL-0024,Central,DH-1,Area-1,Village-18,36,M,13-02-2025,13-02-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,7,0,2025-02
+MAL-0025,East,PHC-C,Area-5,Village-18,21,F,13-03-2025,13-03-2025,No,Negative,Negative,No,No,None,No,Recovered,11,0,2025-03
+MAL-0026,Central,PHC-A,Area-6,Village-14,39,F,23-10-2025,23-10-2025,No,Negative,Negative,No,No,None,No,Recovered,43,0,2025-10
+MAL-0027,Central,UPHC-1,Area-7,Village-19,26,M,08-08-2025,11-08-2025,No,Negative,Negative,No,No,None,No,Referred,33,3,2025-08
+MAL-0028,East,UPHC-2,Area-6,Village-1,35,F,29-01-2025,29-01-2025,No,Negative,Negative,No,No,None,No,Recovered,5,0,2025-01
+MAL-0029,North,UPHC-2,Area-3,Village-5,3,F,17-12-2025,17-12-2025,No,Negative,Negative,No,No,None,No,Recovered,51,0,2025-12
+MAL-0030,North,DH-1,Area-10,Village-6,50,M,20-11-2025,20-11-2025,No,Negative,Not done,No,No,None,Yes,Recovered,47,0,2025-11
+MAL-0031,West,PHC-C,Area-3,Village-19,24,M,20-11-2025,22-11-2025,No,Negative,Not done,No,No,None,No,Recovered,47,2,2025-11
+MAL-0032,Central,DH-1,Area-4,Village-13,0,M,03-10-2025,03-10-2025,No,Negative,Negative,No,No,None,No,Recovered,40,0,2025-10
+MAL-0033,Central,PHC-B,Area-6,Village-6,49,F,27-11-2025,27-11-2025,No,Positive,Pv,Yes,Yes,CQ+PQ,No,Recovered,48,0,2025-11
+MAL-0034,South,CHC-2,Area-3,Village-5,21,M,26-05-2025,28-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,22,2,2025-05
+MAL-0035,Central,DH-1,Area-1,Village-17,14,M,29-09-2025,29-09-2025,No,Negative,Negative,No,No,None,No,Recovered,40,0,2025-09
+MAL-0036,Central,DH-1,Area-7,Village-18,10,M,27-02-2025,27-02-2025,Yes,Positive,Pf,Yes,No,ACT,No,Recovered,9,0,2025-02
+MAL-0037,East,CHC-2,Area-3,Village-1,28,F,31-12-2025,31-12-2025,No,Negative,Negative,No,No,None,No,Recovered,1,0,2025-12
+MAL-0038,South,CHC-2,Area-9,Village-8,5,M,26-08-2025,27-08-2025,Yes,Positive,Pf,Yes,No,ACT,No,Referred,35,1,2025-08
+MAL-0039,East,CHC-1,Area-8,Village-11,11,M,07-02-2025,07-02-2025,No,Negative,Negative,No,No,None,No,Recovered,6,0,2025-02
+MAL-0040,West,UPHC-2,Area-5,Village-5,11,M,26-03-2025,26-03-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,13,0,2025-03
+MAL-0041,Central,DH-1,Area-5,Village-15,16,M,18-09-2025,20-09-2025,Yes,Negative,Negative,No,No,None,No,Recovered,38,2,2025-09
+MAL-0042,North,PHC-B,Area-10,Village-16,12,M,10-09-2025,11-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,1,2025-09
+MAL-0043,South,PHC-B,Area-1,Village-17,35,F,18-07-2025,19-07-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,29,1,2025-07
+MAL-0044,North,UPHC-2,Area-4,Village-16,25,F,16-07-2025,17-07-2025,No,Negative,Not done,No,No,None,No,Recovered,29,1,2025-07
+MAL-0045,Central,UPHC-2,Area-1,Village-17,27,M,28-08-2025,28-08-2025,No,Negative,Negative,No,No,None,No,Recovered,35,0,2025-08
+MAL-0046,East,PHC-A,Area-2,Village-8,31,F,28-08-2025,29-08-2025,No,Negative,Negative,No,No,None,No,Recovered,35,1,2025-08
+MAL-0047,South,CHC-1,Area-10,Village-6,19,M,01-07-2025,03-07-2025,Yes,Negative,Negative,No,No,None,No,Recovered,27,2,2025-07
+MAL-0048,South,CHC-2,Area-2,Village-7,3,F,18-07-2025,20-07-2025,No,Negative,Negative,No,No,None,No,Recovered,29,2,2025-07
+MAL-0049,North,PHC-A,Area-10,Village-18,51,M,28-12-2025,30-12-2025,No,Negative,Negative,No,No,None,No,Referred,1,2,2025-12
+MAL-0050,East,UPHC-1,Area-8,Village-13,36,F,20-09-2025,21-09-2025,No,Negative,Negative,No,No,None,No,Recovered,38,1,2025-09
+MAL-0051,West,DH-1,Area-7,Village-7,48,F,27-08-2025,27-08-2025,No,Negative,Not done,No,No,None,No,Recovered,35,0,2025-08
+MAL-0052,South,PHC-B,Area-8,Village-15,38,F,27-12-2025,27-12-2025,No,Negative,Not done,No,No,None,No,Referred,52,0,2025-12
+MAL-0053,East,UPHC-2,Area-2,Village-5,13,M,25-02-2025,25-02-2025,No,Negative,Not done,No,No,None,No,Recovered,9,0,2025-02
+MAL-0054,West,PHC-A,Area-2,Village-6,0,F,19-05-2025,21-05-2025,No,Negative,Negative,No,No,None,No,Recovered,21,2,2025-05
+MAL-0055,South,PHC-B,Area-4,Village-1,0,F,31-10-2025,02-11-2025,No,Negative,Negative,No,No,None,No,Recovered,44,2,2025-11
+MAL-0056,West,CHC-2,Area-8,Village-20,31,F,31-10-2025,31-10-2025,No,Negative,Negative,No,No,None,No,Recovered,44,0,2025-10
+MAL-0057,South,DH-1,Area-4,Village-5,19,M,23-03-2025,23-03-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,12,0,2025-03
+MAL-0058,East,DH-1,Area-2,Village-16,13,M,11-02-2025,12-02-2025,No,Negative,Negative,No,No,None,No,Recovered,7,1,2025-02
+MAL-0059,Central,DH-1,Area-8,Village-3,0,M,30-05-2025,01-06-2025,No,Negative,Negative,No,No,None,No,Recovered,22,2,2025-06
+MAL-0060,Central,DH-1,Area-7,Village-1,20,M,19-12-2025,19-12-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,51,0,2025-12
+MAL-0061,East,UPHC-2,Area-6,Village-14,2,M,22-04-2025,22-04-2025,No,Negative,Negative,No,No,None,No,Recovered,17,0,2025-04
+MAL-0062,South,PHC-C,Area-5,Village-2,8,F,15-09-2025,16-09-2025,No,Negative,Negative,No,No,None,No,Recovered,38,1,2025-09
+MAL-0063,Central,PHC-B,Area-8,Village-3,35,M,20-12-2025,20-12-2025,No,Positive,Pf,Yes,No,ACT,No,Referred,51,0,2025-12
+MAL-0064,East,UPHC-2,Area-8,Village-7,3,M,02-12-2025,03-12-2025,No,Negative,Negative,No,No,None,No,Recovered,49,1,2025-12
+MAL-0065,South,PHC-B,Area-4,Village-12,5,M,27-02-2025,28-02-2025,Yes,Negative,Negative,No,No,None,No,Recovered,9,1,2025-02
+MAL-0066,East,CHC-2,Area-2,Village-1,24,F,09-04-2025,11-04-2025,No,Negative,Negative,No,No,None,No,Recovered,15,2,2025-04
+MAL-0067,East,UPHC-2,Area-9,Village-3,35,F,02-09-2025,02-09-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,36,0,2025-09
+MAL-0068,Central,PHC-A,Area-2,Village-7,14,F,09-03-2025,10-03-2025,No,Negative,Negative,No,No,None,No,Recovered,11,1,2025-03
+MAL-0069,South,DH-1,Area-5,Village-15,45,F,18-10-2025,19-10-2025,No,Positive,Pf,Yes,Yes,ACT,Yes,Recovered,42,1,2025-10
+MAL-0070,North,PHC-C,Area-9,Village-2,0,F,06-01-2025,06-01-2025,No,Negative,Negative,No,No,None,No,Recovered,2,0,2025-01
+MAL-0071,East,PHC-B,Area-5,Village-6,0,M,22-08-2025,24-08-2025,No,Negative,Negative,No,No,None,No,Recovered,34,2,2025-08
+MAL-0072,Central,PHC-C,Area-9,Village-4,0,F,24-08-2025,25-08-2025,Yes,Positive,Pf,Yes,No,ACT,No,Recovered,35,1,2025-08
+MAL-0073,North,CHC-1,Area-5,Village-7,0,M,23-08-2025,23-08-2025,No,Negative,Negative,No,No,None,Yes,Recovered,34,0,2025-08
+MAL-0074,Central,CHC-1,Area-8,Village-6,26,F,27-06-2025,28-06-2025,No,Negative,Negative,No,No,None,No,Recovered,26,1,2025-06
+MAL-0075,North,PHC-B,Area-6,Village-13,4,M,25-10-2025,25-10-2025,No,Negative,Not done,No,No,None,No,Recovered,43,0,2025-10
+MAL-0076,East,PHC-B,Area-3,Village-2,0,F,26-01-2025,28-01-2025,No,Negative,Negative,No,No,None,Yes,Recovered,5,2,2025-01
+MAL-0077,East,CHC-1,Area-9,Village-19,27,M,15-04-2025,15-04-2025,No,Negative,Negative,No,No,None,No,Recovered,16,0,2025-04
+MAL-0078,North,PHC-B,Area-5,Village-5,35,M,01-03-2025,02-03-2025,No,Negative,Not done,No,No,None,No,Recovered,9,1,2025-03
+MAL-0079,West,UPHC-1,Area-5,Village-20,38,F,24-08-2025,24-08-2025,No,Negative,Negative,No,No,None,No,Recovered,34,0,2025-08
+MAL-0080,North,DH-1,Area-7,Village-15,35,M,05-10-2025,05-10-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,40,0,2025-10
+MAL-0081,East,PHC-A,Area-10,Village-8,5,M,25-09-2025,26-09-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,39,1,2025-09
+MAL-0082,East,PHC-A,Area-9,Village-7,25,F,29-01-2025,29-01-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,5,0,2025-01
+MAL-0083,East,UPHC-1,Area-4,Village-19,29,F,28-05-2025,30-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,22,2,2025-05
+MAL-0084,North,PHC-A,Area-3,Village-20,12,F,20-05-2025,21-05-2025,No,Negative,Negative,No,No,None,No,Referred,21,1,2025-05
+MAL-0085,East,UPHC-1,Area-4,Village-13,23,M,28-04-2025,28-04-2025,Yes,Positive,Pf,Yes,No,ACT,No,Recovered,18,0,2025-04
+MAL-0086,West,CHC-1,Area-3,Village-1,0,M,01-07-2025,02-07-2025,No,Negative,Negative,No,No,None,No,Recovered,27,1,2025-07
+MAL-0087,East,CHC-1,Area-3,Village-19,10,M,23-12-2025,23-12-2025,No,Positive,Pv,Yes,Yes,CQ+PQ,Yes,Recovered,52,0,2025-12
+MAL-0088,West,CHC-2,Area-5,Village-10,27,F,05-05-2025,05-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,19,0,2025-05
+MAL-0089,West,DH-1,Area-1,Village-1,46,F,11-12-2025,11-12-2025,No,Negative,Negative,No,No,None,No,Referred,50,0,2025-12
+MAL-0090,North,PHC-B,Area-6,Village-17,40,M,25-09-2025,25-09-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,39,0,2025-09
+MAL-0091,Central,PHC-B,Area-9,Village-1,32,M,08-02-2025,09-02-2025,No,Negative,Negative,No,No,None,No,Recovered,6,1,2025-02
+MAL-0092,Central,UPHC-1,Area-5,Village-8,22,M,11-08-2025,12-08-2025,No,Negative,Not done,No,No,None,No,Recovered,33,1,2025-08
+MAL-0093,Central,PHC-A,Area-1,Village-2,19,M,15-10-2025,17-10-2025,Yes,Negative,Negative,No,No,None,No,Recovered,42,2,2025-10
+MAL-0094,Central,CHC-1,Area-4,Village-9,0,M,05-03-2025,05-03-2025,No,Negative,Negative,No,No,None,No,Recovered,10,0,2025-03
+MAL-0095,South,CHC-1,Area-4,Village-17,6,M,07-08-2025,07-08-2025,No,Negative,Negative,No,No,None,Yes,Recovered,32,0,2025-08
+MAL-0096,West,CHC-1,Area-6,Village-3,7,M,10-06-2025,13-06-2025,Yes,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,24,3,2025-06
+MAL-0097,East,CHC-2,Area-3,Village-3,30,M,09-10-2025,09-10-2025,No,Negative,Negative,No,No,None,No,Recovered,41,0,2025-10
+MAL-0098,Central,PHC-A,Area-4,Village-20,37,M,07-08-2025,07-08-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,32,0,2025-08
+MAL-0099,Central,PHC-C,Area-8,Village-4,33,F,03-04-2025,03-04-2025,No,Negative,Negative,No,No,None,No,Recovered,14,0,2025-04
+MAL-0100,North,PHC-A,Area-2,Village-3,41,F,03-04-2025,03-04-2025,Yes,Negative,Negative,No,No,None,Yes,Referred,14,0,2025-04
+MAL-0101,Central,DH-1,Area-10,Village-12,22,M,28-11-2025,28-11-2025,No,Negative,Not done,No,No,None,No,Recovered,48,0,2025-11
+MAL-0102,West,UPHC-2,Area-3,Village-6,4,M,06-09-2025,07-09-2025,No,Negative,Not done,No,No,None,No,Recovered,36,1,2025-09
+MAL-0103,East,PHC-C,Area-9,Village-20,20,F,22-08-2025,23-08-2025,No,Negative,Negative,No,No,None,No,Recovered,34,1,2025-08
+MAL-0104,East,PHC-A,Area-1,Village-4,8,M,11-10-2025,11-10-2025,No,Negative,Negative,No,No,None,No,Recovered,41,0,2025-10
+MAL-0105,East,PHC-C,Area-4,Village-12,32,M,28-11-2025,28-11-2025,No,Negative,Not done,No,No,None,No,Recovered,48,0,2025-11
+MAL-0106,West,DH-1,Area-4,Village-19,14,M,27-04-2025,27-04-2025,Yes,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,17,0,2025-04
+MAL-0107,West,UPHC-2,Area-5,Village-15,19,M,26-12-2025,28-12-2025,Yes,Positive,Pf,Yes,No,ACT,Yes,Recovered,52,2,2025-12
+MAL-0108,East,UPHC-1,Area-1,Village-1,32,F,29-03-2025,02-04-2025,No,Negative,Negative,No,No,None,No,Recovered,14,4,2025-04
+MAL-0109,Central,DH-1,Area-3,Village-4,8,F,08-08-2025,10-08-2025,No,Negative,Negative,No,No,None,No,Recovered,32,2,2025-08
+MAL-0110,South,PHC-B,Area-9,Village-3,37,M,04-06-2025,04-06-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,23,0,2025-06
+MAL-0111,East,CHC-2,Area-10,Village-19,0,M,05-08-2025,05-08-2025,No,Negative,Negative,No,No,None,No,Recovered,32,0,2025-08
+MAL-0112,East,UPHC-2,Area-5,Village-5,26,F,26-08-2025,27-08-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,35,1,2025-08
+MAL-0113,North,PHC-A,Area-2,Village-2,19,M,28-12-2025,28-12-2025,No,Negative,Negative,No,No,None,No,Referred,52,0,2025-12
+MAL-0114,East,CHC-1,Area-3,Village-8,35,F,07-05-2025,08-05-2025,No,Negative,Negative,No,No,None,No,Referred,19,1,2025-05
+MAL-0115,Central,PHC-C,Area-10,Village-6,0,F,19-12-2025,19-12-2025,No,Positive,Pf,Yes,Yes,ACT,Yes,Recovered,51,0,2025-12
+MAL-0116,West,PHC-B,Area-10,Village-4,0,M,05-12-2025,06-12-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,49,1,2025-12
+MAL-0117,West,PHC-B,Area-9,Village-10,33,M,31-05-2025,31-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,22,0,2025-05
+MAL-0118,North,DH-1,Area-9,Village-19,14,M,28-01-2025,28-01-2025,No,Negative,Negative,No,No,None,Yes,Recovered,5,0,2025-01
+MAL-0119,North,CHC-2,Area-8,Village-5,19,F,05-02-2025,08-02-2025,No,Negative,Negative,No,No,None,No,Recovered,6,3,2025-02
+MAL-0120,East,PHC-A,Area-7,Village-20,9,M,18-01-2025,18-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,3,0,2025-01
+MAL-0121,South,UPHC-1,Area-8,Village-14,36,F,07-02-2025,08-02-2025,No,Negative,Not done,No,No,None,No,Recovered,6,1,2025-02
+MAL-0122,North,CHC-2,Area-7,Village-8,26,F,21-09-2025,23-09-2025,No,Negative,Negative,No,No,None,No,Recovered,39,2,2025-09
+MAL-0123,East,CHC-1,Area-4,Village-14,25,F,13-11-2025,14-11-2025,No,Negative,Not done,No,No,None,No,Recovered,46,1,2025-11
+MAL-0124,West,CHC-1,Area-7,Village-7,1,F,17-08-2025,17-08-2025,Yes,Positive,Pf,Yes,No,ACT,No,Recovered,33,0,2025-08
+MAL-0125,West,CHC-2,Area-3,Village-5,29,M,06-01-2025,09-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,2,3,2025-01
+MAL-0126,North,DH-1,Area-7,Village-5,4,M,08-09-2025,08-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,0,2025-09
+MAL-0127,West,UPHC-2,Area-4,Village-1,9,F,02-03-2025,02-03-2025,Yes,Negative,Not done,No,No,None,No,Recovered,9,0,2025-03
+MAL-0128,South,CHC-1,Area-5,Village-13,0,F,21-05-2025,21-05-2025,No,Negative,Negative,No,No,None,No,Recovered,21,0,2025-05
+MAL-0129,North,PHC-B,Area-2,Village-2,18,F,21-12-2025,21-12-2025,No,Negative,Negative,No,No,None,No,Recovered,51,0,2025-12
+MAL-0130,East,PHC-A,Area-10,Village-4,39,F,14-01-2025,14-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,3,0,2025-01
+MAL-0131,South,PHC-B,Area-8,Village-1,24,F,05-02-2025,06-02-2025,No,Positive,Pf,Yes,Yes,ACT,Yes,Death,6,1,2025-02
+MAL-0132,West,PHC-B,Area-2,Village-2,13,M,17-07-2025,17-07-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,29,0,2025-07
+MAL-0133,West,UPHC-2,Area-5,Village-19,22,M,29-10-2025,31-10-2025,No,Negative,Not done,No,No,None,No,Recovered,44,2,2025-10
+MAL-0134,West,CHC-2,Area-5,Village-1,22,F,03-10-2025,04-10-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,40,1,2025-10
+MAL-0135,North,PHC-A,Area-9,Village-13,22,F,10-02-2025,13-02-2025,Yes,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,7,3,2025-02
+MAL-0136,South,DH-1,Area-8,Village-7,24,F,26-06-2025,26-06-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,26,0,2025-06
+MAL-0137,East,PHC-B,Area-9,Village-3,3,M,09-11-2025,09-11-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,45,0,2025-11
+MAL-0138,Central,UPHC-1,Area-5,Village-6,22,F,06-10-2025,06-10-2025,No,Negative,Not done,No,No,None,No,Recovered,41,0,2025-10
+MAL-0139,East,PHC-A,Area-2,Village-2,0,M,02-04-2025,06-04-2025,Yes,Negative,Negative,No,No,None,No,Recovered,14,4,2025-04
+MAL-0140,West,CHC-2,Area-8,Village-7,30,M,27-07-2025,28-07-2025,No,Negative,Not done,No,No,None,No,Recovered,31,1,2025-07
+MAL-0141,South,CHC-2,Area-3,Village-17,2,M,21-08-2025,21-08-2025,No,Negative,Not done,No,No,None,Yes,Recovered,34,0,2025-08
+MAL-0142,South,DH-1,Area-7,Village-13,41,F,06-09-2025,09-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,3,2025-09
+MAL-0143,West,CHC-2,Area-5,Village-17,0,M,04-01-2025,07-01-2025,No,Negative,Negative,No,No,None,No,Recovered,2,3,2025-01
+MAL-0144,Central,CHC-1,Area-4,Village-14,49,M,15-11-2025,15-11-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,46,0,2025-11
+MAL-0145,North,CHC-2,Area-2,Village-19,0,M,19-01-2025,19-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,3,0,2025-01
+MAL-0146,East,UPHC-1,Area-9,Village-3,0,M,29-01-2025,29-01-2025,Yes,Negative,Negative,No,No,None,Yes,Recovered,5,0,2025-01
+MAL-0147,West,CHC-1,Area-7,Village-4,26,F,11-09-2025,11-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,0,2025-09
+MAL-0148,North,UPHC-1,Area-4,Village-9,31,F,28-11-2025,28-11-2025,Yes,Negative,Negative,No,No,None,No,Recovered,48,0,2025-11
+MAL-0149,West,CHC-2,Area-8,Village-11,16,F,17-10-2025,19-10-2025,Yes,Positive,Pf,Yes,No,ACT,No,Recovered,42,2,2025-10
+MAL-0150,East,DH-1,Area-10,Village-16,36,M,13-10-2025,13-10-2025,Yes,Positive,Pf,Yes,No,ACT,No,Referred,42,0,2025-10
+MAL-0151,East,PHC-B,Area-8,Village-3,7,M,18-09-2025,19-09-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,38,1,2025-09
+MAL-0152,East,UPHC-1,Area-10,Village-3,14,M,24-08-2025,26-08-2025,No,Negative,Not done,No,No,None,No,Recovered,35,2,2025-08
+MAL-0153,Central,UPHC-2,Area-5,Village-16,15,F,25-04-2025,26-04-2025,No,Negative,Negative,No,No,None,No,Recovered,17,1,2025-04
+MAL-0154,North,UPHC-1,Area-4,Village-11,11,F,23-02-2025,23-02-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,8,0,2025-02
+MAL-0155,South,DH-1,Area-9,Village-9,0,M,03-01-2025,03-01-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,1,0,2025-01
+MAL-0156,South,CHC-1,Area-7,Village-5,20,F,27-05-2025,29-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,22,2,2025-05
+MAL-0157,Central,CHC-2,Area-7,Village-14,19,M,25-01-2025,25-01-2025,No,Positive,Pf,Yes,No,ACT,No,Referred,4,0,2025-01
+MAL-0158,East,PHC-B,Area-7,Village-17,39,F,13-02-2025,14-02-2025,No,Negative,Negative,No,No,None,No,Recovered,7,1,2025-02
+MAL-0159,North,PHC-C,Area-10,Village-1,0,F,27-01-2025,28-01-2025,No,Negative,Negative,No,No,None,No,Recovered,5,1,2025-01
+MAL-0160,North,PHC-B,Area-7,Village-2,10,F,22-10-2025,24-10-2025,No,Negative,Negative,No,No,None,No,Recovered,43,2,2025-10
+MAL-0161,Central,UPHC-2,Area-9,Village-16,41,F,23-10-2025,23-10-2025,No,Negative,Negative,No,No,None,Yes,Recovered,43,0,2025-10
+MAL-0162,North,UPHC-2,Area-1,Village-18,25,M,15-09-2025,15-09-2025,No,Negative,Negative,No,No,None,No,Recovered,38,0,2025-09
+MAL-0163,North,PHC-B,Area-8,Village-5,30,F,19-09-2025,19-09-2025,No,Negative,Negative,No,Yes,None,Yes,Recovered,38,0,2025-09
+MAL-0164,East,UPHC-2,Area-4,Village-15,28,M,02-11-2025,03-11-2025,No,Negative,Negative,No,No,None,No,Recovered,45,1,2025-11
+MAL-0165,East,PHC-C,Area-2,Village-17,28,F,22-09-2025,22-09-2025,No,Negative,Not done,No,No,None,No,Recovered,39,0,2025-09
+MAL-0166,South,UPHC-1,Area-3,Village-3,51,M,25-09-2025,25-09-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,39,0,2025-09
+MAL-0167,North,DH-1,Area-9,Village-4,22,M,09-08-2025,09-08-2025,No,Positive,Mixed,Yes,No,ACT,No,Recovered,32,0,2025-08
+MAL-0168,North,UPHC-2,Area-9,Village-3,3,F,06-10-2025,07-10-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,41,1,2025-10
+MAL-0169,East,PHC-B,Area-4,Village-16,31,M,21-10-2025,21-10-2025,No,Negative,Negative,No,No,None,No,Recovered,43,0,2025-10
+MAL-0170,Central,PHC-B,Area-2,Village-16,11,M,06-09-2025,06-09-2025,Yes,Negative,Negative,No,No,None,Yes,Recovered,36,0,2025-09
+MAL-0171,North,PHC-A,Area-5,Village-3,19,M,20-04-2025,22-04-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,17,2,2025-04
+MAL-0172,East,UPHC-2,Area-4,Village-4,27,F,27-05-2025,27-05-2025,No,Negative,Negative,No,No,None,No,Recovered,22,0,2025-05
+MAL-0173,North,CHC-2,Area-5,Village-14,7,F,28-05-2025,30-05-2025,No,Negative,Negative,No,No,None,No,Recovered,22,2,2025-05
+MAL-0174,West,PHC-B,Area-8,Village-18,12,F,19-04-2025,19-04-2025,No,Negative,Negative,No,No,None,No,Recovered,16,0,2025-04
+MAL-0175,North,CHC-2,Area-4,Village-16,29,F,15-08-2025,15-08-2025,No,Negative,Negative,No,No,None,No,Recovered,33,0,2025-08
+MAL-0176,South,CHC-2,Area-2,Village-4,11,M,24-04-2025,25-04-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,17,1,2025-04
+MAL-0177,North,CHC-2,Area-2,Village-8,37,M,26-06-2025,29-06-2025,Yes,Negative,Not done,No,No,None,No,Recovered,26,3,2025-06
+MAL-0178,West,UPHC-1,Area-7,Village-2,4,M,23-01-2025,25-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,4,2,2025-01
+MAL-0179,West,PHC-B,Area-2,Village-5,4,F,28-02-2025,02-03-2025,Yes,Negative,Negative,No,No,None,Yes,Recovered,9,2,2025-03
+MAL-0180,North,CHC-1,Area-3,Village-12,53,F,28-05-2025,28-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,22,0,2025-05
+MAL-0181,East,UPHC-1,Area-9,Village-7,0,M,03-12-2025,03-12-2025,No,Positive,Pf,Yes,Yes,ACT,Yes,Recovered,49,0,2025-12
+MAL-0182,South,DH-1,Area-1,Village-13,20,M,20-10-2025,22-10-2025,No,Negative,Not done,No,No,None,No,Recovered,43,2,2025-10
+MAL-0183,North,PHC-B,Area-7,Village-6,52,F,31-08-2025,03-09-2025,No,Negative,Negative,No,No,None,No,Recovered,36,3,2025-09
+MAL-0184,North,CHC-2,Area-1,Village-12,20,F,22-08-2025,24-08-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,34,2,2025-08
+MAL-0185,Central,DH-1,Area-10,Village-13,43,F,12-10-2025,13-10-2025,No,Negative,Negative,No,No,None,No,Recovered,42,1,2025-10
+MAL-0186,West,CHC-2,Area-8,Village-4,32,M,11-07-2025,13-07-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,28,2,2025-07
+MAL-0187,West,PHC-B,Area-9,Village-1,20,M,10-07-2025,12-07-2025,Yes,Negative,Negative,No,No,None,Yes,Recovered,28,2,2025-07
+MAL-0188,South,CHC-2,Area-7,Village-7,18,M,25-10-2025,26-10-2025,Yes,Positive,Pv,Yes,Yes,CQ+PQ,Yes,Referred,43,1,2025-10
+MAL-0189,South,PHC-A,Area-5,Village-1,0,M,08-09-2025,09-09-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,37,1,2025-09
+MAL-0190,West,CHC-1,Area-10,Village-4,15,F,21-11-2025,22-11-2025,No,Negative,Negative,No,No,None,Yes,Recovered,47,1,2025-11
+MAL-0191,East,CHC-2,Area-8,Village-6,24,M,18-10-2025,18-10-2025,No,Negative,Not done,No,No,None,No,Referred,42,0,2025-10
+MAL-0192,North,PHC-A,Area-1,Village-7,24,M,03-10-2025,03-10-2025,No,Negative,Negative,No,No,None,No,Recovered,40,0,2025-10
+MAL-0193,East,PHC-B,Area-6,Village-6,62,F,29-12-2025,29-12-2025,No,Negative,Negative,No,No,None,No,Recovered,1,0,2025-12
+MAL-0194,East,DH-1,Area-6,Village-2,25,F,11-10-2025,11-10-2025,No,Negative,Negative,No,No,None,No,Recovered,41,0,2025-10
+MAL-0195,East,UPHC-1,Area-3,Village-4,31,M,15-09-2025,16-09-2025,Yes,Negative,Negative,No,No,None,No,Recovered,38,1,2025-09
+MAL-0196,East,CHC-1,Area-5,Village-18,40,F,08-05-2025,08-05-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,19,0,2025-05
+MAL-0197,Central,PHC-B,Area-10,Village-15,30,M,13-10-2025,15-10-2025,No,Negative,Negative,No,No,None,No,Recovered,42,2,2025-10
+MAL-0198,South,PHC-A,Area-1,Village-9,19,F,20-02-2025,22-02-2025,No,Negative,Negative,No,No,None,No,Recovered,8,2,2025-02
+MAL-0199,East,CHC-1,Area-10,Village-1,19,M,31-08-2025,02-09-2025,No,Negative,Negative,No,No,None,No,Recovered,36,2,2025-09
+MAL-0200,Central,CHC-2,Area-8,Village-8,15,F,04-10-2025,07-10-2025,No,Negative,Negative,No,No,None,No,Referred,41,3,2025-10
+MAL-0201,Central,PHC-B,Area-2,Village-19,28,M,09-01-2025,09-01-2025,No,Negative,Not done,No,No,None,No,Referred,2,0,2025-01
+MAL-0202,Central,UPHC-2,Area-4,Village-17,18,M,01-11-2025,01-11-2025,Yes,Negative,Negative,No,No,None,No,Recovered,44,0,2025-11
+MAL-0203,West,CHC-1,Area-9,Village-16,31,F,02-09-2025,04-09-2025,No,Negative,Not done,No,No,None,No,Recovered,36,2,2025-09
+MAL-0204,North,PHC-A,Area-8,Village-5,3,F,02-09-2025,05-09-2025,No,Negative,Negative,No,No,None,Yes,Recovered,36,3,2025-09
+MAL-0205,Central,PHC-B,Area-1,Village-9,23,M,26-11-2025,29-11-2025,Yes,Negative,Negative,No,No,None,No,Recovered,48,3,2025-11
+MAL-0206,North,UPHC-2,Area-2,Village-1,47,M,20-09-2025,21-09-2025,No,Negative,Not done,No,No,None,No,Recovered,38,1,2025-09
+MAL-0207,East,PHC-C,Area-10,Village-18,17,M,27-09-2025,27-09-2025,No,Negative,Negative,No,No,None,No,Recovered,39,0,2025-09
+MAL-0208,East,PHC-C,Area-2,Village-3,52,M,17-09-2025,18-09-2025,No,Positive,Pf,Yes,Yes,ACT,No,Recovered,38,1,2025-09
+MAL-0209,West,PHC-B,Area-7,Village-13,23,F,03-11-2025,04-11-2025,No,Negative,Negative,No,No,None,No,Referred,45,1,2025-11
+MAL-0210,West,UPHC-2,Area-10,Village-6,20,M,24-11-2025,26-11-2025,Yes,Negative,Negative,No,No,None,No,Recovered,48,2,2025-11
+MAL-0211,West,UPHC-2,Area-2,Village-12,22,F,11-12-2025,14-12-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,50,3,2025-12
+MAL-0212,South,PHC-B,Area-1,Village-17,15,F,01-09-2025,03-09-2025,Yes,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,36,2,2025-09
+MAL-0213,West,UPHC-1,Area-9,Village-7,0,F,06-06-2025,06-06-2025,Yes,Negative,Not done,No,No,None,No,Recovered,23,0,2025-06
+MAL-0214,West,CHC-1,Area-10,Village-1,35,M,22-11-2025,22-11-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,47,0,2025-11
+MAL-0215,North,PHC-B,Area-6,Village-14,58,M,01-07-2025,02-07-2025,No,Negative,Negative,No,No,None,Yes,Recovered,27,1,2025-07
+MAL-0216,West,UPHC-2,Area-3,Village-11,29,F,06-08-2025,06-08-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,32,0,2025-08
+MAL-0217,North,PHC-A,Area-1,Village-3,30,M,13-07-2025,16-07-2025,No,Positive,Mixed,Yes,Yes,ACT,No,Recovered,29,3,2025-07
+MAL-0218,East,UPHC-2,Area-10,Village-1,17,M,27-02-2025,27-02-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,9,0,2025-02
+MAL-0219,South,PHC-A,Area-8,Village-11,40,F,02-10-2025,03-10-2025,No,Negative,Negative,No,No,None,Yes,Recovered,40,1,2025-10
+MAL-0220,South,PHC-C,Area-9,Village-13,20,F,27-08-2025,28-08-2025,Yes,Negative,Negative,No,No,None,No,Recovered,35,1,2025-08
+MAL-0221,South,PHC-B,Area-8,Village-3,25,M,15-09-2025,15-09-2025,No,Negative,Negative,No,No,None,No,Recovered,38,0,2025-09
+MAL-0222,Central,PHC-B,Area-5,Village-12,0,M,30-08-2025,30-08-2025,No,Negative,Negative,No,No,None,Yes,Recovered,35,0,2025-08
+MAL-0223,Central,CHC-1,Area-5,Village-9,12,M,22-06-2025,22-06-2025,No,Negative,Negative,No,No,None,No,Recovered,25,0,2025-06
+MAL-0224,West,UPHC-2,Area-4,Village-3,27,F,02-03-2025,02-03-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,9,0,2025-03
+MAL-0225,West,CHC-1,Area-8,Village-13,36,M,28-07-2025,28-07-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,31,0,2025-07
+MAL-0226,South,CHC-2,Area-2,Village-13,36,F,09-02-2025,11-02-2025,No,Negative,Negative,No,No,None,No,Recovered,7,2,2025-02
+MAL-0227,North,DH-1,Area-1,Village-4,0,F,26-04-2025,26-04-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,17,0,2025-04
+MAL-0228,East,CHC-1,Area-10,Village-14,0,M,26-06-2025,27-06-2025,No,Negative,Negative,No,No,None,No,Recovered,26,1,2025-06
+MAL-0229,East,UPHC-2,Area-4,Village-5,30,F,24-03-2025,24-03-2025,No,Negative,Negative,No,No,None,No,Recovered,13,0,2025-03
+MAL-0230,South,CHC-1,Area-1,Village-12,8,F,27-09-2025,28-09-2025,No,Negative,Not done,No,No,None,No,Recovered,39,1,2025-09
+MAL-0231,South,PHC-A,Area-7,Village-17,36,F,07-01-2025,07-01-2025,No,Negative,Negative,No,No,None,No,Recovered,2,0,2025-01
+MAL-0232,North,PHC-C,Area-4,Village-19,0,M,06-09-2025,10-09-2025,No,Negative,Negative,No,Yes,None,No,Recovered,37,4,2025-09
+MAL-0233,Central,PHC-B,Area-3,Village-6,19,M,17-11-2025,17-11-2025,No,Negative,Not done,No,No,None,No,Recovered,47,0,2025-11
+MAL-0234,South,DH-1,Area-5,Village-7,20,F,05-08-2025,05-08-2025,No,Negative,Not done,No,Yes,None,No,Recovered,32,0,2025-08
+MAL-0235,Central,PHC-A,Area-5,Village-2,29,F,14-12-2025,14-12-2025,No,Negative,Negative,No,No,None,No,Recovered,50,0,2025-12
+MAL-0236,West,UPHC-2,Area-7,Village-20,3,F,31-07-2025,31-07-2025,No,Negative,Not done,No,No,None,No,Recovered,31,0,2025-07
+MAL-0237,North,PHC-B,Area-10,Village-7,0,M,14-09-2025,14-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,0,2025-09
+MAL-0238,North,PHC-B,Area-9,Village-17,23,F,21-01-2025,21-01-2025,No,Negative,Negative,No,No,None,No,Referred,4,0,2025-01
+MAL-0239,East,CHC-2,Area-9,Village-19,29,M,29-05-2025,29-05-2025,No,Negative,Negative,No,No,None,No,Recovered,22,0,2025-05
+MAL-0240,North,PHC-A,Area-5,Village-10,38,M,18-08-2025,18-08-2025,No,Negative,Not done,No,No,None,No,Recovered,34,0,2025-08
+MAL-0241,Central,PHC-A,Area-6,Village-14,14,M,22-09-2025,22-09-2025,No,Positive,Pf,Yes,No,ACT,Yes,Recovered,39,0,2025-09
+MAL-0242,Central,UPHC-2,Area-2,Village-10,34,M,08-12-2025,10-12-2025,No,Negative,Negative,No,No,None,Yes,Recovered,50,2,2025-12
+MAL-0243,West,PHC-A,Area-6,Village-12,29,M,17-07-2025,19-07-2025,No,Negative,Negative,No,No,None,No,Recovered,29,2,2025-07
+MAL-0244,South,CHC-2,Area-7,Village-5,43,M,14-11-2025,14-11-2025,Yes,Negative,Negative,No,No,None,No,Recovered,46,0,2025-11
+MAL-0245,Central,PHC-A,Area-9,Village-17,20,F,20-09-2025,20-09-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,38,0,2025-09
+MAL-0246,West,PHC-A,Area-1,Village-3,0,F,18-09-2025,18-09-2025,No,Negative,Negative,No,No,None,No,Recovered,38,0,2025-09
+MAL-0247,South,UPHC-1,Area-9,Village-14,19,M,19-10-2025,20-10-2025,Yes,Negative,Negative,No,No,None,No,Recovered,43,1,2025-10
+MAL-0248,Central,CHC-1,Area-6,Village-19,22,F,03-11-2025,04-11-2025,No,Negative,Negative,No,No,None,No,Recovered,45,1,2025-11
+MAL-0249,South,PHC-A,Area-1,Village-17,29,M,08-09-2025,08-09-2025,No,Positive,Mixed,Yes,No,ACT,No,Recovered,37,0,2025-09
+MAL-0250,East,UPHC-1,Area-10,Village-16,0,M,16-10-2025,17-10-2025,No,Positive,Pf,Yes,Yes,ACT,Yes,Recovered,42,1,2025-10
+MAL-0251,West,DH-1,Area-5,Village-14,15,F,13-03-2025,14-03-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,11,1,2025-03
+MAL-0252,Central,CHC-2,Area-5,Village-19,35,M,03-01-2025,03-01-2025,No,Positive,Pf,Yes,No,ACT,No,Recovered,1,0,2025-01
+MAL-0253,North,CHC-1,Area-2,Village-18,19,M,08-09-2025,10-09-2025,No,Negative,Negative,No,No,None,No,Recovered,37,2,2025-09
+MAL-0254,South,UPHC-2,Area-1,Village-6,15,F,19-02-2025,19-02-2025,No,Negative,Negative,No,No,None,Yes,Recovered,8,0,2025-02
+MAL-0255,Central,PHC-C,Area-1,Village-13,53,M,10-04-2025,13-04-2025,No,Negative,Negative,No,No,None,No,Recovered,15,3,2025-04
+MAL-0256,East,CHC-2,Area-3,Village-9,2,M,12-10-2025,13-10-2025,No,Negative,Not done,No,No,None,No,Recovered,42,1,2025-10
+MAL-0257,West,CHC-1,Area-3,Village-6,41,F,22-08-2025,25-08-2025,No,Negative,Negative,No,No,None,No,Recovered,35,3,2025-08
+MAL-0258,West,UPHC-1,Area-5,Village-17,38,F,07-09-2025,09-09-2025,No,Positive,Pv,Yes,No,CQ+PQ,No,Recovered,37,2,2025-09
+MAL-0259,South,CHC-2,Area-7,Village-1,17,M,30-10-2025,31-10-2025,No,Negative,Negative,No,No,None,No,Death,44,1,2025-10
+MAL-0260,South,CHC-1,Area-10,Village-3,20,F,04-10-2025,04-10-2025,No,Negative,Negative,No,No,None,No,Recovered,40,0,2025-10

@@ -1,0 +1,15 @@
+variable,description,type,allowed_values,missing_code,example
+record_id,Row number (unique),integer,>=1,,1
+case_uid,Synthetic unique case id,text,UID format,,C-0001
+disease_or_syndrome,Disease/syndrome name,text,ILI/AGE/AFI/Dengue/...,,ILI
+onset_date,Date of symptom onset,date,YYYY-MM-DD,,03-11-2025
+report_date,Date reported to unit/DSU,date,YYYY-MM-DD,,04-11-2025
+epi_week,Epidemiological week,integer,Jan-53,,45
+age_years,Age in years,integer,0-110,NA,23
+age_group,Derived age band,text,0-4/5-14/15-44/45-59/60+,NA,15-44
+sex,Sex,text,M/F/O/Unknown,Unknown,F
+village_or_ward,Area name (de-identified),text,Ward-1..Ward-n,,Ward-3
+reporting_unit,Reporting unit name,text,PHC-A/PHC-B/UPHC-1/...,,PHC-A
+lab_status,Lab confirmation status,text,NotDone/Pending/Positive/Negative,NotDone,Pending
+sample_date,Sample collection date,date,YYYY-MM-DD,NA,04-11-2025
+outcome,Outcome,text,Recovered/Admitted/Death/Unknown,Unknown,Recovered

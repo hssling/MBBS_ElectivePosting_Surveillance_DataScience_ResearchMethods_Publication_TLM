@@ -1,0 +1,101 @@
+Order ID,Order Date,Customer Name,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+ORD-3096-UUTL,2024-07-16,Mikayla Thompson,North,Furniture,Furnishings,1967.75,7,0.3,96.84
+ORD-8055-Lfsh,2024-02-01,Andrea Ibarra,West,Technology,Phones,2188.75,3,0.3,191.06
+ORD-1269-VnEc,2025-08-07,Dr. Jennifer Berry,East,Furniture,Furnishings,1527.17,1,0.3,-143.92
+ORD-1558-GBFP,2025-07-12,Frank Chambers,West,Technology,Copiers,2403.44,4,0.0,550.12
+ORD-6053-NDqW,2024-06-04,James Oconnor,South,Technology,Phones,2070.4,7,0.2,62.75
+ORD-7554-pOnw,2024-03-18,Sean Brooks,North,Furniture,Bookcases,4475.45,1,0.1,904.27
+ORD-5193-UwjW,2025-01-06,Stacy Norris,East,Technology,Copiers,775.85,10,0.2,59.59
+ORD-4964-oJdD,2025-07-31,Timothy Martin,South,Office Supplies,Storage,3325.02,5,0.2,55.39
+ORD-5451-dUPK,2025-09-05,Tammy Perez DDS,East,Office Supplies,Paper,1255.05,2,0.3,-97.95
+ORD-8883-KALI,2025-01-24,Andre Roberts,East,Technology,Copiers,1894.69,9,0.2,526.59
+ORD-3442-vDVA,2023-12-16,Kayla Mcdonald,West,Furniture,Chairs,4795.88,3,0.2,-494.6
+ORD-6903-LoYT,2024-04-19,Michael Buck,West,Office Supplies,Binders,490.37,8,0.0,119.21
+ORD-6932-Fhbt,2024-10-21,Sue Bennett,South,Office Supplies,Storage,203.5,2,0.3,63.01
+ORD-0894-ntYW,2024-10-28,Charles Brown,South,Technology,Phones,1108.79,4,0.2,376.82
+ORD-2774-zSrS,2023-12-24,Brenda Hughes,South,Technology,Accessories,449.96,2,0.1,43.78
+ORD-7713-bJJp,2025-10-25,Amber Ray,South,Office Supplies,Art,4924.1,7,0.3,-963.73
+ORD-6837-YpTI,2024-07-30,Darryl Johnson,South,Furniture,Tables,2496.52,9,0.0,-390.07
+ORD-0550-BfYP,2025-05-26,Kenneth Morgan,South,Furniture,Tables,1915.0,8,0.2,740.8
+ORD-4274-KRhq,2025-09-09,Ryan Fisher,West,Furniture,Furnishings,3770.69,9,0.2,422.14
+ORD-3892-OwpI,2025-05-12,Heather Mccoy,East,Furniture,Bookcases,486.67,4,0.1,-74.3
+ORD-9430-zcmC,2024-05-13,Patrick Garrison,East,Technology,Machines,3123.51,3,0.3,673.13
+ORD-2036-LafG,2025-08-18,Brandi Chan,East,Technology,Accessories,3105.48,10,0.1,719.08
+ORD-4169-Jrfh,2025-04-05,Jose Malone,North,Technology,Phones,2300.85,8,0.3,390.7
+ORD-0308-CtBG,2025-02-06,Wendy Barber,North,Furniture,Chairs,1882.57,5,0.3,33.51
+ORD-3926-jWzn,2024-06-22,George Johnson,South,Technology,Accessories,2465.34,3,0.2,596.73
+ORD-0135-hpWV,2025-03-03,Jessica Andersen,North,Technology,Accessories,4057.08,2,0.0,-212.22
+ORD-9535-LTWP,2024-11-21,Seth Church,North,Office Supplies,Art,1151.59,4,0.1,253.62
+ORD-2628-GXTG,2024-09-30,Jennifer Russell,North,Technology,Accessories,4469.57,5,0.0,286.15
+ORD-8636-okSL,2024-10-15,Sabrina Mason,West,Technology,Machines,2405.06,9,0.2,456.77
+ORD-1335-MyBH,2024-06-10,Jimmy Lamb,West,Office Supplies,Storage,4806.24,6,0.1,1332.54
+ORD-5547-wmOk,2024-02-10,John Phillips,West,Office Supplies,Paper,4743.88,3,0.3,1122.12
+ORD-6350-lGok,2025-10-20,Lisa Christian,South,Furniture,Furnishings,2884.32,10,0.2,-223.92
+ORD-0042-WuXK,2025-10-03,Nicholas Huff,East,Technology,Accessories,3176.6,3,0.2,-57.95
+ORD-5345-hCSY,2025-05-06,Summer Harris,North,Technology,Phones,3284.28,4,0.1,1100.77
+ORD-2759-clzv,2025-07-30,Patricia Fisher,West,Office Supplies,Paper,2707.36,1,0.3,-387.57
+ORD-1496-fxGl,2025-06-12,Jamie Hughes DDS,North,Office Supplies,Binders,4323.93,2,0.3,993.16
+ORD-8965-jMkp,2024-04-19,Keith Fowler,East,Technology,Phones,1700.78,2,0.1,534.35
+ORD-4921-EiwW,2025-07-14,Eric Brown,East,Office Supplies,Art,2313.92,6,0.2,-121.83
+ORD-4521-mZrO,2024-12-23,John Watkins,West,Furniture,Chairs,2745.84,8,0.3,606.32
+ORD-6314-WnuY,2025-09-08,Steven Tapia,South,Furniture,Tables,283.84,9,0.0,73.41
+ORD-7512-ZmFb,2024-06-17,Samuel Walker,West,Technology,Copiers,1171.23,1,0.1,367.93
+ORD-3509-ITLy,2024-12-23,Christine Jones,North,Technology,Accessories,2232.16,8,0.0,552.66
+ORD-0117-twRM,2025-07-10,Melinda Pruitt,West,Technology,Copiers,4795.18,4,0.1,1542.62
+ORD-7348-FfHS,2024-12-18,Susan Levy,West,Technology,Phones,3219.95,7,0.1,1202.74
+ORD-0802-fCNa,2025-09-24,Briana Cowan,West,Office Supplies,Storage,3623.83,9,0.2,855.04
+ORD-4663-wmJZ,2025-09-13,Penny White,West,Office Supplies,Binders,265.32,5,0.2,60.93
+ORD-0575-LRpN,2025-02-10,Dana Mathis,East,Furniture,Bookcases,3706.16,5,0.0,1015.05
+ORD-5317-GShn,2025-05-16,Maria Hernandez,South,Office Supplies,Binders,4694.26,3,0.1,145.62
+ORD-5238-IBrf,2024-09-22,Eric Miller,South,Furniture,Tables,2844.65,10,0.3,-292.52
+ORD-3497-hoDi,2025-12-10,Briana Bates,South,Technology,Machines,370.83,10,0.2,24.53
+ORD-8020-cXVk,2025-08-28,Ashley Phillips,West,Furniture,Tables,3459.36,6,0.1,-464.92
+ORD-6697-kyDK,2025-09-15,Joseph Cooper,South,Technology,Accessories,2099.83,4,0.0,273.9
+ORD-8886-Gafn,2024-12-22,Scott Lopez,West,Technology,Machines,575.92,7,0.0,139.93
+ORD-6309-YkQQ,2025-09-30,Austin Stephens,East,Technology,Accessories,2477.84,2,0.1,647.36
+ORD-3398-aSHR,2025-02-27,Dustin Henderson,East,Furniture,Tables,2703.89,6,0.0,529.45
+ORD-6561-Ioys,2024-08-08,Jessica Owen,South,Furniture,Furnishings,1125.38,8,0.2,-6.42
+ORD-7450-qHqK,2024-02-06,Heidi James,North,Technology,Machines,3607.35,3,0.1,967.24
+ORD-2659-oVEH,2024-10-13,Scott Cox,West,Furniture,Tables,1811.95,6,0.0,556.99
+ORD-5800-Jxab,2023-12-18,Joseph Turner,North,Furniture,Chairs,2020.7,6,0.3,717.91
+ORD-6678-yjxF,2024-11-28,Brian Snow,North,Office Supplies,Paper,898.67,6,0.1,82.08
+ORD-1531-ixQt,2024-03-01,Madison Brown,West,Technology,Machines,3501.88,5,0.3,782.15
+ORD-6520-sKtY,2025-10-14,Christopher Miller,West,Office Supplies,Paper,2696.7,10,0.1,-177.85
+ORD-8006-wpra,2024-08-17,Andrew Davis,East,Furniture,Tables,3963.98,3,0.0,608.52
+ORD-3375-rRup,2025-08-25,Jeffrey Brown,North,Furniture,Chairs,340.66,9,0.2,50.39
+ORD-8679-reNz,2025-12-13,Allen Wilson MD,West,Technology,Phones,2984.65,4,0.3,-338.88
+ORD-1087-iOOG,2024-08-07,Mary Irwin,West,Technology,Copiers,1047.8,7,0.2,17.19
+ORD-9425-KonQ,2025-01-30,Loretta Williams,South,Technology,Machines,4730.32,7,0.0,1859.31
+ORD-4683-bXRX,2025-05-19,Kenneth Baker,South,Furniture,Bookcases,3577.17,10,0.1,794.02
+ORD-0335-mvEZ,2025-11-03,Dana Smith,West,Office Supplies,Storage,4408.64,6,0.2,-856.37
+ORD-9267-IGlv,2025-09-17,Deanna Cannon,West,Office Supplies,Storage,3868.27,1,0.1,52.7
+ORD-9696-ftgR,2025-04-26,Kelly Jones,East,Furniture,Tables,2619.26,6,0.3,351.76
+ORD-8476-TsSA,2025-03-23,Crystal King,West,Technology,Phones,4116.6,4,0.2,719.79
+ORD-9568-DYpM,2025-01-24,Elizabeth Johnson,East,Technology,Phones,246.61,8,0.1,-31.95
+ORD-9821-BbMN,2024-05-06,Jillian Walton,North,Technology,Copiers,61.47,6,0.3,16.66
+ORD-0866-NqBr,2025-02-09,Theresa Sutton,South,Technology,Machines,1208.85,6,0.3,410.59
+ORD-8685-ZshN,2024-05-11,Renee Hampton,North,Office Supplies,Art,3290.76,2,0.0,1210.03
+ORD-7464-FjOR,2025-05-06,Laura Graves,South,Office Supplies,Paper,1187.63,8,0.3,-154.82
+ORD-5782-QRkn,2025-07-12,Maria Perez,North,Technology,Accessories,3791.44,7,0.2,686.96
+ORD-1573-TLGd,2025-11-06,Jonathan Beck,West,Technology,Accessories,4694.61,8,0.0,990.17
+ORD-2485-CPik,2025-02-11,Matthew Olson,East,Furniture,Bookcases,1331.62,8,0.1,107.04
+ORD-0542-nVsQ,2024-11-13,Michael Conrad,South,Office Supplies,Paper,2689.0,8,0.0,737.1
+ORD-7684-HnBD,2024-04-22,Paul Stuart,East,Furniture,Chairs,4095.38,2,0.0,1625.23
+ORD-3063-fnZU,2024-07-03,David Taylor,North,Furniture,Bookcases,1301.5,9,0.2,-226.42
+ORD-0663-KUeK,2024-02-10,Jessica Smith,West,Technology,Phones,4004.84,7,0.1,-262.19
+ORD-7820-lDrU,2024-02-06,Lori Powell,North,Furniture,Bookcases,114.38,8,0.2,-11.22
+ORD-9400-CMRR,2024-05-25,Shawn Miller,East,Furniture,Bookcases,2077.9,10,0.3,-401.48
+ORD-8823-kFrG,2024-10-25,Michael Blevins,West,Office Supplies,Paper,3039.41,2,0.2,1044.23
+ORD-8496-FmqO,2025-01-31,Karen Cole,East,Office Supplies,Art,4528.64,4,0.2,629.05
+ORD-0733-PYxX,2025-04-03,Karen Gomez,North,Office Supplies,Paper,1283.6,7,0.3,329.93
+ORD-2638-voiu,2024-05-27,Lisa Thomas,East,Office Supplies,Storage,2134.9,9,0.0,-392.83
+ORD-0278-xvac,2024-05-22,Brian Scott,South,Furniture,Furnishings,4906.73,4,0.1,907.49
+ORD-9790-tYat,2025-04-13,Joshua Bray,West,Office Supplies,Art,3399.03,7,0.2,545.68
+ORD-0450-mYLB,2025-12-04,Amy Thomas,South,Furniture,Furnishings,1448.13,2,0.0,143.9
+ORD-3820-mXRv,2024-05-16,Laura Jackson,South,Technology,Copiers,1823.22,9,0.1,388.62
+ORD-5028-jdXG,2025-10-22,Johnathan Wilcox,South,Technology,Machines,1250.98,3,0.1,-223.46
+ORD-6882-teNl,2025-09-27,Heather Shaw,South,Technology,Phones,2705.48,2,0.0,-293.33
+ORD-7054-iash,2024-06-09,Brian Martin,North,Furniture,Chairs,64.54,4,0.1,20.23
+ORD-7203-gGPB,2024-02-15,Marcus Johnson,West,Technology,Phones,3686.26,6,0.0,1171.09
+ORD-9392-OSAG,2024-09-18,Monica Riggs,South,Furniture,Tables,3970.51,10,0.2,459.59
+ORD-9340-bSpM,2025-06-03,Susan Landry,East,Office Supplies,Binders,1204.46,2,0.0,28.88

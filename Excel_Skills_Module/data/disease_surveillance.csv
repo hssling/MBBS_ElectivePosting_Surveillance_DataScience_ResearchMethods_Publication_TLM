@@ -1,0 +1,201 @@
+Case ID,Date Reported,Week Number,District,Disease,Patient Age,Gender,Outcome
+647456,2025-01-01,1,West District,Dengue,56,F,Death
+84663,2025-04-01,14,South District,Typhoid,5,M,Recovered
+976098,2025-11-05,45,South District,Malaria,58,F,Recovered
+612638,2025-12-05,49,South District,Malaria,8,M,Referred
+743395,2025-11-13,46,Central,Typhoid,50,M,Referred
+850739,2025-05-14,20,South District,Typhoid,23,F,Recovered
+388877,2025-05-31,22,East District,Typhoid,42,M,Recovered
+605072,2025-05-28,22,East District,Typhoid,56,F,Death
+406730,2025-02-09,6,East District,Chikungunya,42,M,Recovered
+362948,2025-08-16,33,West District,Malaria,50,M,Referred
+8599,2025-07-17,29,Central,Dengue,24,F,Recovered
+336546,2025-02-18,8,West District,Chikungunya,8,F,Recovered
+113636,2025-01-24,4,Central,Dengue,77,F,Recovered
+282583,2025-11-25,48,West District,Cholera,43,M,Recovered
+735380,2024-12-30,1,Central,Chikungunya,20,M,Recovered
+761234,2025-05-08,19,East District,Chikungunya,24,F,Death
+981503,2025-07-08,28,Central,Chikungunya,34,M,Recovered
+25508,2025-07-11,28,West District,Dengue,39,F,Recovered
+361657,2025-10-16,42,North District,Dengue,75,F,Recovered
+608340,2025-02-06,6,South District,Cholera,34,M,Death
+754332,2025-06-10,24,South District,Malaria,37,F,Recovered
+700360,2025-01-15,3,Central,Cholera,44,F,Recovered
+472630,2025-03-20,12,East District,Cholera,38,F,Referred
+590807,2025-08-05,32,South District,Dengue,6,M,Recovered
+810303,2025-01-21,4,Central,Typhoid,67,F,Death
+13251,2025-10-14,42,North District,Typhoid,64,M,Death
+720296,2025-06-16,25,East District,Dengue,34,F,Recovered
+88587,2025-05-23,21,West District,Malaria,57,F,Recovered
+911161,2025-04-08,15,East District,Malaria,68,M,Referred
+742050,2025-12-07,49,East District,Cholera,38,F,Recovered
+602822,2025-05-30,22,Central,Typhoid,5,F,Recovered
+674028,2025-03-16,11,North District,Cholera,50,F,Recovered
+327309,2024-12-16,51,North District,Cholera,76,F,Recovered
+934622,2025-08-25,35,West District,Dengue,38,M,Referred
+708761,2025-03-03,10,North District,Dengue,1,F,Recovered
+287545,2025-10-08,41,Central,Typhoid,55,M,Recovered
+709885,2025-06-18,25,Central,Malaria,21,M,Death
+732067,2025-06-26,26,East District,Typhoid,59,F,Recovered
+276622,2025-01-23,4,East District,Dengue,9,M,Recovered
+307093,2025-07-30,31,South District,Cholera,27,M,Death
+433218,2025-02-06,6,West District,Chikungunya,47,F,Referred
+140252,2025-01-23,4,Central,Cholera,60,F,Recovered
+292203,2025-06-11,24,West District,Dengue,80,F,Referred
+459464,2025-03-01,9,West District,Dengue,77,F,Recovered
+854840,2025-05-28,22,South District,Cholera,26,F,Recovered
+672187,2025-03-05,10,East District,Chikungunya,46,F,Death
+266820,2025-04-27,17,West District,Cholera,52,F,Referred
+961438,2025-02-15,7,Central,Cholera,33,F,Referred
+432735,2025-08-09,32,West District,Dengue,21,F,Recovered
+864328,2025-06-09,24,Central,Dengue,79,M,Death
+711335,2025-01-01,1,South District,Chikungunya,74,M,Recovered
+818402,2025-05-11,19,East District,Typhoid,37,F,Death
+759737,2025-05-12,20,East District,Malaria,51,F,Recovered
+658155,2025-01-31,5,Central,Cholera,76,F,Death
+476652,2025-11-20,47,North District,Chikungunya,53,M,Death
+109464,2025-07-15,29,South District,Cholera,37,F,Death
+985476,2025-10-30,44,South District,Malaria,65,M,Recovered
+455783,2025-06-29,26,West District,Dengue,42,M,Recovered
+789234,2025-05-20,21,Central,Dengue,29,F,Recovered
+36990,2025-11-11,46,North District,Cholera,29,F,Recovered
+539763,2025-04-19,16,South District,Cholera,58,F,Recovered
+477779,2025-10-19,42,East District,Chikungunya,50,F,Death
+694857,2025-04-08,15,West District,Cholera,59,F,Death
+112789,2025-11-30,48,Central,Cholera,12,F,Recovered
+18927,2025-07-01,27,East District,Dengue,29,M,Recovered
+560864,2025-09-29,40,North District,Typhoid,9,F,Referred
+427103,2025-10-29,44,South District,Malaria,63,F,Recovered
+480825,2025-09-06,36,North District,Malaria,53,M,Recovered
+686372,2025-07-14,29,East District,Dengue,17,F,Death
+154877,2025-04-18,16,Central,Malaria,77,M,Recovered
+678547,2025-06-02,23,East District,Dengue,33,F,Recovered
+763512,2025-09-03,36,West District,Dengue,46,M,Recovered
+940022,2025-04-19,16,East District,Malaria,68,M,Recovered
+758910,2025-10-07,41,East District,Cholera,35,F,Recovered
+497230,2025-11-10,46,West District,Cholera,31,F,Recovered
+689265,2025-04-02,14,South District,Chikungunya,78,F,Recovered
+381618,2025-07-01,27,South District,Dengue,34,F,Recovered
+673584,2025-07-06,27,East District,Chikungunya,69,M,Referred
+526532,2025-09-20,38,West District,Malaria,12,M,Referred
+680498,2025-02-06,6,East District,Malaria,51,M,Recovered
+330107,2025-06-17,25,Central,Dengue,7,M,Referred
+201002,2025-01-10,2,Central,Dengue,9,M,Death
+932336,2025-05-14,20,Central,Cholera,22,F,Death
+559848,2025-06-26,26,Central,Malaria,40,M,Recovered
+977353,2025-02-05,6,South District,Typhoid,5,M,Referred
+166705,2025-04-11,15,West District,Dengue,14,M,Death
+746374,2025-01-21,4,East District,Cholera,36,M,Death
+260707,2025-10-12,41,Central,Typhoid,3,F,Recovered
+351776,2025-10-16,42,South District,Cholera,27,M,Referred
+843915,2025-01-05,1,East District,Dengue,48,F,Referred
+864475,2025-04-22,17,Central,Dengue,59,F,Recovered
+104930,2025-06-11,24,East District,Chikungunya,49,M,Referred
+596806,2025-06-05,23,West District,Cholera,29,F,Recovered
+750054,2025-12-02,49,South District,Chikungunya,29,M,Referred
+991244,2025-04-30,18,East District,Chikungunya,13,F,Death
+734394,2025-06-19,25,North District,Dengue,35,M,Recovered
+138068,2025-02-07,6,East District,Chikungunya,12,M,Recovered
+191682,2025-11-12,46,North District,Cholera,29,M,Recovered
+119661,2025-10-11,41,Central,Chikungunya,60,F,Referred
+180438,2025-08-28,35,South District,Chikungunya,28,F,Referred
+398442,2025-09-14,37,Central,Dengue,1,M,Recovered
+616625,2025-05-07,19,South District,Malaria,42,F,Recovered
+862543,2025-06-14,24,North District,Chikungunya,25,F,Recovered
+136485,2025-12-03,49,North District,Malaria,63,M,Death
+976118,2025-09-03,36,North District,Dengue,4,M,Recovered
+522047,2025-03-25,13,South District,Malaria,75,M,Recovered
+162513,2025-08-05,32,North District,Dengue,5,F,Referred
+504055,2025-07-02,27,East District,Cholera,47,F,Recovered
+565857,2025-06-25,26,East District,Cholera,18,M,Death
+994104,2025-11-09,45,South District,Chikungunya,39,M,Recovered
+849791,2025-05-05,19,East District,Malaria,79,M,Death
+693499,2025-10-23,43,East District,Dengue,42,M,Referred
+936973,2025-04-08,15,East District,Cholera,27,M,Recovered
+787730,2025-08-23,34,East District,Dengue,10,M,Referred
+984226,2025-07-23,30,East District,Dengue,71,F,Recovered
+582166,2025-08-11,33,North District,Cholera,16,F,Death
+435045,2025-01-10,2,Central,Dengue,32,M,Referred
+33016,2025-01-29,5,North District,Chikungunya,76,M,Recovered
+481409,2025-03-26,13,East District,Chikungunya,55,M,Recovered
+255582,2025-07-12,28,West District,Dengue,47,F,Recovered
+576758,2025-04-10,15,South District,Typhoid,80,F,Recovered
+309542,2025-06-21,25,Central,Dengue,11,M,Referred
+838430,2025-03-17,12,North District,Cholera,34,F,Recovered
+203033,2025-03-16,11,South District,Chikungunya,49,F,Death
+989057,2025-10-19,42,North District,Typhoid,14,M,Recovered
+84401,2025-09-26,39,Central,Cholera,11,F,Recovered
+35577,2025-10-04,40,Central,Chikungunya,20,M,Recovered
+107515,2024-12-22,51,North District,Typhoid,50,F,Recovered
+587603,2025-04-25,17,North District,Typhoid,20,F,Recovered
+48194,2025-01-23,4,Central,Malaria,76,F,Recovered
+842525,2025-09-01,36,North District,Dengue,9,M,Recovered
+655663,2025-07-12,28,Central,Dengue,30,F,Recovered
+690284,2025-05-25,21,Central,Malaria,2,F,Death
+978085,2025-10-30,44,South District,Typhoid,17,F,Death
+25610,2025-04-26,17,East District,Cholera,51,F,Recovered
+608187,2025-05-27,22,Central,Dengue,5,M,Recovered
+15885,2025-06-11,24,Central,Typhoid,53,F,Death
+648415,2025-11-02,44,East District,Cholera,26,M,Recovered
+58863,2025-11-04,45,North District,Typhoid,2,F,Death
+181157,2025-11-19,47,East District,Cholera,20,F,Referred
+576373,2025-08-23,34,Central,Dengue,20,M,Recovered
+246668,2025-06-23,26,North District,Dengue,10,M,Recovered
+705849,2025-11-08,45,East District,Cholera,77,M,Referred
+179850,2025-03-24,13,Central,Cholera,79,M,Recovered
+24370,2025-07-03,27,North District,Dengue,44,M,Recovered
+125950,2025-08-16,33,East District,Cholera,14,F,Recovered
+289572,2025-09-01,36,East District,Chikungunya,3,M,Death
+351837,2025-06-30,27,West District,Chikungunya,72,F,Referred
+850675,2025-04-25,17,South District,Dengue,11,F,Recovered
+203552,2025-02-22,8,East District,Typhoid,41,M,Referred
+999826,2025-04-14,16,Central,Chikungunya,79,M,Death
+815942,2025-08-10,32,South District,Typhoid,70,M,Recovered
+189231,2025-09-17,38,South District,Chikungunya,21,M,Recovered
+856952,2025-06-15,24,West District,Dengue,79,M,Referred
+994069,2025-03-21,12,Central,Typhoid,77,M,Referred
+963661,2025-03-05,10,West District,Chikungunya,26,F,Death
+592843,2025-09-15,38,South District,Dengue,76,F,Death
+895224,2025-10-02,40,East District,Chikungunya,77,F,Recovered
+874348,2025-01-05,1,South District,Dengue,39,F,Recovered
+185255,2025-02-08,6,North District,Dengue,1,M,Death
+349716,2025-10-20,43,West District,Cholera,53,M,Referred
+878405,2025-03-15,11,South District,Typhoid,1,F,Referred
+170138,2025-06-06,23,Central,Dengue,43,F,Referred
+977885,2025-07-18,29,East District,Dengue,67,M,Referred
+12161,2025-09-14,37,South District,Dengue,34,F,Referred
+772083,2025-03-01,9,North District,Dengue,77,F,Recovered
+718898,2025-10-26,43,East District,Typhoid,78,M,Recovered
+605233,2025-08-03,31,North District,Cholera,65,F,Recovered
+718776,2025-06-24,26,South District,Dengue,66,M,Recovered
+206452,2025-10-19,42,North District,Dengue,64,M,Referred
+15979,2025-10-29,44,East District,Cholera,44,F,Death
+949870,2025-06-15,24,Central,Dengue,53,M,Recovered
+618710,2025-03-15,11,East District,Cholera,50,M,Recovered
+615429,2025-05-31,22,East District,Typhoid,23,M,Recovered
+123504,2025-08-24,34,North District,Cholera,42,F,Death
+943603,2025-08-10,32,Central,Chikungunya,49,F,Recovered
+1207,2025-09-28,39,South District,Dengue,27,F,Death
+801043,2025-07-26,30,Central,Dengue,12,F,Death
+165419,2025-01-08,2,South District,Chikungunya,63,F,Recovered
+813107,2025-09-11,37,West District,Typhoid,26,M,Death
+536048,2025-10-20,43,Central,Chikungunya,20,M,Death
+454983,2025-02-15,7,Central,Malaria,54,F,Recovered
+302720,2025-03-29,13,North District,Malaria,51,F,Recovered
+848868,2025-10-29,44,North District,Cholera,73,M,Referred
+106646,2025-04-14,16,South District,Chikungunya,63,M,Recovered
+757340,2025-11-10,46,North District,Cholera,37,F,Death
+637563,2025-09-03,36,South District,Dengue,67,F,Recovered
+382849,2025-11-07,45,West District,Dengue,12,F,Referred
+258026,2025-03-01,9,West District,Chikungunya,15,M,Recovered
+394126,2025-02-20,8,East District,Typhoid,12,M,Death
+773156,2025-04-26,17,West District,Cholera,70,M,Recovered
+26533,2025-03-08,10,South District,Cholera,43,F,Death
+881338,2025-01-28,5,North District,Dengue,64,F,Recovered
+481148,2025-06-16,25,West District,Chikungunya,58,M,Recovered
+685637,2025-11-07,45,East District,Chikungunya,48,M,Death
+202066,2025-06-27,26,North District,Dengue,66,M,Referred
+537401,2025-05-20,21,West District,Chikungunya,54,M,Recovered
+323723,2025-06-04,23,West District,Typhoid,9,F,Recovered
+173648,2025-05-19,21,East District,Dengue,58,F,Referred
+990618,2025-09-07,36,North District,Dengue,5,M,Recovered

@@ -1,0 +1,6 @@
+district,total_afp_cases,investigated_within_48h_pct,adequate_stool_pct,stool_collected_pct,confirmed_polio,polio_compatible,followup_60d_done_pct,residual_paralysis_pct,notes
+Central,16,100,81.2,93.8,0,0,68.8,18.8,Synthetic example indicators for training.
+East,16,87.5,81.2,81.2,2,0,87.5,6.2,Synthetic example indicators for training.
+North,14,92.9,78.6,78.6,0,1,92.9,21.4,Synthetic example indicators for training.
+South,13,92.3,76.9,100,0,0,100,7.7,Synthetic example indicators for training.
+West,21,95.2,81,85.7,1,1,90.5,9.5,Synthetic example indicators for training.

@@ -1,0 +1,151 @@
+District,Age,Sex,TB_Type,HIV_Status,Outcome
+Dharwad,68,Male,Extra-pulmonary,Negative,Cured
+Tumakuru,64,Male,Pulmonary,Negative,Cured
+Mysuru,17,Female,Pulmonary,Positive,Cured
+Tumakuru,12,Male,Extra-pulmonary,Negative,Completed
+Tumakuru,22,Female,Extra-pulmonary,Negative,Cured
+Dharwad,17,Female,Pulmonary,Negative,Died
+Bengaluru Urban,10,Female,Extra-pulmonary,Negative,Cured
+Tumakuru,65,Female,Pulmonary,Negative,Completed
+Bengaluru Urban,22,Female,Pulmonary,Negative,Died
+Mysuru,50,Female,Pulmonary,Negative,Completed
+Tumakuru,14,Female,Pulmonary,Negative,Completed
+Dharwad,64,Female,Extra-pulmonary,Negative,Cured
+Mysuru,47,Female,Extra-pulmonary,Negative,Cured
+Mysuru,29,Male,Pulmonary,Positive,Completed
+Dharwad,76,Male,Pulmonary,Negative,Lost to follow-up
+Tumakuru,36,Male,Pulmonary,Negative,Completed
+Tumakuru,52,Male,Pulmonary,Negative,Completed
+Mysuru,76,Male,Pulmonary,Negative,Completed
+Tumakuru,7,Female,Extra-pulmonary,Negative,Completed
+Bengaluru Urban,29,Female,Extra-pulmonary,Negative,Cured
+Dharwad,11,Female,Extra-pulmonary,Negative,Completed
+Bengaluru Urban,33,Female,Extra-pulmonary,Negative,Lost to follow-up
+Tumakuru,6,Female,Pulmonary,Negative,Cured
+Mysuru,79,Female,Pulmonary,Negative,Completed
+Dharwad,32,Female,Pulmonary,Negative,Cured
+Tumakuru,51,Male,Pulmonary,Negative,Completed
+Tumakuru,75,Male,Pulmonary,Negative,Cured
+Mysuru,58,Male,Extra-pulmonary,Negative,Completed
+Mysuru,26,Male,Pulmonary,Negative,Completed
+Bengaluru Urban,46,Female,Extra-pulmonary,Negative,Cured
+Dharwad,29,Female,Extra-pulmonary,Negative,Completed
+Dharwad,4,Female,Extra-pulmonary,Positive,Completed
+Mysuru,13,Male,Extra-pulmonary,Negative,Lost to follow-up
+Bengaluru Urban,39,Female,Pulmonary,Negative,Cured
+Dharwad,15,Female,Extra-pulmonary,Negative,Cured
+Mysuru,29,Female,Extra-pulmonary,Negative,Cured
+Tumakuru,29,Male,Extra-pulmonary,Negative,Lost to follow-up
+Dharwad,75,Female,Pulmonary,Negative,Lost to follow-up
+Bengaluru Urban,32,Male,Pulmonary,Negative,Completed
+Bengaluru Urban,2,Male,Pulmonary,Negative,Died
+Bengaluru Urban,47,Male,Extra-pulmonary,Negative,Completed
+Tumakuru,78,Male,Extra-pulmonary,Positive,Completed
+Dharwad,22,Female,Pulmonary,Negative,Cured
+Dharwad,75,Male,Extra-pulmonary,Negative,Completed
+Tumakuru,27,Male,Pulmonary,Negative,Cured
+Dharwad,67,Female,Pulmonary,Negative,Died
+Tumakuru,56,Female,Extra-pulmonary,Negative,Completed
+Tumakuru,21,Male,Extra-pulmonary,Negative,Completed
+Tumakuru,47,Female,Extra-pulmonary,Negative,Cured
+Bengaluru Urban,59,Male,Extra-pulmonary,Negative,Cured
+Dharwad,6,Male,Pulmonary,Positive,Cured
+Tumakuru,19,Male,Pulmonary,Negative,Cured
+Dharwad,57,Male,Pulmonary,Negative,Cured
+Bengaluru Urban,69,Female,Pulmonary,Negative,Lost to follow-up
+Tumakuru,3,Male,Pulmonary,Negative,Completed
+Mysuru,1,Female,Extra-pulmonary,Negative,Cured
+Bengaluru Urban,58,Female,Pulmonary,Negative,Cured
+Mysuru,38,Female,Pulmonary,Negative,Cured
+Dharwad,15,Female,Pulmonary,Negative,Completed
+Dharwad,34,Male,Extra-pulmonary,Negative,Completed
+Bengaluru Urban,61,Female,Extra-pulmonary,Negative,Lost to follow-up
+Dharwad,35,Male,Extra-pulmonary,Positive,Completed
+Mysuru,64,Female,Extra-pulmonary,Negative,Lost to follow-up
+Tumakuru,25,Female,Pulmonary,Positive,Died
+Tumakuru,24,Male,Pulmonary,Negative,Cured
+Tumakuru,12,Male,Extra-pulmonary,Negative,Lost to follow-up
+Bengaluru Urban,18,Male,Extra-pulmonary,Negative,Cured
+Dharwad,15,Female,Pulmonary,Negative,Died
+Mysuru,27,Female,Pulmonary,Positive,Cured
+Dharwad,72,Male,Extra-pulmonary,Negative,Died
+Dharwad,60,Male,Extra-pulmonary,Negative,Died
+Dharwad,46,Male,Extra-pulmonary,Negative,Died
+Tumakuru,17,Male,Extra-pulmonary,Negative,Completed
+Mysuru,53,Female,Pulmonary,Negative,Cured
+Mysuru,8,Male,Pulmonary,Negative,Cured
+Dharwad,79,Male,Pulmonary,Negative,Cured
+Tumakuru,27,Male,Extra-pulmonary,Negative,Cured
+Tumakuru,46,Male,Extra-pulmonary,Negative,Completed
+Mysuru,50,Female,Pulmonary,Negative,Cured
+Tumakuru,71,Male,Pulmonary,Negative,Lost to follow-up
+Tumakuru,3,Female,Pulmonary,Negative,Completed
+Tumakuru,64,Male,Pulmonary,Negative,Died
+Bengaluru Urban,44,Male,Extra-pulmonary,Negative,Cured
+Dharwad,53,Female,Pulmonary,Negative,Died
+Mysuru,24,Male,Pulmonary,Negative,Lost to follow-up
+Mysuru,60,Female,Pulmonary,Negative,Completed
+Bengaluru Urban,3,Female,Pulmonary,Negative,Completed
+Dharwad,20,Male,Pulmonary,Negative,Completed
+Mysuru,46,Female,Pulmonary,Negative,Cured
+Tumakuru,15,Female,Pulmonary,Negative,Completed
+Mysuru,25,Female,Extra-pulmonary,Negative,Cured
+Tumakuru,78,Female,Extra-pulmonary,Negative,Cured
+Bengaluru Urban,71,Female,Extra-pulmonary,Negative,Cured
+Tumakuru,17,Female,Extra-pulmonary,Negative,Cured
+Mysuru,9,Female,Pulmonary,Negative,Cured
+Mysuru,38,Female,Extra-pulmonary,Negative,Cured
+Mysuru,48,Male,Extra-pulmonary,Positive,Lost to follow-up
+Bengaluru Urban,60,Male,Pulmonary,Negative,Completed
+Bengaluru Urban,63,Female,Pulmonary,Negative,Lost to follow-up
+Dharwad,2,Male,Extra-pulmonary,Negative,Cured
+Mysuru,72,Female,Extra-pulmonary,Negative,Cured
+Tumakuru,11,Female,Pulmonary,Negative,Completed
+Bengaluru Urban,64,Male,Extra-pulmonary,Negative,Cured
+Mysuru,77,Female,Pulmonary,Negative,Cured
+Mysuru,72,Female,Pulmonary,Negative,Completed
+Bengaluru Urban,21,Female,Pulmonary,Negative,Cured
+Dharwad,18,Female,Pulmonary,Negative,Completed
+Bengaluru Urban,64,Male,Extra-pulmonary,Negative,Completed
+Bengaluru Urban,38,Female,Pulmonary,Negative,Cured
+Tumakuru,32,Female,Pulmonary,Negative,Cured
+Tumakuru,11,Female,Extra-pulmonary,Negative,Completed
+Dharwad,45,Male,Pulmonary,Negative,Completed
+Mysuru,33,Female,Extra-pulmonary,Negative,Cured
+Bengaluru Urban,41,Male,Extra-pulmonary,Negative,Lost to follow-up
+Dharwad,8,Male,Extra-pulmonary,Negative,Cured
+Tumakuru,11,Female,Pulmonary,Positive,Completed
+Bengaluru Urban,51,Female,Extra-pulmonary,Negative,Lost to follow-up
+Mysuru,41,Male,Extra-pulmonary,Negative,Cured
+Tumakuru,17,Female,Pulmonary,Negative,Cured
+Tumakuru,76,Male,Extra-pulmonary,Negative,Cured
+Tumakuru,46,Male,Extra-pulmonary,Negative,Cured
+Dharwad,32,Female,Extra-pulmonary,Negative,Cured
+Mysuru,79,Female,Extra-pulmonary,Negative,Completed
+Bengaluru Urban,54,Male,Extra-pulmonary,Positive,Cured
+Dharwad,20,Male,Pulmonary,Positive,Completed
+Dharwad,33,Male,Extra-pulmonary,Negative,Lost to follow-up
+Dharwad,74,Male,Extra-pulmonary,Negative,Died
+Tumakuru,40,Female,Pulmonary,Negative,Completed
+Mysuru,32,Female,Pulmonary,Negative,Cured
+Dharwad,2,Female,Pulmonary,Negative,Completed
+Bengaluru Urban,33,Female,Extra-pulmonary,Negative,Completed
+Mysuru,77,Female,Pulmonary,Negative,Cured
+Bengaluru Urban,30,Male,Extra-pulmonary,Negative,Cured
+Mysuru,33,Female,Extra-pulmonary,Negative,Died
+Bengaluru Urban,77,Female,Pulmonary,Negative,Cured
+Tumakuru,26,Female,Pulmonary,Negative,Cured
+Dharwad,22,Female,Extra-pulmonary,Negative,Cured
+Bengaluru Urban,66,Female,Pulmonary,Negative,Cured
+Mysuru,38,Male,Extra-pulmonary,Negative,Died
+Dharwad,46,Male,Pulmonary,Negative,Completed
+Dharwad,15,Male,Pulmonary,Negative,Completed
+Mysuru,44,Female,Pulmonary,Negative,Cured
+Bengaluru Urban,49,Male,Extra-pulmonary,Negative,Cured
+Tumakuru,75,Male,Pulmonary,Negative,Completed
+Tumakuru,61,Female,Extra-pulmonary,Negative,Cured
+Bengaluru Urban,67,Female,Extra-pulmonary,Positive,Cured
+Dharwad,6,Female,Extra-pulmonary,Positive,Completed
+Dharwad,9,Male,Extra-pulmonary,Negative,Cured
+Dharwad,6,Male,Pulmonary,Negative,Completed
+Dharwad,73,Female,Extra-pulmonary,Negative,Cured

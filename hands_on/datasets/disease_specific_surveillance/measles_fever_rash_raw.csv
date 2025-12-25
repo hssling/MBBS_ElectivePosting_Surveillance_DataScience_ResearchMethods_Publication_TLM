@@ -1,0 +1,121 @@
+case_id,district,reporting_unit,subarea,age_years,sex,fever_present,rash_onset_date,report_date,mr_vaccine_doses,specimen_collected,specimen_date,measles_igm_result,epi_linked,outbreak_id,vitamin_a_given,final_classification,epi_week,report_delay_days
+MR-0001,East,UPHC-1,Area-2,11,M,Yes,26-05-2025,28-05-2025,1,Yes,30-05-2025,Negative,No,,Yes,Discarded,22,2
+MR-0002,North,UPHC-1,Area-8,16,F,Yes,19-03-2025,20-03-2025,1,Yes,20-03-2025,Negative,No,,Yes,Discarded,12,1
+MR-0003,East,CHC-1,Area-8,12,M,Yes,10-08-2025,10-08-2025,0,Yes,10-08-2025,Negative,No,,Yes,Discarded,32,0
+MR-0004,South,PHC-B,Area-9,0,M,Yes,15-03-2025,15-03-2025,1,Yes,15-03-2025,Positive,No,,Yes,Confirmed,11,0
+MR-0005,South,CHC-2,Area-8,17,F,Yes,18-08-2025,18-08-2025,1,Yes,18-08-2025,Negative,No,,Yes,Discarded,34,0
+MR-0006,East,UPHC-1,Area-4,0,M,Yes,24-09-2025,24-09-2025,0,No,,Not done,No,,No,Compatible,39,0
+MR-0007,South,PHC-C,Area-1,2,F,Yes,07-12-2025,12-12-2025,0,Yes,14-12-2025,Positive,No,,Yes,Confirmed,50,5
+MR-0008,South,PHC-C,Area-10,0,M,Yes,12-02-2025,14-02-2025,0,No,,Not done,No,,Yes,Compatible,7,2
+MR-0009,West,CHC-2,Area-5,24,F,Yes,26-09-2025,29-09-2025,1,Yes,29-09-2025,Pending,No,,No,Compatible,40,3
+MR-0010,Central,PHC-C,Area-1,16,M,Yes,31-01-2025,31-01-2025,0,Yes,02-02-2025,Positive,No,,No,Confirmed,5,0
+MR-0011,North,CHC-1,Area-10,16,M,Yes,30-04-2025,01-05-2025,2,No,,Not done,No,,Yes,Compatible,18,1
+MR-0012,South,PHC-C,Area-10,23,F,Yes,04-03-2025,04-03-2025,1,Yes,06-03-2025,Negative,No,,Yes,Discarded,10,0
+MR-0013,Central,PHC-C,Area-5,42,F,Yes,27-02-2025,27-02-2025,2,Yes,28-02-2025,Negative,No,,Yes,Discarded,9,0
+MR-0014,East,UPHC-1,Area-8,0,M,Yes,04-03-2025,04-03-2025,2,Yes,04-03-2025,Negative,No,,No,Discarded,10,0
+MR-0015,South,CHC-1,Area-1,0,F,Yes,16-01-2025,16-01-2025,0,Yes,16-01-2025,Negative,No,,Yes,Discarded,3,0
+MR-0016,East,CHC-1,Area-1,1,M,Yes,19-10-2025,19-10-2025,1,No,,Not done,No,,No,Compatible,42,0
+MR-0017,North,UPHC-1,Area-3,0,M,Yes,22-01-2025,22-01-2025,2,Yes,25-01-2025,Negative,No,,Yes,Discarded,4,0
+MR-0018,North,PHC-C,Area-7,0,M,Yes,22-05-2025,26-05-2025,1,Yes,26-05-2025,Negative,No,,No,Discarded,22,4
+MR-0019,West,PHC-A,Area-2,5,F,Yes,05-09-2025,06-09-2025,1,Yes,08-09-2025,Negative,No,,Yes,Discarded,36,1
+MR-0020,East,UPHC-2,Area-1,0,M,Yes,17-12-2025,21-12-2025,1,Yes,24-12-2025,Negative,No,,Yes,Discarded,51,4
+MR-0021,West,PHC-A,Area-7,13,F,Yes,30-10-2025,01-11-2025,0,No,,Not done,No,,Yes,Compatible,44,2
+MR-0022,South,CHC-2,Area-8,9,M,Yes,18-02-2025,21-02-2025,1,Yes,23-02-2025,Pending,No,,Yes,Compatible,8,3
+MR-0023,Central,PHC-C,Area-8,14,F,Yes,16-12-2025,16-12-2025,2,Yes,16-12-2025,Negative,No,,Yes,Discarded,51,0
+MR-0024,East,PHC-B,Area-8,15,F,Yes,20-08-2025,22-08-2025,2,Yes,23-08-2025,Negative,No,,Yes,Discarded,34,2
+MR-0025,West,PHC-A,Area-9,16,M,Yes,05-03-2025,08-03-2025,0,Yes,08-03-2025,Negative,No,,Yes,Discarded,10,3
+MR-0026,North,DH-1,Area-7,4,M,Yes,08-06-2025,08-06-2025,2,Yes,08-06-2025,Negative,No,,Yes,Discarded,23,0
+MR-0027,North,CHC-1,Area-6,34,M,Yes,21-11-2025,23-11-2025,1,Yes,26-11-2025,Negative,No,,No,Discarded,47,2
+MR-0028,West,PHC-C,Area-9,11,F,Yes,20-05-2025,22-05-2025,2,Yes,22-05-2025,Negative,No,,No,Discarded,21,2
+MR-0029,Central,UPHC-1,Area-4,0,M,Yes,07-03-2025,07-03-2025,0,Yes,08-03-2025,Negative,No,,Yes,Discarded,10,0
+MR-0030,Central,PHC-A,Area-1,0,F,Yes,06-11-2025,06-11-2025,2,Yes,06-11-2025,Positive,No,,Yes,Confirmed,45,0
+MR-0031,South,CHC-2,Area-8,0,M,Yes,04-12-2025,04-12-2025,2,Yes,04-12-2025,Negative,No,,Yes,Discarded,49,0
+MR-0032,North,CHC-1,Area-3,9,F,Yes,12-12-2025,13-12-2025,0,Yes,14-12-2025,Negative,No,,No,Discarded,50,1
+MR-0033,Central,CHC-2,Area-10,7,M,Yes,05-12-2025,07-12-2025,0,Yes,07-12-2025,Negative,No,,Yes,Discarded,49,2
+MR-0034,West,PHC-A,Area-5,3,M,Yes,05-11-2025,05-11-2025,2,No,,Not done,No,,Yes,Compatible,45,0
+MR-0035,South,DH-1,Area-9,33,F,Yes,10-06-2025,11-06-2025,0,Yes,13-06-2025,Positive,No,,No,Confirmed,24,1
+MR-0036,West,PHC-B,Area-1,15,M,Yes,10-03-2025,12-03-2025,1,Yes,14-03-2025,Pending,No,,No,Compatible,11,2
+MR-0037,Central,UPHC-1,Area-7,17,F,Yes,07-08-2025,09-08-2025,2,No,,Not done,No,,Yes,Compatible,32,2
+MR-0038,South,UPHC-1,Area-5,0,M,Yes,20-03-2025,24-03-2025,1,Yes,28-03-2025,Equivocal,No,,Yes,Compatible,13,4
+MR-0039,West,PHC-C,Area-5,0,M,Yes,17-06-2025,21-06-2025,1,Yes,21-06-2025,Negative,No,,Yes,Discarded,25,4
+MR-0040,West,PHC-B,Area-3,9,F,Yes,21-08-2025,21-08-2025,1,Yes,22-08-2025,Positive,No,,No,Confirmed,34,0
+MR-0041,East,PHC-C,Area-10,11,F,Yes,02-12-2025,06-12-2025,0,Yes,09-12-2025,Positive,No,,Yes,Confirmed,49,4
+MR-0042,West,UPHC-2,Area-4,0,F,Yes,13-04-2025,13-04-2025,2,No,,Not done,No,,Yes,Compatible,15,0
+MR-0043,South,DH-1,Area-9,6,M,Yes,31-03-2025,03-04-2025,1,Yes,03-04-2025,Positive,No,,Yes,Confirmed,14,3
+MR-0044,Central,DH-1,Area-5,9,M,Yes,18-09-2025,19-09-2025,0,Yes,20-09-2025,Positive,No,,Yes,Confirmed,38,1
+MR-0045,Central,PHC-B,Area-1,6,M,Yes,03-01-2025,04-01-2025,1,Yes,08-01-2025,Pending,No,,Yes,Compatible,1,1
+MR-0046,Central,CHC-2,Area-9,0,F,Yes,20-07-2025,20-07-2025,2,Yes,22-07-2025,Positive,No,,Yes,Confirmed,29,0
+MR-0047,West,PHC-B,Area-2,2,M,No,22-09-2025,23-09-2025,0,Yes,25-09-2025,Positive,No,,No,Confirmed,39,1
+MR-0048,North,UPHC-1,Area-3,6,M,Yes,15-07-2025,15-07-2025,2,Yes,16-07-2025,Negative,No,,No,Discarded,29,0
+MR-0049,South,CHC-1,Area-9,10,M,Yes,16-05-2025,19-05-2025,2,Yes,20-05-2025,Negative,No,,Yes,Discarded,21,3
+MR-0050,East,UPHC-1,Area-9,16,M,Yes,21-10-2025,25-10-2025,2,Yes,27-10-2025,Negative,No,,No,Discarded,43,4
+MR-0051,Central,UPHC-1,Area-10,21,M,Yes,12-05-2025,12-05-2025,2,Yes,13-05-2025,Negative,No,,Yes,Discarded,20,0
+MR-0052,East,DH-1,Area-5,5,M,Yes,09-09-2025,11-09-2025,2,Yes,12-09-2025,Negative,Yes,OB-03,Yes,Confirmed,37,2
+MR-0053,East,CHC-1,Area-8,3,F,Yes,14-06-2025,14-06-2025,2,Yes,16-06-2025,Negative,No,,Yes,Discarded,24,0
+MR-0054,North,PHC-C,Area-4,14,F,Yes,10-01-2025,10-01-2025,0,Yes,10-01-2025,Negative,No,,No,Discarded,2,0
+MR-0055,West,CHC-2,Area-8,16,M,Yes,07-07-2025,10-07-2025,2,Yes,12-07-2025,Negative,No,,No,Discarded,28,3
+MR-0056,South,PHC-B,Area-6,3,F,Yes,18-01-2025,19-01-2025,1,Yes,25-01-2025,Negative,No,,No,Discarded,3,1
+MR-0057,North,PHC-A,Area-1,18,F,Yes,26-11-2025,30-11-2025,1,Yes,30-11-2025,Negative,Yes,OB-02,No,Confirmed,48,4
+MR-0058,Central,CHC-2,Area-5,20,M,Yes,01-08-2025,01-08-2025,2,Yes,03-08-2025,Negative,Yes,OB-01,No,Confirmed,31,0
+MR-0059,North,UPHC-2,Area-5,24,M,No,12-05-2025,15-05-2025,2,Yes,15-05-2025,Positive,No,,Yes,Confirmed,20,3
+MR-0060,North,CHC-2,Area-3,30,M,Yes,22-06-2025,23-06-2025,2,No,,Not done,Yes,OB-03,No,Confirmed,26,1
+MR-0061,North,UPHC-2,Area-4,0,M,Yes,08-08-2025,11-08-2025,1,Yes,13-08-2025,Negative,No,,Yes,Discarded,33,3
+MR-0062,East,PHC-B,Area-6,9,F,Yes,03-04-2025,03-04-2025,1,Yes,06-04-2025,Positive,No,,Yes,Confirmed,14,0
+MR-0063,North,CHC-1,Area-1,9,F,Yes,13-04-2025,14-04-2025,1,Yes,17-04-2025,Negative,No,,Yes,Discarded,16,1
+MR-0064,Central,CHC-2,Area-2,7,M,Yes,29-05-2025,30-05-2025,1,Yes,01-06-2025,Negative,No,,Yes,Discarded,22,1
+MR-0065,East,PHC-C,Area-8,1,F,Yes,02-04-2025,02-04-2025,1,Yes,05-04-2025,Negative,No,,Yes,Discarded,14,0
+MR-0066,South,PHC-A,Area-4,0,M,Yes,26-09-2025,28-09-2025,0,Yes,28-09-2025,Negative,Yes,OB-02,Yes,Confirmed,39,2
+MR-0067,North,PHC-A,Area-7,10,F,Yes,06-02-2025,08-02-2025,0,Yes,12-02-2025,Negative,No,,Yes,Discarded,6,2
+MR-0068,East,DH-1,Area-6,0,F,Yes,20-10-2025,22-10-2025,2,Yes,24-10-2025,Positive,No,,Yes,Confirmed,43,2
+MR-0069,North,CHC-2,Area-6,10,M,Yes,04-05-2025,08-05-2025,1,Yes,11-05-2025,Negative,Yes,OB-01,No,Confirmed,19,4
+MR-0070,Central,PHC-C,Area-5,0,M,Yes,18-07-2025,22-07-2025,2,Yes,22-07-2025,Negative,No,,Yes,Discarded,30,4
+MR-0071,South,PHC-C,Area-5,0,F,Yes,25-02-2025,26-02-2025,1,Yes,26-02-2025,Positive,No,,Yes,Confirmed,9,1
+MR-0072,East,PHC-A,Area-9,11,F,Yes,17-05-2025,19-05-2025,0,Yes,21-05-2025,Negative,No,,Yes,Discarded,21,2
+MR-0073,North,DH-1,Area-10,10,M,Yes,25-09-2025,25-09-2025,0,Yes,26-09-2025,Equivocal,No,,Yes,Compatible,39,0
+MR-0074,North,PHC-A,Area-3,15,M,Yes,06-04-2025,07-04-2025,0,Yes,09-04-2025,Negative,No,,Yes,Discarded,15,1
+MR-0075,South,UPHC-2,Area-7,35,M,Yes,16-02-2025,16-02-2025,2,Yes,19-02-2025,Negative,No,,No,Discarded,7,0
+MR-0076,North,PHC-B,Area-10,12,F,Yes,04-07-2025,08-07-2025,0,No,,Not done,No,,Yes,Compatible,28,4
+MR-0077,West,PHC-C,Area-1,14,F,Yes,27-02-2025,01-03-2025,1,Yes,04-03-2025,Negative,No,,Yes,Discarded,9,2
+MR-0078,Central,PHC-C,Area-8,0,F,Yes,22-04-2025,23-04-2025,2,Yes,25-04-2025,Negative,No,,No,Discarded,17,1
+MR-0079,Central,UPHC-2,Area-5,0,F,Yes,09-06-2025,12-06-2025,2,No,,Not done,No,,Yes,Compatible,24,3
+MR-0080,South,PHC-A,Area-10,27,F,Yes,19-07-2025,19-07-2025,0,No,,Not done,No,,No,Compatible,29,0
+MR-0081,West,PHC-C,Area-6,0,F,Yes,15-08-2025,15-08-2025,0,Yes,17-08-2025,Positive,No,,Yes,Confirmed,33,0
+MR-0082,East,PHC-C,Area-9,0,M,Yes,28-08-2025,31-08-2025,0,No,,Not done,No,,No,Compatible,35,3
+MR-0083,North,PHC-C,Area-2,8,F,Yes,26-10-2025,27-10-2025,0,No,,Not done,No,,No,Compatible,44,1
+MR-0084,North,PHC-B,Area-2,7,M,Yes,24-01-2025,26-01-2025,0,Yes,26-01-2025,Negative,Yes,OB-02,No,Confirmed,4,2
+MR-0085,East,DH-1,Area-10,0,M,Yes,09-05-2025,09-05-2025,1,Yes,11-05-2025,Positive,No,,Yes,Confirmed,19,0
+MR-0086,East,CHC-1,Area-6,5,F,Yes,01-01-2025,02-01-2025,2,Yes,03-01-2025,Negative,No,,No,Discarded,1,1
+MR-0087,North,CHC-1,Area-6,23,F,Yes,04-01-2025,09-01-2025,1,Yes,12-01-2025,Negative,Yes,OB-02,No,Confirmed,2,5
+MR-0088,Central,CHC-1,Area-2,0,F,Yes,17-03-2025,20-03-2025,1,Yes,21-03-2025,Positive,No,,Yes,Confirmed,12,3
+MR-0089,West,DH-1,Area-3,0,M,Yes,31-07-2025,02-08-2025,0,Yes,02-08-2025,Negative,No,,No,Discarded,31,2
+MR-0090,East,PHC-C,Area-9,20,F,Yes,13-11-2025,14-11-2025,2,Yes,15-11-2025,Negative,No,,No,Discarded,46,1
+MR-0091,Central,PHC-C,Area-4,14,M,No,01-10-2025,02-10-2025,1,Yes,06-10-2025,Negative,No,,Yes,Discarded,40,1
+MR-0092,Central,PHC-C,Area-6,1,M,Yes,17-08-2025,17-08-2025,2,Yes,19-08-2025,Negative,No,,No,Discarded,33,0
+MR-0093,Central,PHC-C,Area-4,0,M,Yes,03-10-2025,05-10-2025,2,No,,Not done,No,,Yes,Compatible,40,2
+MR-0094,South,PHC-A,Area-3,0,F,Yes,02-03-2025,05-03-2025,1,Yes,06-03-2025,Negative,Yes,OB-01,Yes,Confirmed,10,3
+MR-0095,Central,CHC-2,Area-2,8,M,Yes,25-10-2025,25-10-2025,0,Yes,25-10-2025,Negative,No,,Yes,Discarded,43,0
+MR-0096,East,PHC-A,Area-10,22,F,Yes,12-11-2025,12-11-2025,0,Yes,14-11-2025,Negative,No,,Yes,Discarded,46,0
+MR-0097,West,PHC-B,Area-10,0,M,Yes,03-02-2025,03-02-2025,1,No,,Not done,No,,No,Compatible,6,0
+MR-0098,Central,PHC-B,Area-2,7,M,Yes,16-06-2025,16-06-2025,2,No,,Not done,Yes,OB-01,Yes,Confirmed,25,0
+MR-0099,North,PHC-C,Area-4,17,F,Yes,21-10-2025,22-10-2025,1,No,,Not done,No,,Yes,Compatible,43,1
+MR-0100,East,UPHC-2,Area-6,0,M,Yes,18-06-2025,18-06-2025,2,No,,Not done,No,,Yes,Compatible,25,0
+MR-0101,North,CHC-2,Area-4,21,F,Yes,25-10-2025,27-10-2025,1,Yes,27-10-2025,Negative,No,,Yes,Discarded,44,2
+MR-0102,South,DH-1,Area-8,0,F,Yes,28-11-2025,01-12-2025,0,Yes,02-12-2025,Negative,No,,No,Discarded,49,3
+MR-0103,East,PHC-C,Area-3,12,M,No,18-06-2025,19-06-2025,1,Yes,23-06-2025,Negative,No,,No,Discarded,25,1
+MR-0104,Central,DH-1,Area-1,11,F,Yes,22-01-2025,22-01-2025,1,Yes,25-01-2025,Positive,No,,Yes,Confirmed,4,0
+MR-0105,Central,PHC-A,Area-4,22,F,Yes,01-05-2025,01-05-2025,1,No,,Not done,No,,Yes,Compatible,18,0
+MR-0106,South,CHC-2,Area-6,15,F,Yes,18-03-2025,22-03-2025,1,Yes,24-03-2025,Negative,No,,Yes,Discarded,12,4
+MR-0107,South,UPHC-2,Area-2,0,F,Yes,17-06-2025,17-06-2025,0,Yes,19-06-2025,Equivocal,Yes,OB-02,Yes,Confirmed,25,0
+MR-0108,East,CHC-2,Area-9,0,F,Yes,27-07-2025,28-07-2025,2,Yes,30-07-2025,Negative,No,,Yes,Discarded,31,1
+MR-0109,Central,DH-1,Area-1,10,F,Yes,14-06-2025,14-06-2025,0,Yes,14-06-2025,Negative,No,,Yes,Discarded,24,0
+MR-0110,Central,PHC-C,Area-1,6,M,No,11-03-2025,14-03-2025,2,Yes,15-03-2025,Pending,Yes,OB-01,Yes,Confirmed,11,3
+MR-0111,South,PHC-A,Area-6,14,F,Yes,17-04-2025,17-04-2025,0,Yes,17-04-2025,Negative,No,,Yes,Discarded,16,0
+MR-0112,North,UPHC-2,Area-6,18,F,Yes,29-08-2025,31-08-2025,0,No,,Not done,No,,Yes,Compatible,35,2
+MR-0113,West,PHC-A,Area-3,16,F,Yes,10-01-2025,12-01-2025,1,Yes,14-01-2025,Positive,No,,Yes,Confirmed,2,2
+MR-0114,South,UPHC-2,Area-3,6,F,Yes,17-03-2025,22-03-2025,1,No,,Not done,No,,No,Compatible,12,5
+MR-0115,North,UPHC-1,Area-1,0,M,Yes,12-11-2025,13-11-2025,1,Yes,13-11-2025,Positive,No,,No,Confirmed,46,1
+MR-0116,North,UPHC-2,Area-7,3,F,Yes,05-02-2025,07-02-2025,1,Yes,10-02-2025,Negative,Yes,OB-02,Yes,Confirmed,6,2
+MR-0117,East,CHC-1,Area-4,13,F,Yes,27-05-2025,27-05-2025,2,Yes,29-05-2025,Negative,No,,No,Discarded,22,0
+MR-0118,South,DH-1,Area-2,0,M,Yes,15-03-2025,18-03-2025,1,Yes,18-03-2025,Negative,No,,No,Discarded,12,3
+MR-0119,East,PHC-B,Area-4,16,M,Yes,07-02-2025,07-02-2025,1,Yes,08-02-2025,Positive,No,,Yes,Confirmed,6,0
+MR-0120,South,CHC-1,Area-10,19,F,Yes,30-05-2025,30-05-2025,1,No,,Not done,No,,Yes,Compatible,22,0

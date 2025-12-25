@@ -1,0 +1,241 @@
+case_id,district,reporting_unit,subarea,age_years,sex,onset_date,report_date,fever_days_at_presentation,warning_signs,platelet_count,ns1_result,igm_result,lab_confirmed,clinical_classification,admitted,outcome,epi_week,report_delay_days,report_month
+DENG-0001,West,UPHC-1,Area-8,20,M,11-06-2025,11-06-2025,2,No,202879,Positive,Negative,Yes,DF,No,Recovered,24,0,2025-06
+DENG-0002,East,UPHC-2,Area-9,41,M,22-01-2025,22-01-2025,3,No,135555,Not done,Negative,No,DF,No,Recovered,4,0,2025-01
+DENG-0003,West,PHC-C,Area-3,1,F,26-09-2025,27-09-2025,3,No,187501,Not done,Negative,No,DF,No,Recovered,39,1,2025-09
+DENG-0004,East,DH-1,Area-6,22,F,25-03-2025,25-03-2025,3,No,234188,Negative,Not done,No,DF,No,Recovered,13,0,2025-03
+DENG-0005,North,PHC-A,Area-9,32,M,07-11-2025,07-11-2025,1,No,227628,Not done,Negative,No,DF,No,Recovered,45,0,2025-11
+DENG-0006,Central,PHC-B,Area-6,22,F,28-02-2025,28-02-2025,1,No,133949,Positive,Positive,Yes,DF,No,Recovered,9,0,2025-02
+DENG-0007,West,DH-1,Area-5,5,M,06-12-2025,06-12-2025,2,No,83118,Positive,Negative,Yes,DF,No,Recovered,49,0,2025-12
+DENG-0008,South,UPHC-2,Area-2,0,F,06-08-2025,06-08-2025,5,No,92553,Negative,Negative,No,DF,No,Recovered,32,0,2025-08
+DENG-0009,North,UPHC-2,Area-1,48,F,05-10-2025,07-10-2025,5,No,147855,Negative,Not done,No,DF,No,Recovered,41,2,2025-10
+DENG-0010,Central,CHC-2,Area-7,27,F,13-04-2025,13-04-2025,2,No,245427,Not done,Negative,No,DF,Yes,Recovered,15,0,2025-04
+DENG-0011,South,PHC-B,Area-10,42,F,14-11-2025,15-11-2025,1,No,124935,Positive,Positive,Yes,DF,Yes,Recovered,46,1,2025-11
+DENG-0012,North,CHC-1,Area-7,38,F,30-05-2025,02-06-2025,3,No,132201,Negative,Positive,Yes,DF,Yes,Recovered,23,3,2025-06
+DENG-0013,West,CHC-2,Area-8,33,M,13-07-2025,13-07-2025,3,Yes,131810,Positive,Positive,Yes,DHF,No,Recovered,28,0,2025-07
+DENG-0014,North,PHC-A,Area-7,18,M,14-07-2025,14-07-2025,3,No,135754,Positive,Negative,Yes,DF,No,Recovered,29,0,2025-07
+DENG-0015,South,CHC-2,Area-4,31,M,15-07-2025,17-07-2025,1,No,164382,Negative,Not done,No,DF,No,Recovered,29,2,2025-07
+DENG-0016,Central,PHC-A,Area-6,46,F,20-10-2025,20-10-2025,7,No,94597,Not done,Negative,No,DF,No,Recovered,43,0,2025-10
+DENG-0017,North,PHC-B,Area-3,25,F,06-03-2025,07-03-2025,4,No,224639,Negative,Not done,No,DF,No,Recovered,10,1,2025-03
+DENG-0018,West,PHC-B,Area-3,54,M,11-08-2025,11-08-2025,2,Yes,47589,Negative,Positive,Yes,DF,Yes,Admitted,33,0,2025-08
+DENG-0019,West,PHC-B,Area-6,0,M,31-07-2025,31-07-2025,2,No,301352,Positive,Negative,Yes,DF,No,Recovered,31,0,2025-07
+DENG-0020,South,PHC-A,Area-7,0,M,28-08-2025,28-08-2025,4,No,100453,Positive,Not done,Yes,DF,Yes,Referred,35,0,2025-08
+DENG-0021,South,DH-1,Area-10,39,F,22-07-2025,22-07-2025,3,No,252442,Positive,Negative,Yes,DF,No,Recovered,30,0,2025-07
+DENG-0022,East,UPHC-2,Area-3,10,M,21-08-2025,22-08-2025,3,Yes,103503,Not done,Not done,No,DHF,Yes,Recovered,34,1,2025-08
+DENG-0023,East,CHC-2,Area-3,56,F,26-09-2025,28-09-2025,3,No,142357,Positive,Negative,Yes,DF,No,Recovered,39,2,2025-09
+DENG-0024,Central,PHC-C,Area-2,45,M,28-09-2025,01-10-2025,2,Yes,148414,Positive,Negative,Yes,DF,Yes,Recovered,40,3,2025-10
+DENG-0025,South,PHC-B,Area-10,49,F,03-09-2025,04-09-2025,3,No,114328,Negative,Negative,No,DF,No,Recovered,36,1,2025-09
+DENG-0026,East,DH-1,Area-8,38,F,30-11-2025,02-12-2025,4,No,114959,Negative,Positive,Yes,DF,No,Recovered,49,2,2025-12
+DENG-0027,West,UPHC-2,Area-4,9,M,12-04-2025,13-04-2025,3,No,164966,Negative,Not done,No,DF,No,Recovered,15,1,2025-04
+DENG-0028,North,UPHC-2,Area-10,0,F,28-03-2025,28-03-2025,3,No,166138,Positive,Negative,Yes,DF,No,Recovered,13,0,2025-03
+DENG-0029,Central,CHC-1,Area-8,47,M,25-04-2025,25-04-2025,4,No,76870,Negative,Positive,Yes,DF,No,Recovered,17,0,2025-04
+DENG-0030,Central,PHC-A,Area-5,0,F,25-03-2025,28-03-2025,1,No,291142,Negative,Not done,No,DF,Yes,Recovered,13,3,2025-03
+DENG-0031,North,UPHC-1,Area-4,49,M,01-04-2025,01-04-2025,2,Yes,126687,Positive,Negative,Yes,DF,Yes,Recovered,14,0,2025-04
+DENG-0032,South,CHC-1,Area-6,34,F,05-10-2025,08-10-2025,3,No,168608,Negative,Not done,No,DF,Yes,Recovered,41,3,2025-10
+DENG-0033,West,PHC-C,Area-1,22,M,01-04-2025,02-04-2025,2,No,130556,Positive,Not done,Yes,DF,No,Recovered,14,1,2025-04
+DENG-0034,Central,PHC-C,Area-2,31,F,19-06-2025,19-06-2025,2,Yes,79061,Not done,Negative,No,DSS,Yes,Recovered,25,0,2025-06
+DENG-0035,North,PHC-A,Area-10,31,M,03-09-2025,04-09-2025,4,No,145316,Not done,Negative,No,DF,No,Recovered,36,1,2025-09
+DENG-0036,Central,UPHC-2,Area-3,20,F,24-11-2025,28-11-2025,2,No,164838,Positive,Not done,Yes,DF,Yes,Recovered,48,4,2025-11
+DENG-0037,South,PHC-B,Area-2,46,M,24-03-2025,27-03-2025,1,No,164197,Negative,Negative,No,DF,No,Recovered,13,3,2025-03
+DENG-0038,South,UPHC-2,Area-9,46,M,06-07-2025,06-07-2025,2,No,209267,Negative,Negative,No,DF,Yes,Recovered,27,0,2025-07
+DENG-0039,South,DH-1,Area-10,26,F,05-06-2025,05-06-2025,3,No,177497,Not done,Not done,No,DF,No,Recovered,23,0,2025-06
+DENG-0040,West,PHC-A,Area-9,14,M,16-08-2025,17-08-2025,3,No,203735,Negative,Positive,Yes,DF,No,Recovered,33,1,2025-08
+DENG-0041,South,CHC-2,Area-2,44,M,15-08-2025,15-08-2025,3,No,164460,Negative,Not done,No,DF,No,Recovered,33,0,2025-08
+DENG-0042,East,PHC-A,Area-9,0,F,25-10-2025,27-10-2025,3,No,177718,Positive,Negative,Yes,DF,No,Recovered,44,2,2025-10
+DENG-0043,North,UPHC-2,Area-3,31,M,18-04-2025,20-04-2025,2,No,151728,Positive,Not done,Yes,DF,No,Recovered,16,2,2025-04
+DENG-0044,North,CHC-2,Area-1,35,F,03-05-2025,03-05-2025,1,No,220171,Negative,Negative,No,DF,No,Recovered,18,0,2025-05
+DENG-0045,West,PHC-A,Area-10,10,M,28-08-2025,29-08-2025,2,No,182744,Negative,Negative,No,DF,No,Recovered,35,1,2025-08
+DENG-0046,South,UPHC-2,Area-3,39,F,04-04-2025,04-04-2025,2,No,156305,Not done,Not done,No,DF,No,Recovered,14,0,2025-04
+DENG-0047,West,UPHC-2,Area-7,23,F,27-10-2025,28-10-2025,2,No,154664,Not done,Positive,Yes,DF,No,Recovered,44,1,2025-10
+DENG-0048,West,DH-1,Area-1,15,M,07-07-2025,08-07-2025,3,No,158991,Negative,Negative,No,DF,No,Recovered,28,1,2025-07
+DENG-0049,Central,CHC-1,Area-2,39,M,12-03-2025,14-03-2025,3,No,166674,Negative,Not done,No,DF,No,Recovered,11,2,2025-03
+DENG-0050,North,DH-1,Area-9,6,F,22-11-2025,24-11-2025,4,No,161900,Not done,Not done,No,DF,No,Recovered,48,2,2025-11
+DENG-0051,Central,UPHC-1,Area-6,37,F,02-10-2025,02-10-2025,2,No,134263,Not done,Not done,No,DF,No,Recovered,40,0,2025-10
+DENG-0052,Central,CHC-2,Area-10,0,M,29-07-2025,30-07-2025,5,No,207069,Not done,Negative,No,DF,No,Recovered,31,1,2025-07
+DENG-0053,East,PHC-C,Area-2,28,M,06-08-2025,06-08-2025,3,No,210544,Not done,Negative,No,DF,No,Recovered,32,0,2025-08
+DENG-0054,North,PHC-C,Area-9,24,M,11-10-2025,11-10-2025,3,No,263112,Negative,Negative,No,DF,No,Recovered,41,0,2025-10
+DENG-0055,North,CHC-2,Area-9,15,F,08-10-2025,09-10-2025,3,No,131800,Negative,Negative,No,DF,No,Recovered,41,1,2025-10
+DENG-0056,East,UPHC-1,Area-10,30,F,13-08-2025,16-08-2025,2,No,201654,Negative,Negative,No,DF,Yes,Recovered,33,3,2025-08
+DENG-0057,North,PHC-A,Area-1,22,M,15-01-2025,15-01-2025,1,No,59997,Positive,Positive,Yes,DF,No,Recovered,3,0,2025-01
+DENG-0058,North,CHC-1,Area-2,40,F,12-10-2025,13-10-2025,2,Yes,138854,Negative,Positive,Yes,DF,No,Recovered,42,1,2025-10
+DENG-0059,East,PHC-A,Area-6,32,F,04-08-2025,05-08-2025,4,No,84887,Negative,Negative,No,DF,No,Recovered,32,1,2025-08
+DENG-0060,East,CHC-1,Area-2,31,F,14-06-2025,15-06-2025,3,No,110861,Negative,Negative,No,DF,Yes,Recovered,24,1,2025-06
+DENG-0061,Central,UPHC-2,Area-1,28,M,27-06-2025,27-06-2025,2,No,183272,Positive,Negative,Yes,DF,No,Recovered,26,0,2025-06
+DENG-0062,Central,UPHC-1,Area-9,16,M,13-11-2025,13-11-2025,1,No,130817,Negative,Negative,No,DF,No,Recovered,46,0,2025-11
+DENG-0063,South,PHC-A,Area-7,19,M,11-11-2025,11-11-2025,1,No,123290,Negative,Not done,No,DF,No,Recovered,46,0,2025-11
+DENG-0064,South,UPHC-1,Area-9,27,F,12-02-2025,15-02-2025,4,No,138335,Negative,Not done,No,DF,No,Recovered,7,3,2025-02
+DENG-0065,North,PHC-A,Area-10,21,M,04-11-2025,04-11-2025,2,No,205129,Positive,Negative,Yes,DF,No,Recovered,45,0,2025-11
+DENG-0066,South,PHC-A,Area-2,41,M,30-10-2025,30-10-2025,2,No,113691,Negative,Not done,No,DF,No,Recovered,44,0,2025-10
+DENG-0067,East,DH-1,Area-9,25,F,27-09-2025,01-10-2025,2,No,162021,Positive,Not done,Yes,DF,No,Recovered,40,4,2025-10
+DENG-0068,Central,PHC-A,Area-1,30,F,07-03-2025,07-03-2025,4,Yes,38382,Positive,Negative,Yes,DF,Yes,Admitted,10,0,2025-03
+DENG-0069,Central,PHC-C,Area-4,1,M,23-07-2025,24-07-2025,4,No,210093,Negative,Positive,Yes,DF,No,Recovered,30,1,2025-07
+DENG-0070,Central,PHC-B,Area-3,39,M,10-06-2025,12-06-2025,1,No,211635,Not done,Negative,No,DF,No,Recovered,24,2,2025-06
+DENG-0071,East,CHC-2,Area-3,14,M,02-06-2025,04-06-2025,4,No,64059,Negative,Positive,Yes,DF,No,Recovered,23,2,2025-06
+DENG-0072,West,CHC-2,Area-8,7,M,11-07-2025,11-07-2025,2,No,222481,Negative,Negative,No,DF,No,Recovered,28,0,2025-07
+DENG-0073,West,UPHC-2,Area-2,50,M,26-08-2025,26-08-2025,2,No,131408,Not done,Negative,No,DF,No,Recovered,35,0,2025-08
+DENG-0074,South,DH-1,Area-9,35,M,10-01-2025,11-01-2025,2,No,177996,Negative,Not done,No,DF,No,Recovered,2,1,2025-01
+DENG-0075,East,UPHC-1,Area-9,39,M,27-10-2025,30-10-2025,2,No,113360,Not done,Negative,No,DF,No,Recovered,44,3,2025-10
+DENG-0076,East,CHC-1,Area-7,31,F,06-06-2025,06-06-2025,1,No,185412,Positive,Negative,Yes,DF,No,Recovered,23,0,2025-06
+DENG-0077,South,PHC-A,Area-1,22,F,19-08-2025,19-08-2025,4,No,305324,Negative,Not done,No,DF,Yes,Recovered,34,0,2025-08
+DENG-0078,East,DH-1,Area-6,19,M,07-04-2025,08-04-2025,2,No,171994,Positive,Not done,Yes,DF,No,Recovered,15,1,2025-04
+DENG-0079,East,CHC-2,Area-7,36,F,14-11-2025,16-11-2025,3,No,139708,Negative,Not done,No,DF,No,Recovered,46,2,2025-11
+DENG-0080,North,PHC-B,Area-4,42,M,24-01-2025,26-01-2025,3,No,152231,Not done,Not done,No,DF,No,Recovered,4,2,2025-01
+DENG-0081,West,CHC-2,Area-4,22,F,27-06-2025,27-06-2025,3,No,84203,Negative,Not done,No,DF,No,Recovered,26,0,2025-06
+DENG-0082,Central,CHC-1,Area-5,57,F,23-05-2025,23-05-2025,1,No,244692,Negative,Negative,No,DF,Yes,Admitted,21,0,2025-05
+DENG-0083,West,PHC-C,Area-10,20,F,13-02-2025,14-02-2025,1,No,182208,Positive,Not done,Yes,DF,No,Recovered,7,1,2025-02
+DENG-0084,Central,CHC-1,Area-1,1,F,04-09-2025,06-09-2025,3,Yes,89476,Not done,Positive,Yes,DF,Yes,Recovered,36,2,2025-09
+DENG-0085,East,UPHC-2,Area-6,0,M,05-08-2025,05-08-2025,1,No,109102,Negative,Negative,No,DF,Yes,Recovered,32,0,2025-08
+DENG-0086,North,PHC-B,Area-4,0,M,05-03-2025,06-03-2025,3,No,165840,Positive,Negative,Yes,DF,No,Recovered,10,1,2025-03
+DENG-0087,South,DH-1,Area-6,17,M,14-03-2025,14-03-2025,1,No,216259,Not done,Positive,Yes,DF,No,Recovered,11,0,2025-03
+DENG-0088,Central,PHC-A,Area-1,20,M,27-09-2025,30-09-2025,3,No,101695,Negative,Positive,Yes,DF,No,Recovered,40,3,2025-09
+DENG-0089,North,PHC-B,Area-10,34,F,16-10-2025,17-10-2025,5,No,226237,Negative,Positive,Yes,DF,No,Recovered,42,1,2025-10
+DENG-0090,East,UPHC-1,Area-5,23,M,04-06-2025,06-06-2025,4,No,159960,Positive,Negative,Yes,DF,Yes,Recovered,23,2,2025-06
+DENG-0091,North,PHC-B,Area-10,37,M,22-02-2025,23-02-2025,1,No,113836,Positive,Positive,Yes,DF,No,Recovered,8,1,2025-02
+DENG-0092,South,UPHC-2,Area-2,24,F,24-06-2025,25-06-2025,4,No,139277,Not done,Negative,No,DF,No,Recovered,26,1,2025-06
+DENG-0093,North,UPHC-1,Area-6,24,F,06-09-2025,06-09-2025,5,No,261170,Negative,Not done,No,DF,No,Recovered,36,0,2025-09
+DENG-0094,North,CHC-1,Area-7,14,F,31-08-2025,31-08-2025,6,No,88648,Not done,Negative,No,DF,Yes,Referred,35,0,2025-08
+DENG-0095,North,CHC-1,Area-8,46,F,13-02-2025,15-02-2025,3,No,124745,Positive,Negative,Yes,DF,No,Recovered,7,2,2025-02
+DENG-0096,East,DH-1,Area-1,0,F,18-04-2025,19-04-2025,1,No,217392,Negative,Positive,Yes,DF,No,Recovered,16,1,2025-04
+DENG-0097,West,UPHC-2,Area-7,28,M,14-03-2025,15-03-2025,3,Yes,99963,Negative,Not done,No,DSS,Yes,Recovered,11,1,2025-03
+DENG-0098,South,UPHC-1,Area-2,21,F,23-07-2025,23-07-2025,5,No,121481,Negative,Positive,Yes,DF,No,Recovered,30,0,2025-07
+DENG-0099,Central,PHC-B,Area-5,36,M,19-08-2025,19-08-2025,2,No,218063,Negative,Negative,No,DF,No,Recovered,34,0,2025-08
+DENG-0100,South,CHC-2,Area-1,23,M,16-03-2025,18-03-2025,4,No,220676,Negative,Negative,No,DF,Yes,Recovered,12,2,2025-03
+DENG-0101,West,PHC-A,Area-1,24,F,18-10-2025,21-10-2025,2,No,183226,Negative,Not done,No,DF,Yes,Recovered,43,3,2025-10
+DENG-0102,East,PHC-C,Area-8,19,M,11-09-2025,11-09-2025,3,Yes,126371,Not done,Not done,No,DHF,Yes,Recovered,37,0,2025-09
+DENG-0103,West,UPHC-1,Area-8,46,M,07-04-2025,09-04-2025,1,Yes,103937,Positive,Not done,Yes,DF,Yes,Recovered,15,2,2025-04
+DENG-0104,Central,CHC-1,Area-9,24,M,18-03-2025,19-03-2025,1,No,180657,Negative,Negative,No,DF,Yes,Admitted,12,1,2025-03
+DENG-0105,Central,DH-1,Area-8,55,F,14-09-2025,15-09-2025,3,No,92843,Negative,Negative,No,DF,No,Recovered,38,1,2025-09
+DENG-0106,East,DH-1,Area-6,28,F,05-08-2025,08-08-2025,2,No,238028,Positive,Negative,Yes,DF,No,Recovered,32,3,2025-08
+DENG-0107,Central,PHC-A,Area-2,24,M,03-10-2025,03-10-2025,1,Yes,132862,Positive,Positive,Yes,DF,Yes,Admitted,40,0,2025-10
+DENG-0108,West,DH-1,Area-8,21,F,20-07-2025,22-07-2025,2,No,152022,Not done,Negative,No,DF,No,Recovered,30,2,2025-07
+DENG-0109,South,UPHC-2,Area-3,33,M,01-03-2025,02-03-2025,3,Yes,141374,Positive,Not done,Yes,DF,No,Recovered,9,1,2025-03
+DENG-0110,Central,PHC-A,Area-2,14,F,06-04-2025,07-04-2025,2,No,230219,Positive,Not done,Yes,DF,Yes,Recovered,15,1,2025-04
+DENG-0111,North,CHC-1,Area-8,26,M,16-09-2025,19-09-2025,3,No,272555,Negative,Negative,No,DF,No,Recovered,38,3,2025-09
+DENG-0112,East,DH-1,Area-6,24,M,27-08-2025,28-08-2025,4,No,250633,Positive,Negative,Yes,DF,No,Recovered,35,1,2025-08
+DENG-0113,North,PHC-A,Area-2,29,F,26-07-2025,27-07-2025,2,Yes,59952,Positive,Negative,Yes,DSS,No,Recovered,30,1,2025-07
+DENG-0114,West,PHC-A,Area-6,29,F,05-03-2025,08-03-2025,4,Yes,34067,Positive,Negative,Yes,DF,No,Recovered,10,3,2025-03
+DENG-0115,Central,CHC-2,Area-7,30,M,04-08-2025,06-08-2025,1,No,192537,Positive,Negative,Yes,DF,No,Recovered,32,2,2025-08
+DENG-0116,Central,DH-1,Area-5,25,M,11-08-2025,13-08-2025,5,No,137818,Negative,Negative,No,DF,No,Recovered,33,2,2025-08
+DENG-0117,North,PHC-C,Area-8,49,F,19-07-2025,19-07-2025,4,No,263052,Not done,Positive,Yes,DF,No,Recovered,29,0,2025-07
+DENG-0118,South,UPHC-2,Area-6,30,M,23-03-2025,24-03-2025,2,No,254615,Negative,Positive,Yes,DF,No,Recovered,13,1,2025-03
+DENG-0119,South,UPHC-1,Area-4,65,M,08-08-2025,09-08-2025,2,Yes,121305,Negative,Negative,No,DHF,Yes,Recovered,32,1,2025-08
+DENG-0120,North,PHC-B,Area-3,24,F,26-09-2025,27-09-2025,3,No,156067,Negative,Not done,No,DF,No,Recovered,39,1,2025-09
+DENG-0121,East,PHC-C,Area-3,39,M,06-08-2025,08-08-2025,3,No,123774,Positive,Negative,Yes,DF,No,Recovered,32,2,2025-08
+DENG-0122,North,CHC-2,Area-9,12,M,06-04-2025,07-04-2025,4,No,154267,Negative,Negative,No,DF,Yes,Recovered,15,1,2025-04
+DENG-0123,West,CHC-1,Area-4,46,M,08-11-2025,10-11-2025,1,No,152601,Negative,Negative,No,DF,Yes,Recovered,46,2,2025-11
+DENG-0124,East,PHC-B,Area-8,12,M,26-02-2025,26-02-2025,3,No,217484,Negative,Not done,No,DF,No,Recovered,9,0,2025-02
+DENG-0125,East,PHC-B,Area-4,31,M,20-12-2025,23-12-2025,1,No,116134,Negative,Negative,No,DF,No,Recovered,52,3,2025-12
+DENG-0126,Central,CHC-2,Area-6,19,F,05-04-2025,07-04-2025,2,No,21078,Positive,Negative,Yes,DF,Yes,Recovered,15,2,2025-04
+DENG-0127,West,UPHC-2,Area-7,31,M,19-09-2025,20-09-2025,4,No,76750,Not done,Negative,No,DF,No,Recovered,38,1,2025-09
+DENG-0128,South,CHC-1,Area-5,20,F,17-10-2025,18-10-2025,1,Yes,136716,Not done,Negative,No,DF,Yes,Recovered,42,1,2025-10
+DENG-0129,East,DH-1,Area-8,11,M,27-09-2025,29-09-2025,1,No,128936,Not done,Negative,No,DF,No,Recovered,40,2,2025-09
+DENG-0130,Central,UPHC-1,Area-10,19,M,17-07-2025,19-07-2025,3,No,175294,Positive,Not done,Yes,DF,No,Recovered,29,2,2025-07
+DENG-0131,Central,CHC-1,Area-9,48,F,22-06-2025,23-06-2025,4,No,105611,Negative,Not done,No,DF,No,Recovered,26,1,2025-06
+DENG-0132,West,UPHC-1,Area-10,31,M,15-03-2025,17-03-2025,3,No,98389,Negative,Not done,No,DF,No,Recovered,12,2,2025-03
+DENG-0133,North,CHC-1,Area-1,3,F,09-07-2025,10-07-2025,1,No,113880,Positive,Not done,Yes,DF,No,Recovered,28,1,2025-07
+DENG-0134,East,UPHC-2,Area-8,41,M,15-07-2025,18-07-2025,1,No,103639,Not done,Positive,Yes,DF,No,Recovered,29,3,2025-07
+DENG-0135,Central,DH-1,Area-8,9,F,28-10-2025,30-10-2025,3,No,134502,Negative,Negative,No,DF,Yes,Recovered,44,2,2025-10
+DENG-0136,North,UPHC-2,Area-5,35,F,10-06-2025,10-06-2025,1,No,132149,Positive,Negative,Yes,DF,No,Recovered,24,0,2025-06
+DENG-0137,East,PHC-B,Area-4,32,M,20-01-2025,24-01-2025,3,No,202898,Not done,Negative,No,DF,No,Recovered,4,4,2025-01
+DENG-0138,East,PHC-A,Area-1,33,F,14-03-2025,14-03-2025,3,No,110575,Positive,Negative,Yes,DF,No,Recovered,11,0,2025-03
+DENG-0139,South,UPHC-2,Area-9,53,M,03-09-2025,05-09-2025,2,Yes,95518,Negative,Not done,No,DF,No,Recovered,36,2,2025-09
+DENG-0140,South,UPHC-2,Area-9,10,M,11-09-2025,11-09-2025,5,Yes,149794,Positive,Negative,Yes,DSS,No,Recovered,37,0,2025-09
+DENG-0141,Central,CHC-2,Area-1,33,M,30-01-2025,02-02-2025,3,No,209488,Positive,Not done,Yes,DF,No,Recovered,5,3,2025-02
+DENG-0142,East,PHC-B,Area-6,44,F,16-09-2025,17-09-2025,4,No,156514,Not done,Negative,No,DF,No,Recovered,38,1,2025-09
+DENG-0143,Central,DH-1,Area-6,13,F,14-10-2025,14-10-2025,4,No,222788,Negative,Not done,No,DF,Yes,Recovered,42,0,2025-10
+DENG-0144,East,CHC-1,Area-2,12,F,13-08-2025,13-08-2025,2,Yes,108995,Positive,Not done,Yes,DF,No,Recovered,33,0,2025-08
+DENG-0145,Central,PHC-C,Area-6,19,F,22-11-2025,22-11-2025,2,No,162284,Negative,Not done,No,DF,No,Recovered,47,0,2025-11
+DENG-0146,West,PHC-C,Area-9,29,M,08-11-2025,08-11-2025,2,No,133325,Not done,Negative,No,DF,No,Recovered,45,0,2025-11
+DENG-0147,Central,PHC-C,Area-4,1,F,17-06-2025,17-06-2025,3,No,97567,Not done,Negative,No,DF,No,Recovered,25,0,2025-06
+DENG-0148,South,PHC-C,Area-8,32,F,02-10-2025,02-10-2025,2,No,161286,Not done,Negative,No,DF,No,Recovered,40,0,2025-10
+DENG-0149,South,PHC-C,Area-10,1,F,06-04-2025,07-04-2025,5,No,260311,Not done,Not done,No,DF,No,Recovered,15,1,2025-04
+DENG-0150,North,UPHC-1,Area-5,44,F,13-06-2025,14-06-2025,2,No,118090,Negative,Positive,Yes,DF,No,Recovered,24,1,2025-06
+DENG-0151,South,PHC-A,Area-2,32,F,16-08-2025,16-08-2025,3,No,157989,Negative,Negative,No,DF,No,Recovered,33,0,2025-08
+DENG-0152,North,PHC-C,Area-3,54,M,17-06-2025,17-06-2025,2,No,92827,Not done,Negative,No,DF,No,Recovered,25,0,2025-06
+DENG-0153,North,PHC-B,Area-2,34,F,18-12-2025,19-12-2025,2,No,84742,Positive,Negative,Yes,DF,No,Recovered,51,1,2025-12
+DENG-0154,South,UPHC-1,Area-4,19,F,10-08-2025,11-08-2025,5,No,121701,Positive,Not done,Yes,DF,No,Recovered,33,1,2025-08
+DENG-0155,Central,DH-1,Area-7,11,F,22-07-2025,24-07-2025,2,No,140250,Negative,Positive,Yes,DF,No,Recovered,30,2,2025-07
+DENG-0156,South,UPHC-2,Area-3,27,M,13-10-2025,14-10-2025,2,No,142692,Positive,Negative,Yes,DF,No,Recovered,42,1,2025-10
+DENG-0157,Central,PHC-B,Area-6,23,M,11-07-2025,14-07-2025,2,No,152568,Negative,Negative,No,DF,No,Recovered,29,3,2025-07
+DENG-0158,Central,CHC-2,Area-10,42,F,16-11-2025,18-11-2025,3,No,74341,Not done,Negative,No,DF,No,Recovered,47,2,2025-11
+DENG-0159,Central,PHC-A,Area-3,9,F,05-09-2025,09-09-2025,2,No,130572,Negative,Positive,Yes,DF,No,Recovered,37,4,2025-09
+DENG-0160,East,CHC-1,Area-9,56,F,28-06-2025,03-07-2025,1,No,192596,Negative,Negative,No,DF,No,Recovered,27,5,2025-07
+DENG-0161,Central,PHC-C,Area-4,44,F,30-10-2025,30-10-2025,2,No,90296,Negative,Negative,No,DF,Yes,Admitted,44,0,2025-10
+DENG-0162,East,CHC-2,Area-7,20,M,24-01-2025,24-01-2025,3,No,145466,Negative,Not done,No,DF,No,Recovered,4,0,2025-01
+DENG-0163,West,CHC-1,Area-2,52,F,24-05-2025,25-05-2025,4,Yes,86599,Positive,Not done,Yes,DF,Yes,Recovered,21,1,2025-05
+DENG-0164,Central,UPHC-1,Area-3,11,M,28-07-2025,29-07-2025,3,Yes,81918,Positive,Not done,Yes,DHF,Yes,Recovered,31,1,2025-07
+DENG-0165,North,CHC-2,Area-9,27,M,09-09-2025,10-09-2025,3,No,183783,Negative,Negative,No,DF,No,Recovered,37,1,2025-09
+DENG-0166,North,DH-1,Area-6,3,M,11-03-2025,13-03-2025,2,No,81338,Negative,Not done,No,DF,No,Recovered,11,2,2025-03
+DENG-0167,North,PHC-A,Area-6,53,M,31-08-2025,31-08-2025,2,No,213864,Negative,Negative,No,DF,No,Recovered,35,0,2025-08
+DENG-0168,West,DH-1,Area-6,0,M,07-05-2025,07-05-2025,1,No,185119,Positive,Negative,Yes,DF,No,Recovered,19,0,2025-05
+DENG-0169,East,UPHC-2,Area-3,0,F,14-11-2025,14-11-2025,1,No,168061,Positive,Negative,Yes,DF,No,Recovered,46,0,2025-11
+DENG-0170,South,UPHC-1,Area-10,13,M,08-08-2025,08-08-2025,2,No,226864,Negative,Negative,No,DF,No,Recovered,32,0,2025-08
+DENG-0171,West,UPHC-2,Area-4,45,F,16-07-2025,18-07-2025,4,No,146885,Negative,Positive,Yes,DF,Yes,Referred,29,2,2025-07
+DENG-0172,North,PHC-A,Area-1,39,M,21-03-2025,21-03-2025,2,No,131017,Negative,Not done,No,DF,No,Recovered,12,0,2025-03
+DENG-0173,North,PHC-B,Area-10,25,F,12-08-2025,12-08-2025,2,No,240489,Not done,Not done,No,DF,No,Recovered,33,0,2025-08
+DENG-0174,East,PHC-A,Area-1,40,M,14-10-2025,15-10-2025,2,No,266242,Negative,Positive,Yes,DF,No,Recovered,42,1,2025-10
+DENG-0175,Central,UPHC-2,Area-9,22,F,13-10-2025,13-10-2025,4,No,126860,Positive,Negative,Yes,DF,Yes,Admitted,42,0,2025-10
+DENG-0176,West,PHC-C,Area-3,30,F,13-08-2025,15-08-2025,1,Yes,100971,Negative,Negative,No,DHF,Yes,Recovered,33,2,2025-08
+DENG-0177,West,PHC-C,Area-1,50,M,04-09-2025,04-09-2025,3,No,222477,Positive,Negative,Yes,DF,No,Recovered,36,0,2025-09
+DENG-0178,West,CHC-2,Area-3,20,M,20-08-2025,20-08-2025,3,Yes,65362,Positive,Negative,Yes,DF,No,Recovered,34,0,2025-08
+DENG-0179,South,CHC-1,Area-7,11,M,04-07-2025,05-07-2025,3,No,197702,Negative,Not done,No,DF,No,Recovered,27,1,2025-07
+DENG-0180,East,UPHC-1,Area-6,31,M,18-08-2025,19-08-2025,3,Yes,82671,Positive,Negative,Yes,DF,Yes,Recovered,34,1,2025-08
+DENG-0181,Central,DH-1,Area-2,35,M,10-10-2025,10-10-2025,3,No,134073,Positive,Negative,Yes,DF,No,Recovered,41,0,2025-10
+DENG-0182,West,PHC-C,Area-4,25,M,11-07-2025,14-07-2025,4,No,188060,Not done,Negative,No,DF,No,Recovered,29,3,2025-07
+DENG-0183,East,DH-1,Area-3,40,F,24-05-2025,27-05-2025,3,No,164659,Negative,Negative,No,DF,Yes,Recovered,22,3,2025-05
+DENG-0184,North,CHC-2,Area-7,20,M,05-06-2025,05-06-2025,5,No,98072,Not done,Positive,Yes,DF,No,Recovered,23,0,2025-06
+DENG-0185,West,CHC-1,Area-9,26,M,18-08-2025,21-08-2025,3,No,110569,Not done,Not done,No,DF,No,Recovered,34,3,2025-08
+DENG-0186,South,DH-1,Area-3,29,M,16-06-2025,16-06-2025,1,No,129117,Positive,Negative,Yes,DF,Yes,Recovered,25,0,2025-06
+DENG-0187,South,CHC-1,Area-9,28,M,30-08-2025,01-09-2025,3,No,216068,Negative,Not done,No,DF,No,Recovered,36,2,2025-09
+DENG-0188,West,PHC-B,Area-5,49,M,02-10-2025,02-10-2025,3,No,217874,Negative,Not done,No,DF,No,Recovered,40,0,2025-10
+DENG-0189,South,PHC-C,Area-1,29,F,26-12-2025,28-12-2025,3,No,206245,Negative,Negative,No,DF,No,Recovered,52,2,2025-12
+DENG-0190,East,UPHC-2,Area-4,19,F,30-07-2025,30-07-2025,2,No,189206,Negative,Negative,No,DF,Yes,Admitted,31,0,2025-07
+DENG-0191,North,CHC-2,Area-9,32,M,10-06-2025,11-06-2025,1,No,187705,Positive,Positive,Yes,DF,No,Recovered,24,1,2025-06
+DENG-0192,North,CHC-2,Area-9,40,M,13-04-2025,13-04-2025,1,Yes,23050,Positive,Negative,Yes,DF,Yes,Recovered,15,0,2025-04
+DENG-0193,East,UPHC-1,Area-8,36,M,21-08-2025,21-08-2025,5,No,187417,Negative,Negative,No,DF,No,Recovered,34,0,2025-08
+DENG-0194,Central,PHC-B,Area-4,35,F,18-01-2025,21-01-2025,2,No,191144,Positive,Positive,Yes,DF,No,Recovered,4,3,2025-01
+DENG-0195,West,PHC-A,Area-8,0,M,28-05-2025,29-05-2025,4,No,87756,Negative,Positive,Yes,DF,No,Recovered,22,1,2025-05
+DENG-0196,East,CHC-1,Area-8,0,F,11-08-2025,15-08-2025,1,Yes,69423,Not done,Not done,No,DHF,No,Recovered,33,4,2025-08
+DENG-0197,Central,DH-1,Area-8,44,F,15-09-2025,15-09-2025,1,No,108409,Negative,Negative,No,DF,Yes,Admitted,38,0,2025-09
+DENG-0198,South,PHC-B,Area-6,31,F,14-09-2025,17-09-2025,3,No,225892,Negative,Negative,No,DF,No,Recovered,38,3,2025-09
+DENG-0199,Central,UPHC-1,Area-6,23,M,08-07-2025,08-07-2025,2,No,255975,Positive,Negative,Yes,DF,No,Recovered,28,0,2025-07
+DENG-0200,East,DH-1,Area-10,35,F,29-06-2025,29-06-2025,3,No,45702,Not done,Negative,No,DF,No,Recovered,26,0,2025-06
+DENG-0201,North,PHC-A,Area-10,54,M,13-01-2025,13-01-2025,3,No,251064,Negative,Negative,No,DF,No,Recovered,3,0,2025-01
+DENG-0202,North,PHC-B,Area-6,46,M,30-01-2025,02-02-2025,2,Yes,102411,Negative,Not done,No,DHF,Yes,Recovered,5,3,2025-02
+DENG-0203,Central,UPHC-2,Area-3,39,F,04-01-2025,05-01-2025,2,No,220699,Not done,Negative,No,DF,No,Recovered,1,1,2025-01
+DENG-0204,West,PHC-A,Area-5,9,F,05-06-2025,05-06-2025,1,No,192855,Positive,Positive,Yes,DF,No,Recovered,23,0,2025-06
+DENG-0205,North,UPHC-1,Area-6,11,M,15-10-2025,15-10-2025,4,Yes,68528,Negative,Negative,No,DF,No,Recovered,42,0,2025-10
+DENG-0206,Central,UPHC-2,Area-7,0,M,04-07-2025,04-07-2025,5,No,176535,Positive,Positive,Yes,DF,No,Recovered,27,0,2025-07
+DENG-0207,North,PHC-C,Area-4,34,M,07-08-2025,09-08-2025,1,Yes,80208,Positive,Not done,Yes,DF,Yes,Recovered,32,2,2025-08
+DENG-0208,South,PHC-C,Area-1,41,F,05-07-2025,07-07-2025,1,No,159187,Negative,Positive,Yes,DF,No,Recovered,28,2,2025-07
+DENG-0209,West,CHC-2,Area-9,43,M,17-03-2025,17-03-2025,2,No,193361,Negative,Negative,No,DF,No,Recovered,12,0,2025-03
+DENG-0210,North,CHC-2,Area-10,34,M,31-10-2025,31-10-2025,3,No,153122,Positive,Negative,Yes,DF,No,Recovered,44,0,2025-10
+DENG-0211,Central,UPHC-2,Area-1,21,M,29-06-2025,01-07-2025,2,No,201175,Negative,Negative,No,DF,No,Recovered,27,2,2025-07
+DENG-0212,West,CHC-2,Area-4,14,F,25-09-2025,25-09-2025,3,No,161386,Not done,Negative,No,DF,Yes,Recovered,39,0,2025-09
+DENG-0213,Central,DH-1,Area-5,10,F,12-06-2025,13-06-2025,3,No,132246,Not done,Negative,No,DF,No,Recovered,24,1,2025-06
+DENG-0214,Central,PHC-B,Area-8,21,M,09-08-2025,10-08-2025,2,Yes,109645,Positive,Not done,Yes,DF,Yes,Recovered,32,1,2025-08
+DENG-0215,Central,PHC-C,Area-8,8,F,11-07-2025,11-07-2025,6,No,143450,Negative,Positive,Yes,DF,No,Recovered,28,0,2025-07
+DENG-0216,South,PHC-B,Area-4,52,M,14-03-2025,15-03-2025,2,No,176251,Positive,Negative,Yes,DF,No,Recovered,11,1,2025-03
+DENG-0217,South,UPHC-1,Area-4,3,F,11-09-2025,12-09-2025,5,No,57233,Negative,Negative,No,DF,No,Recovered,37,1,2025-09
+DENG-0218,South,PHC-A,Area-5,20,F,10-09-2025,11-09-2025,4,No,122095,Negative,Positive,Yes,DF,No,Recovered,37,1,2025-09
+DENG-0219,North,UPHC-2,Area-3,0,M,03-06-2025,03-06-2025,3,No,55181,Negative,Negative,No,DF,No,Recovered,23,0,2025-06
+DENG-0220,West,UPHC-2,Area-5,28,F,20-11-2025,22-11-2025,1,No,131060,Positive,Not done,Yes,DF,No,Recovered,47,2,2025-11
+DENG-0221,North,DH-1,Area-3,23,F,03-10-2025,05-10-2025,3,No,230852,Negative,Not done,No,DF,No,Recovered,40,2,2025-10
+DENG-0222,East,DH-1,Area-1,18,M,22-10-2025,23-10-2025,2,No,99763,Positive,Not done,Yes,DF,No,Recovered,43,1,2025-10
+DENG-0223,East,PHC-A,Area-8,9,M,09-09-2025,11-09-2025,3,No,203673,Positive,Negative,Yes,DF,Yes,Recovered,37,2,2025-09
+DENG-0224,East,UPHC-1,Area-8,24,F,17-07-2025,18-07-2025,1,No,321685,Negative,Negative,No,DF,No,Recovered,29,1,2025-07
+DENG-0225,East,CHC-2,Area-3,15,M,14-06-2025,16-06-2025,4,No,244944,Positive,Not done,Yes,DF,Yes,Recovered,25,2,2025-06
+DENG-0226,South,UPHC-1,Area-5,21,F,20-05-2025,21-05-2025,4,No,172343,Negative,Negative,No,DF,No,Recovered,21,1,2025-05
+DENG-0227,North,UPHC-2,Area-5,55,M,03-10-2025,03-10-2025,4,No,212213,Negative,Negative,No,DF,No,Recovered,40,0,2025-10
+DENG-0228,Central,CHC-2,Area-1,26,F,06-06-2025,08-06-2025,2,Yes,74326,Negative,Not done,No,DF,Yes,Recovered,23,2,2025-06
+DENG-0229,East,PHC-A,Area-6,32,F,07-07-2025,07-07-2025,1,No,78462,Negative,Not done,No,DF,No,Recovered,28,0,2025-07
+DENG-0230,East,UPHC-2,Area-5,16,F,22-07-2025,23-07-2025,3,No,166578,Negative,Not done,No,DF,Yes,Recovered,30,1,2025-07
+DENG-0231,East,CHC-1,Area-10,11,M,26-07-2025,26-07-2025,5,Yes,77822,Not done,Positive,Yes,DHF,No,Recovered,30,0,2025-07
+DENG-0232,South,CHC-1,Area-4,23,F,28-06-2025,28-06-2025,3,No,225192,Positive,Negative,Yes,DF,No,Recovered,26,0,2025-06
+DENG-0233,West,CHC-2,Area-8,64,M,13-10-2025,14-10-2025,3,No,133718,Negative,Negative,No,DF,No,Recovered,42,1,2025-10
+DENG-0234,South,DH-1,Area-4,19,F,08-10-2025,08-10-2025,2,Yes,52494,Negative,Not done,No,DF,Yes,Recovered,41,0,2025-10
+DENG-0235,East,CHC-2,Area-2,29,F,09-07-2025,10-07-2025,2,Yes,33782,Positive,Negative,Yes,DF,Yes,Recovered,28,1,2025-07
+DENG-0236,Central,PHC-B,Area-4,10,M,16-10-2025,17-10-2025,3,No,157773,Positive,Negative,Yes,DF,No,Recovered,42,1,2025-10
+DENG-0237,South,UPHC-1,Area-9,0,F,12-05-2025,12-05-2025,2,Yes,88279,Positive,Not done,Yes,DHF,Yes,Recovered,20,0,2025-05
+DENG-0238,West,UPHC-1,Area-3,11,M,18-08-2025,21-08-2025,3,No,117991,Negative,Negative,No,DF,No,Recovered,34,3,2025-08
+DENG-0239,West,PHC-A,Area-9,62,M,12-05-2025,13-05-2025,3,No,180383,Negative,Negative,No,DF,No,Recovered,20,1,2025-05
+DENG-0240,North,CHC-2,Area-7,33,F,27-06-2025,29-06-2025,3,No,175727,Negative,Not done,No,DF,No,Recovered,26,2,2025-06

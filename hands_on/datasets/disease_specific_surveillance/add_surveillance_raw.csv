@@ -1,0 +1,181 @@
+case_id,district,reporting_unit,subarea,age_years,sex,onset_date,report_date,dehydration_status,admitted,stool_sample_collected,culture_result,ors_given,iv_fluids_given,water_source,outcome,epi_week,report_delay_days
+ADD-0001,East,DH-1,Area-1,3,M,27-08-2025,28-08-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,35,1
+ADD-0002,Central,CHC-1,Area-6,1,M,13-04-2025,13-04-2025,Some,No,No,Not done,Yes,Yes,Piped,Recovered,15,0
+ADD-0003,East,PHC-A,Area-5,1,M,09-10-2025,09-10-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,41,0
+ADD-0004,South,CHC-1,Area-10,0,F,23-09-2025,24-09-2025,None,No,No,Not done,Yes,No,Piped,Recovered,39,1
+ADD-0005,South,PHC-B,Area-1,8,F,10-05-2025,11-05-2025,None,No,Yes,Negative,Yes,No,Handpump,Referred,19,1
+ADD-0006,Central,UPHC-2,Area-7,3,M,27-03-2025,28-03-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,13,1
+ADD-0007,West,PHC-A,Area-2,1,F,24-09-2025,26-09-2025,None,No,Yes,V. cholerae,Yes,No,Handpump,Recovered,39,2
+ADD-0008,North,UPHC-2,Area-9,7,F,30-08-2025,30-08-2025,None,No,No,Not done,Yes,No,Piped,Recovered,35,0
+ADD-0009,East,CHC-1,Area-9,1,F,03-03-2025,04-03-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,10,1
+ADD-0010,South,PHC-A,Area-3,0,M,02-04-2025,05-04-2025,None,No,No,Not done,Yes,No,Well,Recovered,14,3
+ADD-0011,West,UPHC-1,Area-9,9,M,24-06-2025,24-06-2025,None,No,No,Not done,Yes,No,Piped,Recovered,26,0
+ADD-0012,North,CHC-1,Area-5,1,M,03-07-2025,04-07-2025,None,Yes,Yes,Pending,Yes,Yes,Piped,Referred,27,1
+ADD-0013,West,UPHC-2,Area-10,2,F,01-03-2025,01-03-2025,Some,No,Yes,V. cholerae,Yes,No,Piped,Recovered,9,0
+ADD-0014,West,CHC-2,Area-8,3,F,07-12-2025,07-12-2025,None,No,No,Not done,Yes,No,Well,Recovered,49,0
+ADD-0015,South,UPHC-2,Area-1,10,M,20-05-2025,20-05-2025,Severe,Yes,No,Not done,Yes,Yes,Piped,Referred,21,0
+ADD-0016,North,CHC-1,Area-3,3,M,17-05-2025,17-05-2025,Severe,No,Yes,Pending,Yes,Yes,Well,Recovered,20,0
+ADD-0017,West,PHC-A,Area-5,1,F,22-01-2025,26-01-2025,None,Yes,No,Not done,Yes,No,Piped,Recovered,4,4
+ADD-0018,South,PHC-B,Area-3,5,F,11-11-2025,11-11-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,46,0
+ADD-0019,Central,CHC-1,Area-2,2,M,26-03-2025,26-03-2025,Some,No,Yes,Pending,Yes,No,Well,Recovered,13,0
+ADD-0020,West,CHC-1,Area-10,21,F,21-12-2025,21-12-2025,Some,No,Yes,V. cholerae,Yes,No,Handpump,Recovered,51,0
+ADD-0021,Central,UPHC-2,Area-9,3,M,28-06-2025,01-07-2025,None,Yes,No,Not done,Yes,No,Piped,Recovered,27,3
+ADD-0022,East,CHC-1,Area-5,0,M,11-11-2025,11-11-2025,None,Yes,No,Not done,Yes,No,Tanker,Recovered,46,0
+ADD-0023,Central,UPHC-2,Area-3,4,F,06-03-2025,07-03-2025,None,No,No,Not done,Yes,No,Piped,Recovered,10,1
+ADD-0024,North,PHC-B,Area-2,23,F,01-03-2025,01-03-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,9,0
+ADD-0025,South,CHC-1,Area-10,16,F,15-10-2025,15-10-2025,Severe,Yes,No,Not done,Yes,Yes,Handpump,Recovered,42,0
+ADD-0026,North,UPHC-2,Area-4,20,M,22-10-2025,22-10-2025,Some,Yes,No,Not done,Yes,No,Handpump,Recovered,43,0
+ADD-0027,West,PHC-A,Area-1,1,M,14-07-2025,19-07-2025,Some,No,No,Not done,Yes,No,Well,Recovered,29,5
+ADD-0028,East,PHC-C,Area-4,8,M,12-01-2025,15-01-2025,Severe,Yes,No,Not done,Yes,Yes,Piped,Recovered,3,3
+ADD-0029,South,UPHC-2,Area-5,1,M,05-12-2025,05-12-2025,Some,No,No,Not done,Yes,No,Tanker,Recovered,49,0
+ADD-0030,South,CHC-2,Area-7,4,M,22-05-2025,24-05-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,21,2
+ADD-0031,West,UPHC-2,Area-4,0,M,03-12-2025,03-12-2025,Some,No,No,Not done,Yes,No,Tanker,Recovered,49,0
+ADD-0032,North,CHC-2,Area-10,1,M,09-11-2025,09-11-2025,None,No,No,Not done,Yes,No,Well,Recovered,45,0
+ADD-0033,East,UPHC-2,Area-7,1,M,02-11-2025,04-11-2025,None,Yes,No,Not done,Yes,No,Tanker,Recovered,45,2
+ADD-0034,West,DH-1,Area-10,8,M,05-09-2025,08-09-2025,None,No,No,Not done,No,No,Handpump,Recovered,37,3
+ADD-0035,South,DH-1,Area-4,7,F,30-08-2025,01-09-2025,Severe,Yes,No,Not done,Yes,Yes,Piped,Recovered,36,2
+ADD-0036,South,PHC-A,Area-7,4,M,11-07-2025,11-07-2025,None,No,No,Not done,Yes,Yes,Handpump,Recovered,28,0
+ADD-0037,South,CHC-2,Area-4,0,F,09-01-2025,09-01-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,2,0
+ADD-0038,East,PHC-A,Area-7,2,F,20-05-2025,22-05-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,21,2
+ADD-0039,South,PHC-B,Area-8,1,F,20-09-2025,21-09-2025,None,No,No,Not done,Yes,No,Well,Recovered,38,1
+ADD-0040,South,PHC-C,Area-4,7,M,19-10-2025,19-10-2025,None,No,No,Not done,Yes,No,Piped,Referred,42,0
+ADD-0041,East,UPHC-1,Area-10,10,M,20-07-2025,20-07-2025,Some,No,No,Not done,Yes,No,Well,Recovered,29,0
+ADD-0042,North,CHC-1,Area-9,9,F,12-09-2025,13-09-2025,Some,No,Yes,Pending,Yes,No,Piped,Recovered,37,1
+ADD-0043,East,UPHC-2,Area-9,1,M,08-01-2025,10-01-2025,None,Yes,No,Not done,Yes,No,Tanker,Recovered,2,2
+ADD-0044,North,PHC-C,Area-3,0,M,18-06-2025,18-06-2025,None,No,No,Not done,Yes,No,Piped,Recovered,25,0
+ADD-0045,North,CHC-2,Area-8,0,M,02-07-2025,04-07-2025,None,No,No,Not done,Yes,No,Piped,Recovered,27,2
+ADD-0046,South,UPHC-2,Area-2,13,F,17-11-2025,18-11-2025,None,No,No,Not done,Yes,No,Well,Recovered,47,1
+ADD-0047,South,DH-1,Area-2,2,M,22-04-2025,24-04-2025,Some,No,No,Not done,Yes,No,Well,Recovered,17,2
+ADD-0048,North,PHC-B,Area-10,1,F,24-03-2025,26-03-2025,Some,No,No,Not done,Yes,No,Well,Recovered,13,2
+ADD-0049,Central,UPHC-1,Area-2,17,M,07-05-2025,07-05-2025,Some,No,Yes,Negative,Yes,No,Tanker,Recovered,19,0
+ADD-0050,South,PHC-A,Area-9,11,M,03-03-2025,03-03-2025,None,No,No,Not done,Yes,Yes,Piped,Recovered,10,0
+ADD-0051,Central,CHC-2,Area-5,3,F,20-07-2025,20-07-2025,Some,No,Yes,Negative,Yes,No,Well,Recovered,29,0
+ADD-0052,Central,CHC-1,Area-4,2,M,19-08-2025,21-08-2025,None,No,No,Not done,Yes,No,Piped,Recovered,34,2
+ADD-0053,Central,DH-1,Area-1,2,F,15-10-2025,15-10-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,42,0
+ADD-0054,Central,UPHC-2,Area-7,4,M,15-12-2025,15-12-2025,Severe,No,No,Not done,Yes,Yes,Handpump,Recovered,51,0
+ADD-0055,North,DH-1,Area-8,16,M,27-01-2025,27-01-2025,Some,No,Yes,Other pathogen,Yes,No,Piped,Recovered,5,0
+ADD-0056,South,UPHC-2,Area-5,5,F,30-03-2025,03-04-2025,Some,No,Yes,Negative,Yes,No,Handpump,Recovered,14,4
+ADD-0057,West,CHC-1,Area-9,6,M,18-04-2025,20-04-2025,Some,No,No,Not done,Yes,No,Well,Recovered,16,2
+ADD-0058,East,UPHC-1,Area-4,10,M,31-03-2025,02-04-2025,Some,No,No,Not done,No,No,Piped,Recovered,14,2
+ADD-0059,North,PHC-A,Area-6,1,F,24-10-2025,26-10-2025,Some,No,Yes,Other pathogen,Yes,No,Tanker,Recovered,43,2
+ADD-0060,East,CHC-2,Area-3,7,F,20-02-2025,22-02-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,8,2
+ADD-0061,Central,PHC-A,Area-6,2,F,11-01-2025,11-01-2025,None,No,Yes,Negative,Yes,No,Piped,Recovered,2,0
+ADD-0062,Central,UPHC-1,Area-2,0,M,05-11-2025,05-11-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,45,0
+ADD-0063,South,DH-1,Area-5,0,M,12-12-2025,12-12-2025,None,No,No,Not done,No,No,Piped,Recovered,50,0
+ADD-0064,South,UPHC-1,Area-6,1,F,23-03-2025,28-03-2025,None,No,Yes,Pending,Yes,No,Piped,Recovered,13,5
+ADD-0065,South,UPHC-2,Area-6,5,M,30-04-2025,02-05-2025,None,No,Yes,Negative,Yes,No,Handpump,Recovered,18,2
+ADD-0066,South,PHC-B,Area-5,3,M,30-06-2025,30-06-2025,Some,Yes,No,Not done,Yes,No,Piped,Recovered,27,0
+ADD-0067,South,DH-1,Area-7,3,F,08-07-2025,09-07-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,28,1
+ADD-0068,South,CHC-2,Area-6,23,M,22-12-2025,22-12-2025,Some,No,No,Not done,Yes,No,Well,Recovered,52,0
+ADD-0069,East,UPHC-1,Area-3,0,M,26-05-2025,29-05-2025,None,No,No,Not done,Yes,No,Piped,Recovered,22,3
+ADD-0070,North,UPHC-2,Area-3,3,M,05-01-2025,05-01-2025,Some,No,No,Not done,Yes,No,Well,Recovered,1,0
+ADD-0071,South,UPHC-1,Area-7,4,M,01-06-2025,03-06-2025,None,No,Yes,Negative,Yes,No,Well,Recovered,23,2
+ADD-0072,South,PHC-C,Area-10,1,F,19-07-2025,21-07-2025,None,No,Yes,Negative,Yes,No,Piped,Recovered,30,2
+ADD-0073,North,CHC-2,Area-8,3,F,05-07-2025,06-07-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,27,1
+ADD-0074,Central,UPHC-1,Area-7,0,M,03-07-2025,04-07-2025,None,Yes,Yes,V. cholerae,Yes,No,Piped,Recovered,27,1
+ADD-0075,West,UPHC-2,Area-10,13,M,28-11-2025,29-11-2025,None,No,No,Not done,Yes,No,Handpump,Referred,48,1
+ADD-0076,Central,CHC-1,Area-9,1,F,17-10-2025,18-10-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,42,1
+ADD-0077,East,CHC-2,Area-6,25,M,01-04-2025,01-04-2025,Some,No,Yes,Other pathogen,Yes,No,Tanker,Recovered,14,0
+ADD-0078,North,CHC-2,Area-2,3,M,08-05-2025,08-05-2025,Some,No,Yes,Negative,Yes,No,Piped,Recovered,19,0
+ADD-0079,Central,PHC-A,Area-7,9,F,28-08-2025,31-08-2025,None,No,Yes,Other pathogen,Yes,No,Handpump,Death,35,3
+ADD-0080,East,PHC-A,Area-7,3,F,28-05-2025,29-05-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,22,1
+ADD-0081,West,PHC-A,Area-3,3,M,03-06-2025,03-06-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,23,0
+ADD-0082,South,UPHC-1,Area-9,1,F,02-03-2025,02-03-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,9,0
+ADD-0083,East,CHC-1,Area-9,3,M,02-04-2025,04-04-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,14,2
+ADD-0084,East,UPHC-2,Area-4,4,F,23-09-2025,25-09-2025,None,No,No,Not done,Yes,No,Tanker,Recovered,39,2
+ADD-0085,South,UPHC-1,Area-5,1,M,30-10-2025,01-11-2025,None,No,No,Not done,Yes,No,Piped,Recovered,44,2
+ADD-0086,East,PHC-B,Area-2,2,M,09-10-2025,09-10-2025,None,No,No,Not done,Yes,No,Piped,Recovered,41,0
+ADD-0087,West,PHC-A,Area-2,1,F,21-04-2025,23-04-2025,None,No,No,Not done,Yes,No,Piped,Recovered,17,2
+ADD-0088,North,PHC-C,Area-3,33,M,19-02-2025,19-02-2025,None,Yes,No,Not done,No,No,Piped,Recovered,8,0
+ADD-0089,North,DH-1,Area-4,3,M,27-02-2025,27-02-2025,None,Yes,No,Not done,Yes,Yes,Tanker,Recovered,9,0
+ADD-0090,Central,PHC-A,Area-3,15,M,22-05-2025,24-05-2025,None,No,No,Not done,Yes,No,Tanker,Recovered,21,2
+ADD-0091,East,PHC-B,Area-2,2,F,05-07-2025,07-07-2025,Severe,Yes,No,Not done,Yes,Yes,Tanker,Recovered,28,2
+ADD-0092,Central,PHC-A,Area-5,4,F,17-11-2025,17-11-2025,None,No,Yes,Pending,Yes,No,Piped,Recovered,47,0
+ADD-0093,West,CHC-1,Area-7,0,M,19-11-2025,19-11-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,47,0
+ADD-0094,West,DH-1,Area-4,2,F,01-01-2025,02-01-2025,None,No,No,Not done,Yes,No,Well,Recovered,1,1
+ADD-0095,Central,UPHC-1,Area-6,4,F,12-09-2025,15-09-2025,Some,No,Yes,Negative,Yes,No,Piped,Recovered,38,3
+ADD-0096,West,CHC-1,Area-3,16,M,18-04-2025,18-04-2025,Some,Yes,No,Not done,Yes,No,Handpump,Recovered,16,0
+ADD-0097,South,PHC-B,Area-8,4,M,13-03-2025,14-03-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,11,1
+ADD-0098,East,PHC-C,Area-7,13,M,19-07-2025,19-07-2025,None,No,Yes,Other pathogen,No,No,Piped,Recovered,29,0
+ADD-0099,South,CHC-2,Area-10,6,M,13-01-2025,13-01-2025,None,No,No,Not done,Yes,No,Well,Recovered,3,0
+ADD-0100,South,PHC-C,Area-1,16,M,30-04-2025,30-04-2025,Some,Yes,No,Not done,Yes,No,Piped,Recovered,18,0
+ADD-0101,West,UPHC-1,Area-9,3,M,18-07-2025,18-07-2025,None,Yes,No,Not done,Yes,Yes,Tanker,Recovered,29,0
+ADD-0102,North,DH-1,Area-4,36,M,08-04-2025,08-04-2025,Some,No,Yes,Other pathogen,Yes,No,Piped,Recovered,15,0
+ADD-0103,West,PHC-B,Area-1,2,M,02-08-2025,03-08-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,31,1
+ADD-0104,East,PHC-C,Area-7,1,F,15-06-2025,15-06-2025,None,No,No,Not done,Yes,No,Piped,Recovered,24,0
+ADD-0105,South,PHC-B,Area-2,0,M,14-10-2025,14-10-2025,Severe,Yes,Yes,Pending,Yes,Yes,Piped,Recovered,42,0
+ADD-0106,North,UPHC-1,Area-2,34,F,07-03-2025,09-03-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,10,2
+ADD-0107,West,CHC-1,Area-10,7,F,21-01-2025,23-01-2025,None,No,Yes,Negative,Yes,No,Piped,Recovered,4,2
+ADD-0108,Central,PHC-C,Area-3,2,F,10-07-2025,12-07-2025,None,No,Yes,Other pathogen,Yes,Yes,Handpump,Recovered,28,2
+ADD-0109,West,PHC-B,Area-6,11,F,03-04-2025,03-04-2025,None,No,No,Not done,Yes,No,Well,Recovered,14,0
+ADD-0110,East,PHC-A,Area-3,6,F,11-09-2025,12-09-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,37,1
+ADD-0111,West,CHC-1,Area-2,23,M,03-02-2025,05-02-2025,None,No,No,Not done,Yes,No,Piped,Recovered,6,2
+ADD-0112,East,UPHC-1,Area-1,0,F,26-07-2025,26-07-2025,None,Yes,No,Not done,Yes,No,Handpump,Recovered,30,0
+ADD-0113,South,PHC-B,Area-1,2,M,22-12-2025,23-12-2025,Some,No,No,Not done,Yes,No,Well,Recovered,52,1
+ADD-0114,South,PHC-A,Area-5,2,F,03-02-2025,04-02-2025,None,No,Yes,Negative,Yes,No,Handpump,Recovered,6,1
+ADD-0115,South,CHC-1,Area-5,0,M,19-04-2025,23-04-2025,None,No,Yes,V. cholerae,Yes,No,Piped,Recovered,17,4
+ADD-0116,Central,UPHC-1,Area-1,9,M,31-10-2025,04-11-2025,Some,No,Yes,Negative,Yes,No,Handpump,Recovered,45,4
+ADD-0117,West,PHC-C,Area-4,2,M,11-07-2025,11-07-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,28,0
+ADD-0118,North,PHC-C,Area-3,6,F,04-03-2025,09-03-2025,None,No,Yes,Other pathogen,Yes,No,Piped,Recovered,10,5
+ADD-0119,Central,PHC-B,Area-6,35,M,18-03-2025,18-03-2025,None,No,Yes,Negative,Yes,No,Piped,Recovered,12,0
+ADD-0120,North,UPHC-1,Area-10,2,M,02-10-2025,04-10-2025,None,No,Yes,V. cholerae,Yes,No,Tanker,Recovered,40,2
+ADD-0121,East,UPHC-2,Area-7,2,M,06-11-2025,08-11-2025,None,No,No,Not done,Yes,No,Piped,Recovered,45,2
+ADD-0122,North,UPHC-2,Area-10,3,M,10-05-2025,10-05-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,19,0
+ADD-0123,South,CHC-2,Area-2,8,F,20-06-2025,21-06-2025,Severe,Yes,No,Not done,Yes,Yes,Piped,Recovered,25,1
+ADD-0124,West,UPHC-1,Area-3,1,F,09-10-2025,10-10-2025,None,No,No,Not done,No,No,Handpump,Recovered,41,1
+ADD-0125,Central,CHC-1,Area-8,1,M,05-03-2025,07-03-2025,Severe,Yes,No,Not done,No,No,Handpump,Referred,10,2
+ADD-0126,Central,PHC-A,Area-4,9,M,16-03-2025,17-03-2025,Some,No,Yes,Negative,Yes,Yes,Piped,Recovered,12,1
+ADD-0127,Central,PHC-C,Area-9,4,M,06-10-2025,09-10-2025,Some,No,No,Not done,Yes,No,Handpump,Death,41,3
+ADD-0128,South,UPHC-1,Area-5,0,M,09-03-2025,10-03-2025,Some,No,Yes,Negative,Yes,No,Handpump,Recovered,11,1
+ADD-0129,North,UPHC-1,Area-3,0,F,04-10-2025,04-10-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,40,0
+ADD-0130,Central,DH-1,Area-9,14,F,28-06-2025,30-06-2025,Some,Yes,No,Not done,Yes,Yes,Tanker,Recovered,27,2
+ADD-0131,Central,DH-1,Area-6,4,M,22-12-2025,24-12-2025,None,No,No,Not done,Yes,No,Piped,Recovered,52,2
+ADD-0132,South,PHC-B,Area-9,1,F,12-01-2025,14-01-2025,None,No,Yes,Negative,Yes,No,Piped,Referred,3,2
+ADD-0133,North,PHC-A,Area-5,2,M,06-12-2025,06-12-2025,None,No,No,Not done,No,No,Tanker,Recovered,49,0
+ADD-0134,West,PHC-C,Area-2,3,F,22-03-2025,22-03-2025,None,No,No,Not done,Yes,No,Well,Recovered,12,0
+ADD-0135,North,DH-1,Area-7,6,M,13-01-2025,13-01-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,3,0
+ADD-0136,North,UPHC-2,Area-2,0,F,17-09-2025,17-09-2025,None,Yes,No,Not done,Yes,No,Well,Recovered,38,0
+ADD-0137,Central,PHC-A,Area-7,1,M,11-07-2025,13-07-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,28,2
+ADD-0138,East,PHC-B,Area-5,4,F,28-10-2025,30-10-2025,None,Yes,Yes,Other pathogen,Yes,No,Piped,Recovered,44,2
+ADD-0139,North,CHC-2,Area-8,3,M,08-02-2025,08-02-2025,None,Yes,No,Not done,Yes,No,Well,Recovered,6,0
+ADD-0140,West,UPHC-1,Area-9,5,M,30-01-2025,02-02-2025,Some,No,No,Not done,Yes,No,Well,Recovered,5,3
+ADD-0141,South,DH-1,Area-5,0,M,23-07-2025,26-07-2025,Some,No,Yes,Negative,Yes,No,Piped,Recovered,30,3
+ADD-0142,East,UPHC-2,Area-9,4,M,13-11-2025,14-11-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,46,1
+ADD-0143,Central,PHC-B,Area-2,9,F,26-05-2025,26-05-2025,None,No,No,Not done,Yes,No,Piped,Recovered,22,0
+ADD-0144,South,PHC-A,Area-2,5,F,14-10-2025,17-10-2025,None,No,No,Not done,Yes,No,Piped,Recovered,42,3
+ADD-0145,West,UPHC-1,Area-10,3,F,22-11-2025,23-11-2025,None,No,No,Not done,Yes,No,Tanker,Recovered,47,1
+ADD-0146,Central,CHC-2,Area-6,3,M,09-11-2025,10-11-2025,Some,No,No,Not done,Yes,Yes,Handpump,Recovered,46,1
+ADD-0147,East,DH-1,Area-5,1,F,02-07-2025,02-07-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,27,0
+ADD-0148,Central,CHC-2,Area-2,3,F,08-09-2025,08-09-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,37,0
+ADD-0149,East,CHC-2,Area-3,11,M,08-07-2025,08-07-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,28,0
+ADD-0150,East,PHC-C,Area-7,2,M,31-08-2025,02-09-2025,Severe,Yes,No,Not done,Yes,No,Piped,Recovered,36,2
+ADD-0151,Central,PHC-A,Area-9,1,M,23-07-2025,23-07-2025,Some,Yes,No,Not done,Yes,No,Tanker,Recovered,30,0
+ADD-0152,West,DH-1,Area-10,2,M,08-07-2025,14-07-2025,None,No,Yes,Negative,Yes,No,Handpump,Recovered,29,6
+ADD-0153,Central,UPHC-2,Area-5,4,F,06-06-2025,06-06-2025,None,No,No,Not done,Yes,No,Handpump,Recovered,23,0
+ADD-0154,West,PHC-B,Area-5,2,F,23-08-2025,23-08-2025,None,Yes,No,Not done,Yes,No,Handpump,Recovered,34,0
+ADD-0155,West,UPHC-1,Area-2,5,F,27-09-2025,29-09-2025,Severe,Yes,No,Not done,Yes,Yes,Piped,Recovered,40,2
+ADD-0156,South,PHC-C,Area-1,5,M,26-11-2025,29-11-2025,None,No,No,Not done,Yes,No,Piped,Recovered,48,3
+ADD-0157,South,CHC-1,Area-5,8,F,09-08-2025,10-08-2025,None,No,No,Not done,Yes,Yes,Piped,Recovered,32,1
+ADD-0158,Central,UPHC-2,Area-6,13,F,06-02-2025,08-02-2025,Severe,Yes,No,Not done,Yes,Yes,Piped,Recovered,6,2
+ADD-0159,West,UPHC-2,Area-2,8,M,30-07-2025,30-07-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,31,0
+ADD-0160,South,PHC-B,Area-5,1,F,24-04-2025,24-04-2025,None,No,No,Not done,Yes,No,Well,Recovered,17,0
+ADD-0161,South,PHC-C,Area-7,1,M,10-01-2025,10-01-2025,None,No,No,Not done,Yes,No,Piped,Recovered,2,0
+ADD-0162,West,UPHC-2,Area-9,3,M,27-01-2025,27-01-2025,None,Yes,No,Not done,Yes,No,Piped,Recovered,5,0
+ADD-0163,North,DH-1,Area-10,2,M,01-08-2025,02-08-2025,Some,No,Yes,Negative,Yes,No,Handpump,Recovered,31,1
+ADD-0164,North,PHC-A,Area-4,1,M,06-12-2025,06-12-2025,None,No,No,Not done,Yes,No,Piped,Recovered,49,0
+ADD-0165,West,UPHC-2,Area-4,2,F,01-07-2025,01-07-2025,Severe,Yes,No,Not done,No,Yes,Tanker,Recovered,27,0
+ADD-0166,South,CHC-1,Area-9,2,M,09-06-2025,09-06-2025,Severe,Yes,Yes,Negative,Yes,Yes,Piped,Recovered,24,0
+ADD-0167,West,CHC-2,Area-7,1,M,01-02-2025,01-02-2025,None,No,No,Not done,Yes,No,Piped,Recovered,5,0
+ADD-0168,East,PHC-A,Area-3,2,M,31-08-2025,01-09-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,36,1
+ADD-0169,Central,UPHC-1,Area-7,10,M,20-01-2025,21-01-2025,None,No,No,Not done,Yes,No,Tanker,Recovered,4,1
+ADD-0170,East,UPHC-1,Area-2,4,M,29-10-2025,31-10-2025,None,No,Yes,Negative,Yes,No,Piped,Recovered,44,2
+ADD-0171,Central,UPHC-1,Area-5,39,M,21-10-2025,23-10-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,43,2
+ADD-0172,Central,UPHC-2,Area-4,3,F,22-12-2025,25-12-2025,None,No,No,Not done,Yes,No,Piped,Recovered,52,3
+ADD-0173,South,DH-1,Area-10,2,M,13-04-2025,14-04-2025,None,No,No,Not done,Yes,No,Piped,Referred,16,1
+ADD-0174,Central,UPHC-2,Area-1,3,F,28-02-2025,01-03-2025,None,Yes,Yes,Negative,Yes,No,Well,Recovered,9,1
+ADD-0175,West,UPHC-1,Area-9,4,M,18-04-2025,20-04-2025,None,No,No,Not done,Yes,No,Piped,Recovered,16,2
+ADD-0176,North,DH-1,Area-3,5,F,15-10-2025,16-10-2025,None,Yes,Yes,Negative,Yes,No,Piped,Recovered,42,1
+ADD-0177,North,UPHC-1,Area-1,26,F,20-03-2025,20-03-2025,Some,No,No,Not done,Yes,No,Handpump,Recovered,12,0
+ADD-0178,South,UPHC-1,Area-7,1,M,15-11-2025,15-11-2025,Some,No,No,Not done,Yes,No,Well,Recovered,46,0
+ADD-0179,North,CHC-2,Area-7,7,M,25-02-2025,25-02-2025,Some,No,No,Not done,Yes,No,Piped,Recovered,9,0
+ADD-0180,South,UPHC-2,Area-2,4,F,18-01-2025,19-01-2025,Some,Yes,No,Not done,Yes,No,Piped,Recovered,3,1

@@ -1,0 +1,91 @@
+case_id,district,reporting_unit,subarea,age_years,sex,onset_date,report_date,fever_present,altered_sensorium,seizures,serum_collected,csf_collected,specimen_date,je_igm_result,final_classification,outcome,epi_week,report_delay_days,report_month
+AES-0001,South,CHC-1,Area-1,0,M,14-10-2025,17-10-2025,Yes,Yes,No,Yes,No,20-10-2025,Negative,AES-other,Recovered,42,3,2025-10
+AES-0002,South,PHC-C,Area-9,3,F,12-08-2025,15-08-2025,Yes,Yes,Yes,Yes,No,15-08-2025,Positive,JE,Recovered,33,3,2025-08
+AES-0003,South,PHC-A,Area-8,22,M,01-04-2025,01-04-2025,Yes,Yes,Yes,Yes,Yes,01-04-2025,Negative,AES-other,Recovered,14,0,2025-04
+AES-0004,South,PHC-C,Area-7,14,M,20-08-2025,21-08-2025,Yes,No,No,No,No,,Not done,Pending,Recovered,34,1,2025-08
+AES-0005,East,PHC-C,Area-9,33,M,05-09-2025,06-09-2025,Yes,Yes,No,Yes,No,08-09-2025,Negative,AES-other,Death,36,1,2025-09
+AES-0006,South,CHC-1,Area-8,0,F,16-06-2025,16-06-2025,Yes,Yes,No,Yes,Yes,19-06-2025,Negative,AES-other,Recovered,25,0,2025-06
+AES-0007,Central,PHC-A,Area-3,46,F,15-05-2025,20-05-2025,Yes,Yes,No,Yes,Yes,22-05-2025,Negative,AES-other,Recovered,21,5,2025-05
+AES-0008,South,UPHC-2,Area-5,0,F,14-04-2025,15-04-2025,No,Yes,No,Yes,No,18-04-2025,Negative,AES-other,Referred,16,1,2025-04
+AES-0009,East,CHC-1,Area-6,0,F,24-10-2025,25-10-2025,Yes,Yes,Yes,Yes,Yes,26-10-2025,Negative,AES-other,Recovered,43,1,2025-10
+AES-0010,Central,PHC-C,Area-5,13,M,02-04-2025,05-04-2025,Yes,Yes,Yes,Yes,No,06-04-2025,Negative,AES-other,Referred,14,3,2025-04
+AES-0011,East,DH-1,Area-7,0,F,21-08-2025,21-08-2025,Yes,Yes,No,Yes,Yes,21-08-2025,Negative,AES-other,Recovered,34,0,2025-08
+AES-0012,North,UPHC-1,Area-8,13,M,22-10-2025,25-10-2025,Yes,No,Yes,Yes,No,26-10-2025,Pending,Pending,Recovered,43,3,2025-10
+AES-0013,North,PHC-B,Area-2,12,F,25-06-2025,25-06-2025,Yes,Yes,No,Yes,No,25-06-2025,Negative,AES-other,Recovered,26,0,2025-06
+AES-0014,East,PHC-B,Area-6,11,M,19-05-2025,19-05-2025,Yes,No,No,Yes,No,20-05-2025,Negative,AES-other,Recovered,21,0,2025-05
+AES-0015,West,PHC-A,Area-1,2,M,22-09-2025,25-09-2025,Yes,No,Yes,Yes,No,26-09-2025,Negative,AES-other,Recovered,39,3,2025-09
+AES-0016,Central,CHC-2,Area-6,20,F,01-09-2025,05-09-2025,Yes,Yes,Yes,Yes,No,06-09-2025,Negative,AES-other,Death,36,4,2025-09
+AES-0017,North,PHC-C,Area-5,9,F,04-04-2025,04-04-2025,Yes,Yes,No,Yes,Yes,04-04-2025,Positive,JE,Death,14,0,2025-04
+AES-0018,East,CHC-1,Area-3,29,F,19-08-2025,19-08-2025,Yes,Yes,Yes,Yes,No,21-08-2025,Negative,AES-other,Referred,34,0,2025-08
+AES-0019,South,CHC-2,Area-10,11,M,01-04-2025,03-04-2025,Yes,No,Yes,Yes,No,03-04-2025,Negative,AES-other,Recovered,14,2,2025-04
+AES-0020,East,CHC-2,Area-3,0,M,07-07-2025,07-07-2025,Yes,Yes,No,No,No,,Not done,Pending,Recovered,28,0,2025-07
+AES-0021,East,PHC-A,Area-1,0,M,14-06-2025,14-06-2025,Yes,Yes,Yes,No,No,,Not done,Pending,Recovered,24,0,2025-06
+AES-0022,South,PHC-A,Area-4,11,M,21-10-2025,23-10-2025,Yes,Yes,Yes,No,No,,Not done,Pending,Recovered,43,2,2025-10
+AES-0023,North,UPHC-2,Area-8,0,M,25-11-2025,25-11-2025,Yes,No,No,Yes,No,27-11-2025,Pending,Pending,Recovered,48,0,2025-11
+AES-0024,North,DH-1,Area-1,0,M,18-09-2025,18-09-2025,Yes,Yes,No,Yes,No,21-09-2025,Negative,AES-other,Recovered,38,0,2025-09
+AES-0025,East,UPHC-2,Area-5,21,F,27-09-2025,27-09-2025,Yes,Yes,Yes,Yes,Yes,28-09-2025,Negative,AES-other,Recovered,39,0,2025-09
+AES-0026,South,DH-1,Area-5,0,M,06-04-2025,07-04-2025,Yes,Yes,No,Yes,Yes,08-04-2025,Negative,AES-other,Recovered,15,1,2025-04
+AES-0027,South,CHC-1,Area-9,33,F,16-04-2025,16-04-2025,Yes,Yes,No,Yes,No,17-04-2025,Negative,AES-other,Recovered,16,0,2025-04
+AES-0028,North,UPHC-2,Area-1,16,F,07-10-2025,07-10-2025,Yes,No,Yes,Yes,Yes,07-10-2025,Negative,AES-other,Recovered,41,0,2025-10
+AES-0029,North,DH-1,Area-1,13,F,14-07-2025,14-07-2025,Yes,No,Yes,No,No,,Not done,Pending,Recovered,29,0,2025-07
+AES-0030,North,DH-1,Area-6,0,M,02-08-2025,06-08-2025,Yes,Yes,No,Yes,Yes,06-08-2025,Negative,AES-other,Death,32,4,2025-08
+AES-0031,South,PHC-B,Area-2,24,M,16-09-2025,21-09-2025,Yes,Yes,Yes,Yes,Yes,21-09-2025,Negative,AES-other,Recovered,38,5,2025-09
+AES-0032,North,PHC-B,Area-8,13,M,24-06-2025,24-06-2025,Yes,No,No,Yes,Yes,25-06-2025,Negative,AES-other,Recovered,26,0,2025-06
+AES-0033,South,CHC-1,Area-3,4,F,14-09-2025,15-09-2025,Yes,Yes,No,Yes,No,16-09-2025,Negative,AES-other,Recovered,38,1,2025-09
+AES-0034,South,CHC-2,Area-6,16,M,25-09-2025,25-09-2025,Yes,Yes,Yes,Yes,No,25-09-2025,Negative,AES-other,Recovered,39,0,2025-09
+AES-0035,South,DH-1,Area-1,0,M,29-05-2025,29-05-2025,Yes,Yes,No,Yes,Yes,29-05-2025,Pending,Pending,Recovered,22,0,2025-05
+AES-0036,North,PHC-C,Area-7,0,F,15-09-2025,19-09-2025,No,Yes,No,Yes,Yes,20-09-2025,Positive,JE,Referred,38,4,2025-09
+AES-0037,North,UPHC-2,Area-6,0,F,12-05-2025,12-05-2025,Yes,No,No,Yes,Yes,14-05-2025,Positive,JE,Recovered,20,0,2025-05
+AES-0038,Central,DH-1,Area-1,18,F,15-06-2025,15-06-2025,Yes,Yes,Yes,Yes,Yes,15-06-2025,Negative,AES-other,Recovered,24,0,2025-06
+AES-0039,West,DH-1,Area-3,13,M,08-10-2025,08-10-2025,Yes,Yes,No,Yes,No,08-10-2025,Negative,AES-other,Recovered,41,0,2025-10
+AES-0040,North,PHC-B,Area-1,28,F,26-11-2025,29-11-2025,Yes,Yes,Yes,Yes,Yes,01-12-2025,Negative,AES-other,Recovered,48,3,2025-11
+AES-0041,South,PHC-B,Area-1,1,M,16-04-2025,16-04-2025,Yes,Yes,No,Yes,Yes,16-04-2025,Negative,AES-other,Death,16,0,2025-04
+AES-0042,South,PHC-B,Area-7,22,M,06-09-2025,06-09-2025,Yes,No,No,No,No,,Not done,Pending,Referred,36,0,2025-09
+AES-0043,Central,UPHC-1,Area-5,12,F,18-08-2025,19-08-2025,Yes,Yes,Yes,Yes,Yes,22-08-2025,Positive,JE,Recovered,34,1,2025-08
+AES-0044,Central,UPHC-1,Area-9,0,F,26-08-2025,26-08-2025,Yes,Yes,Yes,Yes,Yes,29-08-2025,Pending,Pending,Recovered,35,0,2025-08
+AES-0045,West,CHC-1,Area-3,19,M,09-10-2025,11-10-2025,Yes,Yes,No,No,Yes,13-10-2025,Not done,Pending,Recovered,41,2,2025-10
+AES-0046,North,PHC-A,Area-8,13,M,18-04-2025,21-04-2025,Yes,Yes,No,Yes,Yes,23-04-2025,Negative,AES-other,Recovered,17,3,2025-04
+AES-0047,East,CHC-2,Area-7,5,M,28-09-2025,28-09-2025,Yes,Yes,Yes,No,Yes,02-10-2025,Not done,Pending,Referred,39,0,2025-09
+AES-0048,East,UPHC-1,Area-7,14,F,08-06-2025,13-06-2025,Yes,Yes,Yes,Yes,Yes,13-06-2025,Negative,AES-other,Recovered,24,5,2025-06
+AES-0049,West,CHC-1,Area-9,12,F,08-05-2025,08-05-2025,Yes,No,No,Yes,No,08-05-2025,Negative,AES-other,Death,19,0,2025-05
+AES-0050,Central,PHC-C,Area-8,11,M,19-07-2025,22-07-2025,Yes,No,Yes,Yes,Yes,24-07-2025,Positive,JE,Recovered,30,3,2025-07
+AES-0051,South,CHC-2,Area-8,8,M,07-04-2025,08-04-2025,Yes,Yes,No,Yes,Yes,08-04-2025,Positive,JE,Recovered,15,1,2025-04
+AES-0052,East,UPHC-1,Area-8,0,F,01-09-2025,01-09-2025,Yes,Yes,Yes,Yes,Yes,03-09-2025,Negative,AES-other,Recovered,36,0,2025-09
+AES-0053,South,CHC-2,Area-5,15,F,16-08-2025,16-08-2025,Yes,Yes,Yes,Yes,No,16-08-2025,Positive,JE,Referred,33,0,2025-08
+AES-0054,South,UPHC-2,Area-8,2,M,04-08-2025,05-08-2025,Yes,Yes,No,Yes,No,06-08-2025,Pending,Pending,Recovered,32,1,2025-08
+AES-0055,South,PHC-C,Area-9,0,F,08-04-2025,09-04-2025,Yes,Yes,Yes,Yes,No,09-04-2025,Negative,AES-other,Recovered,15,1,2025-04
+AES-0056,West,CHC-2,Area-8,10,F,04-10-2025,04-10-2025,Yes,No,No,Yes,No,04-10-2025,Negative,AES-other,Recovered,40,0,2025-10
+AES-0057,East,UPHC-2,Area-7,24,M,09-04-2025,09-04-2025,Yes,No,No,Yes,No,09-04-2025,Pending,Pending,Recovered,15,0,2025-04
+AES-0058,West,PHC-B,Area-1,16,F,04-06-2025,04-06-2025,Yes,Yes,Yes,Yes,Yes,05-06-2025,Negative,AES-other,Recovered,23,0,2025-06
+AES-0059,West,PHC-C,Area-5,6,F,06-07-2025,06-07-2025,Yes,No,Yes,No,No,,Not done,Pending,Recovered,27,0,2025-07
+AES-0060,South,PHC-A,Area-1,6,F,19-09-2025,19-09-2025,Yes,Yes,Yes,Yes,No,21-09-2025,Negative,AES-other,Recovered,38,0,2025-09
+AES-0061,Central,PHC-C,Area-2,22,F,09-07-2025,09-07-2025,Yes,Yes,No,No,Yes,10-07-2025,Not done,Pending,Recovered,28,0,2025-07
+AES-0062,North,PHC-A,Area-4,0,F,17-10-2025,17-10-2025,Yes,Yes,No,Yes,Yes,19-10-2025,Negative,AES-other,Recovered,42,0,2025-10
+AES-0063,Central,UPHC-1,Area-5,25,M,14-11-2025,16-11-2025,Yes,Yes,No,Yes,Yes,16-11-2025,Negative,AES-other,Recovered,46,2,2025-11
+AES-0064,North,PHC-A,Area-6,0,M,04-10-2025,05-10-2025,Yes,Yes,Yes,Yes,Yes,05-10-2025,Negative,AES-other,Recovered,40,1,2025-10
+AES-0065,South,UPHC-1,Area-10,0,F,10-04-2025,14-04-2025,Yes,No,Yes,No,No,,Not done,Pending,Death,16,4,2025-04
+AES-0066,Central,CHC-2,Area-8,6,M,06-10-2025,06-10-2025,Yes,Yes,Yes,Yes,Yes,11-10-2025,Negative,AES-other,Recovered,41,0,2025-10
+AES-0067,West,DH-1,Area-5,44,M,21-05-2025,23-05-2025,Yes,Yes,No,No,No,,Not done,Pending,Recovered,21,2,2025-05
+AES-0068,South,PHC-C,Area-4,37,M,03-11-2025,04-11-2025,Yes,Yes,Yes,No,No,,Not done,Pending,Recovered,45,1,2025-11
+AES-0069,Central,PHC-C,Area-8,23,F,25-11-2025,27-11-2025,Yes,No,Yes,Yes,Yes,28-11-2025,Negative,AES-other,Referred,48,2,2025-11
+AES-0070,North,PHC-B,Area-3,18,F,21-04-2025,23-04-2025,Yes,Yes,Yes,Yes,Yes,25-04-2025,Negative,AES-other,Recovered,17,2,2025-04
+AES-0071,West,CHC-2,Area-9,0,F,25-04-2025,26-04-2025,Yes,No,Yes,Yes,No,26-04-2025,Negative,AES-other,Recovered,17,1,2025-04
+AES-0072,East,PHC-B,Area-8,16,F,18-09-2025,19-09-2025,Yes,No,No,Yes,No,22-09-2025,Negative,AES-other,Recovered,38,1,2025-09
+AES-0073,South,PHC-A,Area-7,6,M,05-05-2025,05-05-2025,Yes,Yes,No,Yes,Yes,05-05-2025,Negative,AES-other,Recovered,19,0,2025-05
+AES-0074,Central,DH-1,Area-3,2,M,23-11-2025,25-11-2025,Yes,Yes,No,No,Yes,25-11-2025,Not done,Pending,Recovered,48,2,2025-11
+AES-0075,West,UPHC-1,Area-7,16,F,10-08-2025,10-08-2025,Yes,Yes,Yes,Yes,No,11-08-2025,Positive,JE,Recovered,32,0,2025-08
+AES-0076,North,PHC-A,Area-9,7,M,18-08-2025,20-08-2025,Yes,No,No,Yes,No,22-08-2025,Negative,AES-other,Referred,34,2,2025-08
+AES-0077,North,CHC-2,Area-1,26,F,27-10-2025,28-10-2025,Yes,Yes,Yes,Yes,Yes,28-10-2025,Negative,AES-other,Recovered,44,1,2025-10
+AES-0078,North,PHC-C,Area-2,0,F,24-05-2025,24-05-2025,Yes,Yes,No,Yes,Yes,24-05-2025,Negative,AES-other,Recovered,21,0,2025-05
+AES-0079,East,PHC-B,Area-6,15,M,14-08-2025,14-08-2025,Yes,Yes,No,No,No,,Not done,Pending,Death,33,0,2025-08
+AES-0080,East,CHC-1,Area-4,1,F,30-11-2025,01-12-2025,Yes,Yes,Yes,Yes,Yes,01-12-2025,Negative,AES-other,Recovered,49,1,2025-12
+AES-0081,West,UPHC-2,Area-8,8,M,06-04-2025,09-04-2025,Yes,No,No,No,No,,Not done,Pending,Recovered,15,3,2025-04
+AES-0082,West,PHC-A,Area-5,18,M,13-05-2025,20-05-2025,Yes,No,Yes,Yes,No,22-05-2025,Negative,AES-other,Death,21,7,2025-05
+AES-0083,North,PHC-C,Area-10,0,M,06-05-2025,09-05-2025,Yes,Yes,Yes,Yes,Yes,10-05-2025,Negative,AES-other,Recovered,19,3,2025-05
+AES-0084,East,DH-1,Area-3,16,M,21-06-2025,21-06-2025,Yes,Yes,Yes,Yes,Yes,23-06-2025,Positive,JE,Referred,25,0,2025-06
+AES-0085,West,CHC-1,Area-4,11,M,02-05-2025,04-05-2025,Yes,Yes,Yes,Yes,No,05-05-2025,Negative,AES-other,Recovered,18,2,2025-05
+AES-0086,Central,PHC-A,Area-1,4,F,12-05-2025,14-05-2025,Yes,No,No,Yes,No,18-05-2025,Pending,Pending,Recovered,20,2,2025-05
+AES-0087,South,CHC-1,Area-3,7,M,26-10-2025,26-10-2025,Yes,Yes,No,No,No,,Not done,Pending,Recovered,43,0,2025-10
+AES-0088,North,UPHC-1,Area-3,11,F,23-07-2025,23-07-2025,Yes,No,No,No,Yes,24-07-2025,Not done,Pending,Recovered,30,0,2025-07
+AES-0089,North,DH-1,Area-8,3,F,27-06-2025,28-06-2025,Yes,Yes,No,Yes,No,28-06-2025,Negative,AES-other,Death,26,1,2025-06
+AES-0090,South,UPHC-1,Area-4,14,M,12-07-2025,14-07-2025,Yes,Yes,No,Yes,No,16-07-2025,Negative,AES-other,Referred,29,2,2025-07

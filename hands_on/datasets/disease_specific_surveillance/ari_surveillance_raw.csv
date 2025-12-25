@@ -1,0 +1,221 @@
+case_id,district,reporting_unit,subarea,age_years,sex,onset_date,report_date,cough_present,fast_breathing,chest_indrawing,spo2_percent,pneumonia_classification,antibiotic_given,referred,outcome,epi_week,report_delay_days
+ARI-0001,South,DH-1,Area-10,2,F,08-02-2025,09-02-2025,Yes,No,No,93,No pneumonia,No,No,Recovered,6,1
+ARI-0002,West,DH-1,Area-9,9,M,19-12-2025,19-12-2025,Yes,No,No,96,No pneumonia,No,No,Recovered,51,0
+ARI-0003,West,PHC-A,Area-1,44,F,03-08-2025,03-08-2025,Yes,Yes,No,100,No pneumonia,Yes,No,Recovered,31,0
+ARI-0004,South,CHC-1,Area-6,3,M,31-08-2025,01-09-2025,Yes,No,No,93,No pneumonia,Yes,Yes,Recovered,36,1
+ARI-0005,East,PHC-A,Area-2,3,M,24-03-2025,25-03-2025,Yes,No,No,96,No pneumonia,No,No,Recovered,13,1
+ARI-0006,South,PHC-C,Area-4,3,F,02-11-2025,03-11-2025,No,No,No,95,No pneumonia,No,No,Admitted,45,1
+ARI-0007,North,DH-1,Area-10,11,M,17-09-2025,17-09-2025,Yes,No,No,95,Pneumonia,Yes,No,Recovered,38,0
+ARI-0008,North,PHC-B,Area-10,1,M,28-09-2025,28-09-2025,Yes,No,Yes,90,Pneumonia,No,No,Recovered,39,0
+ARI-0009,North,UPHC-1,Area-2,2,M,18-06-2025,21-06-2025,Yes,Yes,Yes,100,Pneumonia,No,No,Recovered,25,3
+ARI-0010,East,UPHC-2,Area-2,0,M,08-09-2025,12-09-2025,Yes,Yes,No,93,Pneumonia,Yes,No,Recovered,37,4
+ARI-0011,East,DH-1,Area-7,0,F,15-07-2025,16-07-2025,Yes,Yes,No,99,No pneumonia,No,No,Admitted,29,1
+ARI-0012,East,PHC-C,Area-5,1,F,19-05-2025,19-05-2025,Yes,Yes,Yes,94,Pneumonia,Yes,No,Recovered,21,0
+ARI-0013,Central,UPHC-1,Area-5,2,F,02-08-2025,02-08-2025,Yes,Yes,No,93,Pneumonia,Yes,No,Recovered,31,0
+ARI-0014,South,CHC-1,Area-9,19,F,27-04-2025,28-04-2025,Yes,Yes,No,99,Pneumonia,Yes,No,Admitted,18,1
+ARI-0015,South,PHC-A,Area-10,4,M,09-12-2025,11-12-2025,Yes,No,Yes,99,Pneumonia,Yes,No,Admitted,50,2
+ARI-0016,South,PHC-B,Area-10,0,F,15-09-2025,15-09-2025,Yes,Yes,No,96,No pneumonia,No,No,Recovered,38,0
+ARI-0017,South,UPHC-1,Area-8,1,M,23-09-2025,23-09-2025,Yes,Yes,No,98,No pneumonia,No,No,Recovered,39,0
+ARI-0018,East,UPHC-1,Area-10,12,M,15-09-2025,16-09-2025,Yes,Yes,No,95,No pneumonia,No,No,Recovered,38,1
+ARI-0019,South,CHC-2,Area-8,9,F,10-06-2025,12-06-2025,Yes,Yes,No,95,No pneumonia,No,No,Recovered,24,2
+ARI-0020,South,UPHC-2,Area-9,2,M,08-12-2025,08-12-2025,Yes,No,No,93,No pneumonia,No,No,Recovered,50,0
+ARI-0021,West,UPHC-1,Area-6,1,M,16-03-2025,16-03-2025,Yes,Yes,No,98,No pneumonia,Yes,No,Recovered,11,0
+ARI-0022,Central,PHC-C,Area-1,9,M,24-07-2025,25-07-2025,Yes,Yes,No,93,No pneumonia,No,No,Admitted,30,1
+ARI-0023,South,PHC-C,Area-9,0,F,25-01-2025,27-01-2025,Yes,No,Yes,92,Severe pneumonia,Yes,No,Death,5,2
+ARI-0024,North,DH-1,Area-10,4,M,16-04-2025,16-04-2025,Yes,Yes,Yes,94,Pneumonia,Yes,No,Admitted,16,0
+ARI-0025,South,DH-1,Area-4,33,M,26-07-2025,27-07-2025,Yes,Yes,No,96,No pneumonia,No,No,Admitted,30,1
+ARI-0026,East,PHC-A,Area-5,3,F,25-06-2025,25-06-2025,Yes,No,No,98,No pneumonia,Yes,No,Recovered,26,0
+ARI-0027,Central,UPHC-2,Area-6,1,M,04-12-2025,04-12-2025,Yes,Yes,No,96,No pneumonia,No,No,Recovered,49,0
+ARI-0028,North,PHC-B,Area-7,4,F,09-08-2025,11-08-2025,Yes,No,No,95,Pneumonia,Yes,No,Recovered,33,2
+ARI-0029,North,UPHC-2,Area-7,1,M,28-05-2025,29-05-2025,No,No,No,95,Pneumonia,Yes,No,Recovered,22,1
+ARI-0030,East,CHC-2,Area-4,0,F,03-06-2025,04-06-2025,Yes,No,Yes,98,Pneumonia,Yes,No,Recovered,23,1
+ARI-0031,Central,UPHC-1,Area-9,5,F,08-08-2025,11-08-2025,Yes,Yes,No,93,No pneumonia,No,No,Recovered,33,3
+ARI-0032,East,UPHC-1,Area-9,9,F,12-10-2025,12-10-2025,Yes,No,No,95,No pneumonia,No,No,Recovered,41,0
+ARI-0033,Central,CHC-2,Area-10,1,F,10-04-2025,10-04-2025,Yes,No,No,96,Pneumonia,Yes,No,Recovered,15,0
+ARI-0034,West,PHC-C,Area-6,1,M,29-07-2025,30-07-2025,Yes,Yes,No,91,Severe pneumonia,Yes,No,Recovered,31,1
+ARI-0035,North,UPHC-2,Area-1,0,F,26-07-2025,26-07-2025,Yes,No,No,95,No pneumonia,No,Yes,Recovered,30,0
+ARI-0036,East,CHC-2,Area-9,2,F,04-01-2025,05-01-2025,No,Yes,No,100,No pneumonia,Yes,No,Recovered,1,1
+ARI-0037,West,CHC-2,Area-1,1,F,24-11-2025,24-11-2025,Yes,No,No,95,No pneumonia,No,Yes,Recovered,48,0
+ARI-0038,East,PHC-C,Area-2,0,F,24-07-2025,24-07-2025,Yes,Yes,No,95,No pneumonia,No,No,Referred,30,0
+ARI-0039,North,PHC-A,Area-3,21,F,28-03-2025,28-03-2025,Yes,Yes,Yes,90,Severe pneumonia,No,Yes,Admitted,13,0
+ARI-0040,North,CHC-2,Area-2,4,F,16-08-2025,17-08-2025,Yes,Yes,Yes,91,Pneumonia,Yes,No,Recovered,33,1
+ARI-0041,West,PHC-C,Area-8,5,M,01-09-2025,03-09-2025,Yes,No,No,92,No pneumonia,Yes,No,Recovered,36,2
+ARI-0042,East,UPHC-1,Area-5,7,F,25-11-2025,26-11-2025,Yes,Yes,No,94,No pneumonia,No,No,Recovered,48,1
+ARI-0043,East,PHC-C,Area-3,6,F,13-01-2025,14-01-2025,Yes,Yes,No,99,No pneumonia,No,No,Recovered,3,1
+ARI-0044,South,DH-1,Area-1,1,F,29-05-2025,30-05-2025,Yes,Yes,No,95,No pneumonia,Yes,No,Recovered,22,1
+ARI-0045,South,UPHC-1,Area-3,3,M,06-03-2025,06-03-2025,Yes,No,No,94,No pneumonia,Yes,No,Recovered,10,0
+ARI-0046,West,CHC-1,Area-7,2,F,26-07-2025,26-07-2025,Yes,Yes,No,99,Pneumonia,Yes,No,Admitted,30,0
+ARI-0047,North,UPHC-1,Area-8,4,F,30-06-2025,01-07-2025,Yes,Yes,No,100,Pneumonia,Yes,No,Recovered,27,1
+ARI-0048,East,UPHC-1,Area-3,3,F,20-06-2025,20-06-2025,Yes,No,No,100,No pneumonia,No,No,Recovered,25,0
+ARI-0049,South,CHC-2,Area-1,1,M,19-12-2025,22-12-2025,Yes,Yes,No,93,Pneumonia,Yes,No,Referred,52,3
+ARI-0050,West,CHC-2,Area-6,0,M,10-07-2025,12-07-2025,Yes,Yes,No,94,Pneumonia,Yes,No,Recovered,28,2
+ARI-0051,West,DH-1,Area-8,3,M,28-05-2025,29-05-2025,Yes,Yes,No,100,No pneumonia,No,No,Recovered,22,1
+ARI-0052,East,PHC-C,Area-1,2,M,25-01-2025,26-01-2025,Yes,No,Yes,96,Pneumonia,Yes,No,Admitted,4,1
+ARI-0053,South,CHC-1,Area-8,0,F,14-04-2025,14-04-2025,Yes,No,No,95,Pneumonia,Yes,No,Recovered,16,0
+ARI-0054,South,PHC-C,Area-2,4,M,19-11-2025,19-11-2025,Yes,Yes,Yes,98,Pneumonia,Yes,No,Recovered,47,0
+ARI-0055,South,CHC-2,Area-3,7,F,12-06-2025,12-06-2025,Yes,Yes,No,99,No pneumonia,No,No,Recovered,24,0
+ARI-0056,South,DH-1,Area-7,43,M,23-11-2025,24-11-2025,Yes,Yes,No,94,No pneumonia,No,No,Admitted,48,1
+ARI-0057,West,CHC-2,Area-1,1,M,11-07-2025,12-07-2025,Yes,No,No,96,No pneumonia,No,No,Recovered,28,1
+ARI-0058,North,PHC-B,Area-4,1,F,16-07-2025,17-07-2025,Yes,Yes,No,98,No pneumonia,No,No,Recovered,29,1
+ARI-0059,North,DH-1,Area-2,0,M,04-06-2025,06-06-2025,Yes,Yes,No,92,No pneumonia,No,No,Recovered,23,2
+ARI-0060,East,UPHC-2,Area-3,3,M,19-07-2025,19-07-2025,Yes,No,No,96,Pneumonia,Yes,No,Recovered,29,0
+ARI-0061,South,CHC-1,Area-8,3,M,24-01-2025,24-01-2025,Yes,Yes,No,92,No pneumonia,No,No,Recovered,4,0
+ARI-0062,Central,PHC-B,Area-3,1,F,21-01-2025,23-01-2025,Yes,Yes,No,92,No pneumonia,Yes,No,Recovered,4,2
+ARI-0063,West,CHC-1,Area-1,2,F,20-06-2025,21-06-2025,Yes,Yes,No,89,Severe pneumonia,Yes,Yes,Recovered,25,1
+ARI-0064,West,UPHC-2,Area-3,0,M,03-08-2025,03-08-2025,Yes,Yes,No,97,No pneumonia,Yes,No,Recovered,31,0
+ARI-0065,East,CHC-2,Area-1,7,F,17-07-2025,17-07-2025,Yes,Yes,No,94,No pneumonia,No,No,Recovered,29,0
+ARI-0066,East,PHC-B,Area-7,1,M,04-06-2025,04-06-2025,Yes,No,No,93,No pneumonia,No,No,Recovered,23,0
+ARI-0067,East,PHC-B,Area-10,2,F,16-04-2025,16-04-2025,Yes,Yes,No,96,No pneumonia,No,No,Recovered,16,0
+ARI-0068,North,DH-1,Area-2,0,M,12-09-2025,13-09-2025,Yes,Yes,No,92,No pneumonia,No,No,Recovered,37,1
+ARI-0069,East,CHC-1,Area-8,1,F,06-08-2025,10-08-2025,Yes,No,No,97,Pneumonia,No,No,Recovered,32,4
+ARI-0070,Central,UPHC-1,Area-4,1,F,17-01-2025,18-01-2025,Yes,No,No,99,No pneumonia,No,No,Admitted,3,1
+ARI-0071,South,PHC-C,Area-1,2,M,12-06-2025,13-06-2025,Yes,No,No,95,No pneumonia,No,No,Referred,24,1
+ARI-0072,North,PHC-A,Area-7,4,M,13-09-2025,13-09-2025,Yes,No,No,95,No pneumonia,No,No,Recovered,37,0
+ARI-0073,East,CHC-1,Area-3,13,M,09-10-2025,09-10-2025,No,Yes,No,97,Pneumonia,Yes,Yes,Recovered,41,0
+ARI-0074,South,UPHC-1,Area-6,6,M,13-04-2025,15-04-2025,Yes,No,No,89,No pneumonia,No,No,Recovered,16,2
+ARI-0075,West,PHC-C,Area-6,7,M,29-11-2025,30-11-2025,Yes,Yes,No,97,Pneumonia,Yes,No,Recovered,48,1
+ARI-0076,Central,CHC-2,Area-6,13,M,22-08-2025,22-08-2025,Yes,Yes,No,100,No pneumonia,No,No,Recovered,34,0
+ARI-0077,Central,CHC-1,Area-2,5,F,07-06-2025,08-06-2025,Yes,No,No,95,Pneumonia,Yes,Yes,Referred,23,1
+ARI-0078,South,PHC-C,Area-3,2,M,14-08-2025,17-08-2025,Yes,No,No,95,No pneumonia,No,No,Recovered,33,3
+ARI-0079,Central,PHC-C,Area-8,8,F,09-11-2025,09-11-2025,Yes,Yes,No,98,No pneumonia,Yes,Yes,Recovered,45,0
+ARI-0080,North,PHC-C,Area-10,8,M,23-03-2025,26-03-2025,Yes,Yes,No,100,No pneumonia,Yes,No,Referred,13,3
+ARI-0081,South,PHC-C,Area-1,5,F,23-02-2025,23-02-2025,Yes,No,Yes,99,Pneumonia,Yes,No,Recovered,8,0
+ARI-0082,South,UPHC-1,Area-5,0,M,08-06-2025,10-06-2025,Yes,Yes,No,89,No pneumonia,No,No,Recovered,24,2
+ARI-0083,Central,PHC-C,Area-9,1,F,31-01-2025,31-01-2025,Yes,Yes,No,97,No pneumonia,No,No,Recovered,5,0
+ARI-0084,West,UPHC-1,Area-3,2,M,27-10-2025,27-10-2025,Yes,Yes,No,100,No pneumonia,No,No,Recovered,44,0
+ARI-0085,South,PHC-C,Area-5,6,M,15-12-2025,16-12-2025,Yes,Yes,No,97,No pneumonia,No,No,Admitted,51,1
+ARI-0086,North,PHC-C,Area-10,2,F,06-08-2025,08-08-2025,Yes,Yes,No,92,No pneumonia,No,No,Recovered,32,2
+ARI-0087,West,DH-1,Area-10,9,F,18-12-2025,19-12-2025,Yes,No,No,96,No pneumonia,No,No,Recovered,51,1
+ARI-0088,West,DH-1,Area-7,11,F,25-01-2025,26-01-2025,Yes,Yes,No,91,No pneumonia,No,No,Recovered,4,1
+ARI-0089,Central,CHC-1,Area-7,10,M,16-08-2025,16-08-2025,Yes,Yes,No,99,No pneumonia,No,No,Admitted,33,0
+ARI-0090,East,PHC-C,Area-7,10,M,09-06-2025,09-06-2025,Yes,No,No,92,No pneumonia,No,No,Recovered,24,0
+ARI-0091,North,UPHC-1,Area-3,0,F,10-04-2025,11-04-2025,Yes,Yes,No,96,No pneumonia,No,No,Recovered,15,1
+ARI-0092,South,PHC-A,Area-9,4,F,22-04-2025,25-04-2025,Yes,No,No,93,No pneumonia,Yes,No,Recovered,17,3
+ARI-0093,West,CHC-1,Area-1,1,F,15-07-2025,17-07-2025,Yes,No,No,94,No pneumonia,No,No,Admitted,29,2
+ARI-0094,South,CHC-2,Area-1,0,M,19-08-2025,19-08-2025,Yes,Yes,Yes,100,Pneumonia,No,No,Recovered,34,0
+ARI-0095,North,UPHC-1,Area-7,1,M,28-02-2025,28-02-2025,Yes,No,No,96,No pneumonia,Yes,Yes,Recovered,9,0
+ARI-0096,Central,PHC-A,Area-9,11,F,09-08-2025,09-08-2025,Yes,No,No,94,Pneumonia,Yes,No,Admitted,32,0
+ARI-0097,East,PHC-A,Area-9,4,F,29-11-2025,29-11-2025,Yes,No,No,92,No pneumonia,No,No,Recovered,48,0
+ARI-0098,South,PHC-C,Area-7,25,M,04-01-2025,04-01-2025,Yes,No,No,90,No pneumonia,No,No,Recovered,1,0
+ARI-0099,East,PHC-A,Area-4,3,F,12-11-2025,13-11-2025,Yes,Yes,No,91,No pneumonia,No,No,Recovered,46,1
+ARI-0100,West,CHC-2,Area-4,40,F,07-08-2025,07-08-2025,Yes,No,No,96,No pneumonia,No,No,Recovered,32,0
+ARI-0101,North,DH-1,Area-5,3,M,03-05-2025,04-05-2025,Yes,No,No,99,Pneumonia,No,No,Recovered,18,1
+ARI-0102,East,PHC-C,Area-3,2,M,21-09-2025,22-09-2025,Yes,Yes,No,94,Pneumonia,Yes,No,Recovered,39,1
+ARI-0103,South,CHC-1,Area-5,0,F,10-08-2025,10-08-2025,Yes,No,No,100,No pneumonia,No,No,Recovered,32,0
+ARI-0104,North,PHC-B,Area-2,9,M,03-10-2025,03-10-2025,Yes,Yes,No,93,Pneumonia,No,No,Recovered,40,0
+ARI-0105,North,PHC-A,Area-4,1,F,30-01-2025,30-01-2025,Yes,Yes,No,95,No pneumonia,Yes,No,Recovered,5,0
+ARI-0106,East,UPHC-1,Area-10,1,F,22-01-2025,22-01-2025,Yes,No,No,92,No pneumonia,No,No,Referred,4,0
+ARI-0107,East,PHC-C,Area-8,11,M,19-08-2025,19-08-2025,Yes,Yes,Yes,99,Pneumonia,Yes,No,Recovered,34,0
+ARI-0108,East,CHC-2,Area-2,9,F,20-04-2025,21-04-2025,Yes,Yes,No,100,No pneumonia,Yes,No,Recovered,17,1
+ARI-0109,West,UPHC-1,Area-3,9,M,27-03-2025,28-03-2025,Yes,Yes,No,90,No pneumonia,No,No,Recovered,13,1
+ARI-0110,East,UPHC-2,Area-3,1,M,01-06-2025,02-06-2025,Yes,No,No,91,Severe pneumonia,No,Yes,Recovered,23,1
+ARI-0111,East,PHC-B,Area-3,2,F,18-09-2025,18-09-2025,Yes,Yes,No,95,Severe pneumonia,Yes,No,Death,38,0
+ARI-0112,Central,CHC-2,Area-7,2,F,06-03-2025,07-03-2025,Yes,No,Yes,91,Pneumonia,Yes,No,Recovered,10,1
+ARI-0113,West,DH-1,Area-9,6,M,16-12-2025,18-12-2025,Yes,No,No,97,No pneumonia,Yes,No,Recovered,51,2
+ARI-0114,Central,CHC-1,Area-8,15,F,01-06-2025,01-06-2025,Yes,No,No,99,Pneumonia,Yes,No,Recovered,22,0
+ARI-0115,South,PHC-A,Area-5,4,F,24-02-2025,25-02-2025,Yes,No,No,96,No pneumonia,No,No,Recovered,9,1
+ARI-0116,West,PHC-C,Area-2,23,F,26-01-2025,26-01-2025,Yes,No,No,97,No pneumonia,No,No,Admitted,4,0
+ARI-0117,West,UPHC-2,Area-2,7,F,04-11-2025,04-11-2025,Yes,Yes,No,100,No pneumonia,No,No,Admitted,45,0
+ARI-0118,East,UPHC-2,Area-9,2,M,10-02-2025,11-02-2025,Yes,No,No,100,Pneumonia,Yes,No,Recovered,7,1
+ARI-0119,North,PHC-C,Area-7,6,M,31-05-2025,31-05-2025,Yes,Yes,No,95,Pneumonia,Yes,No,Recovered,22,0
+ARI-0120,East,PHC-B,Area-6,17,F,29-08-2025,30-08-2025,Yes,Yes,No,94,Pneumonia,Yes,No,Recovered,35,1
+ARI-0121,Central,PHC-C,Area-6,24,M,04-07-2025,04-07-2025,Yes,Yes,No,93,No pneumonia,No,No,Recovered,27,0
+ARI-0122,West,PHC-B,Area-9,10,F,05-04-2025,05-04-2025,Yes,No,No,99,No pneumonia,No,No,Admitted,14,0
+ARI-0123,North,UPHC-1,Area-9,2,M,08-02-2025,08-02-2025,Yes,Yes,No,91,No pneumonia,No,No,Referred,6,0
+ARI-0124,South,UPHC-2,Area-1,2,M,13-09-2025,13-09-2025,Yes,Yes,Yes,95,Pneumonia,Yes,No,Recovered,37,0
+ARI-0125,East,PHC-A,Area-4,5,M,26-06-2025,26-06-2025,Yes,Yes,No,96,No pneumonia,No,No,Admitted,26,0
+ARI-0126,Central,UPHC-1,Area-1,17,M,18-01-2025,19-01-2025,Yes,Yes,No,94,No pneumonia,No,No,Recovered,3,1
+ARI-0127,East,UPHC-2,Area-4,4,M,07-03-2025,08-03-2025,Yes,Yes,Yes,96,Pneumonia,Yes,No,Admitted,10,1
+ARI-0128,Central,CHC-2,Area-7,4,F,22-07-2025,24-07-2025,Yes,No,No,100,No pneumonia,No,No,Recovered,30,2
+ARI-0129,West,UPHC-2,Area-3,2,F,02-03-2025,02-03-2025,No,Yes,No,95,Pneumonia,Yes,No,Recovered,9,0
+ARI-0130,South,PHC-A,Area-2,1,M,21-05-2025,24-05-2025,Yes,Yes,No,94,No pneumonia,No,No,Recovered,21,3
+ARI-0131,North,UPHC-1,Area-5,2,M,14-02-2025,14-02-2025,Yes,Yes,No,99,Pneumonia,Yes,No,Referred,7,0
+ARI-0132,Central,PHC-B,Area-6,3,F,14-10-2025,14-10-2025,Yes,Yes,No,96,No pneumonia,Yes,No,Recovered,42,0
+ARI-0133,East,DH-1,Area-8,17,M,15-08-2025,15-08-2025,Yes,No,No,100,No pneumonia,Yes,No,Recovered,33,0
+ARI-0134,Central,CHC-1,Area-1,2,M,09-10-2025,09-10-2025,Yes,Yes,No,96,No pneumonia,No,No,Recovered,41,0
+ARI-0135,Central,PHC-A,Area-3,2,F,19-01-2025,22-01-2025,Yes,Yes,No,95,No pneumonia,No,No,Recovered,4,3
+ARI-0136,East,UPHC-1,Area-8,1,F,15-05-2025,17-05-2025,Yes,No,No,90,Pneumonia,Yes,No,Referred,20,2
+ARI-0137,North,UPHC-1,Area-7,5,F,07-04-2025,08-04-2025,Yes,Yes,No,90,No pneumonia,No,No,Recovered,15,1
+ARI-0138,Central,CHC-1,Area-9,12,F,12-08-2025,12-08-2025,Yes,Yes,No,90,No pneumonia,No,No,Recovered,33,0
+ARI-0139,East,PHC-C,Area-9,16,F,22-10-2025,25-10-2025,Yes,No,Yes,97,Pneumonia,Yes,No,Recovered,43,3
+ARI-0140,North,PHC-A,Area-9,3,F,23-03-2025,23-03-2025,Yes,No,No,91,No pneumonia,No,No,Recovered,12,0
+ARI-0141,East,DH-1,Area-6,5,M,04-10-2025,04-10-2025,Yes,No,No,100,Pneumonia,No,No,Recovered,40,0
+ARI-0142,North,PHC-B,Area-10,2,M,28-07-2025,30-07-2025,Yes,Yes,No,96,Pneumonia,Yes,No,Recovered,31,2
+ARI-0143,South,UPHC-2,Area-5,4,M,23-10-2025,24-10-2025,Yes,Yes,No,95,No pneumonia,Yes,Yes,Recovered,43,1
+ARI-0144,South,CHC-2,Area-10,3,M,30-01-2025,02-02-2025,Yes,Yes,No,93,Pneumonia,No,No,Recovered,5,3
+ARI-0145,East,UPHC-1,Area-4,2,F,22-12-2025,23-12-2025,Yes,Yes,No,97,No pneumonia,Yes,No,Recovered,52,1
+ARI-0146,East,UPHC-1,Area-5,3,M,06-06-2025,06-06-2025,Yes,Yes,No,93,No pneumonia,No,No,Recovered,23,0
+ARI-0147,Central,UPHC-2,Area-7,4,M,11-04-2025,11-04-2025,Yes,No,No,92,No pneumonia,No,No,Recovered,15,0
+ARI-0148,South,PHC-A,Area-4,1,M,07-03-2025,07-03-2025,Yes,No,No,99,Pneumonia,Yes,No,Admitted,10,0
+ARI-0149,West,DH-1,Area-2,2,F,20-12-2025,20-12-2025,Yes,Yes,No,97,No pneumonia,Yes,Yes,Admitted,51,0
+ARI-0150,Central,PHC-A,Area-9,17,F,14-11-2025,16-11-2025,No,Yes,No,95,No pneumonia,No,No,Recovered,46,2
+ARI-0151,West,DH-1,Area-5,53,F,17-02-2025,18-02-2025,Yes,No,No,88,Severe pneumonia,No,Yes,Recovered,8,1
+ARI-0152,South,PHC-C,Area-10,0,M,09-06-2025,09-06-2025,Yes,Yes,No,96,No pneumonia,No,No,Death,24,0
+ARI-0153,West,UPHC-2,Area-4,0,M,21-09-2025,21-09-2025,Yes,Yes,No,97,Pneumonia,No,No,Recovered,38,0
+ARI-0154,South,PHC-A,Area-10,0,F,01-08-2025,02-08-2025,Yes,Yes,Yes,93,Pneumonia,Yes,No,Recovered,31,1
+ARI-0155,East,CHC-1,Area-7,2,F,09-03-2025,11-03-2025,Yes,No,No,95,Severe pneumonia,Yes,Yes,Recovered,11,2
+ARI-0156,West,CHC-2,Area-8,7,F,10-05-2025,11-05-2025,Yes,No,Yes,94,Pneumonia,No,No,Recovered,19,1
+ARI-0157,South,DH-1,Area-8,5,F,13-05-2025,14-05-2025,Yes,Yes,No,88,Severe pneumonia,Yes,Yes,Recovered,20,1
+ARI-0158,North,PHC-A,Area-3,3,M,14-04-2025,14-04-2025,Yes,Yes,No,95,No pneumonia,No,Yes,Recovered,16,0
+ARI-0159,Central,PHC-A,Area-9,4,F,11-12-2025,13-12-2025,Yes,No,Yes,98,Pneumonia,Yes,No,Recovered,50,2
+ARI-0160,West,UPHC-1,Area-10,1,F,14-03-2025,14-03-2025,Yes,Yes,No,98,Pneumonia,No,No,Referred,11,0
+ARI-0161,North,PHC-A,Area-7,2,F,11-09-2025,12-09-2025,Yes,No,No,99,Pneumonia,Yes,No,Recovered,37,1
+ARI-0162,South,UPHC-2,Area-10,2,F,24-11-2025,28-11-2025,No,Yes,No,93,No pneumonia,Yes,No,Recovered,48,4
+ARI-0163,South,PHC-A,Area-9,0,M,13-10-2025,13-10-2025,Yes,No,No,82,Severe pneumonia,No,Yes,Recovered,42,0
+ARI-0164,Central,DH-1,Area-7,0,M,15-10-2025,15-10-2025,Yes,No,No,100,No pneumonia,No,No,Recovered,42,0
+ARI-0165,Central,CHC-2,Area-5,0,F,27-02-2025,27-02-2025,Yes,Yes,No,95,No pneumonia,No,No,Recovered,9,0
+ARI-0166,West,DH-1,Area-9,6,M,17-02-2025,17-02-2025,Yes,Yes,No,96,No pneumonia,No,No,Recovered,8,0
+ARI-0167,East,PHC-B,Area-2,3,M,09-10-2025,11-10-2025,Yes,No,No,94,No pneumonia,No,No,Recovered,41,2
+ARI-0168,North,PHC-C,Area-6,5,M,26-09-2025,27-09-2025,Yes,Yes,No,94,Pneumonia,Yes,No,Recovered,39,1
+ARI-0169,South,CHC-1,Area-9,0,F,24-09-2025,25-09-2025,Yes,Yes,No,100,No pneumonia,No,No,Admitted,39,1
+ARI-0170,North,PHC-A,Area-10,0,M,31-05-2025,02-06-2025,Yes,Yes,No,92,Pneumonia,No,No,Recovered,23,2
+ARI-0171,West,PHC-A,Area-3,5,M,07-07-2025,07-07-2025,Yes,No,No,92,Pneumonia,Yes,No,Admitted,28,0
+ARI-0172,North,PHC-C,Area-1,0,F,06-01-2025,11-01-2025,Yes,Yes,No,100,No pneumonia,No,No,Recovered,2,5
+ARI-0173,West,UPHC-1,Area-4,10,F,15-04-2025,16-04-2025,Yes,No,No,97,Pneumonia,Yes,No,Recovered,16,1
+ARI-0174,Central,UPHC-1,Area-9,0,F,09-07-2025,10-07-2025,Yes,Yes,No,100,No pneumonia,Yes,No,Recovered,28,1
+ARI-0175,South,PHC-A,Area-6,6,F,15-02-2025,15-02-2025,Yes,Yes,Yes,94,Pneumonia,No,No,Recovered,7,0
+ARI-0176,West,PHC-A,Area-1,1,M,16-02-2025,16-02-2025,Yes,Yes,Yes,94,Severe pneumonia,Yes,Yes,Recovered,7,0
+ARI-0177,Central,UPHC-1,Area-2,8,F,17-01-2025,19-01-2025,Yes,No,No,93,No pneumonia,No,No,Recovered,3,2
+ARI-0178,East,PHC-C,Area-4,85,F,17-03-2025,17-03-2025,Yes,Yes,No,96,Pneumonia,Yes,No,Recovered,12,0
+ARI-0179,East,UPHC-2,Area-4,0,M,23-12-2025,23-12-2025,Yes,Yes,No,90,No pneumonia,Yes,No,Recovered,52,0
+ARI-0180,South,PHC-C,Area-2,5,F,07-09-2025,07-09-2025,Yes,Yes,No,98,No pneumonia,No,No,Death,36,0
+ARI-0181,East,PHC-C,Area-5,0,M,07-12-2025,09-12-2025,Yes,Yes,No,97,Pneumonia,No,Yes,Recovered,50,2
+ARI-0182,Central,PHC-B,Area-5,4,M,03-04-2025,03-04-2025,Yes,Yes,No,95,No pneumonia,Yes,No,Recovered,14,0
+ARI-0183,West,PHC-C,Area-2,2,M,03-08-2025,03-08-2025,Yes,Yes,Yes,94,Pneumonia,Yes,No,Referred,31,0
+ARI-0184,South,UPHC-1,Area-3,3,M,17-11-2025,17-11-2025,Yes,Yes,No,93,No pneumonia,No,No,Admitted,47,0
+ARI-0185,East,CHC-1,Area-7,0,F,07-05-2025,08-05-2025,Yes,No,No,98,No pneumonia,No,No,Recovered,19,1
+ARI-0186,West,UPHC-1,Area-10,6,M,24-08-2025,25-08-2025,Yes,Yes,No,92,Pneumonia,Yes,No,Recovered,35,1
+ARI-0187,North,PHC-A,Area-10,0,F,06-09-2025,06-09-2025,No,Yes,No,97,No pneumonia,Yes,No,Recovered,36,0
+ARI-0188,West,CHC-2,Area-6,10,M,26-10-2025,28-10-2025,Yes,Yes,Yes,100,Pneumonia,Yes,No,Recovered,44,2
+ARI-0189,South,CHC-1,Area-1,1,M,15-12-2025,16-12-2025,Yes,Yes,No,100,No pneumonia,Yes,Yes,Recovered,51,1
+ARI-0190,South,DH-1,Area-9,0,M,09-08-2025,11-08-2025,Yes,No,Yes,91,Pneumonia,No,No,Recovered,33,2
+ARI-0191,East,CHC-1,Area-10,15,M,29-07-2025,30-07-2025,Yes,Yes,No,94,No pneumonia,No,No,Recovered,31,1
+ARI-0192,East,PHC-A,Area-3,2,F,08-11-2025,09-11-2025,No,Yes,No,97,No pneumonia,No,No,Recovered,45,1
+ARI-0193,Central,UPHC-1,Area-5,22,F,03-09-2025,04-09-2025,Yes,No,No,95,No pneumonia,No,No,Admitted,36,1
+ARI-0194,South,PHC-B,Area-1,10,M,10-05-2025,12-05-2025,Yes,Yes,No,91,No pneumonia,No,No,Admitted,20,2
+ARI-0195,South,DH-1,Area-9,1,F,15-08-2025,15-08-2025,Yes,No,No,89,Severe pneumonia,Yes,No,Recovered,33,0
+ARI-0196,South,CHC-1,Area-8,2,F,17-07-2025,17-07-2025,Yes,No,No,95,No pneumonia,Yes,No,Recovered,29,0
+ARI-0197,Central,UPHC-2,Area-1,3,F,24-03-2025,24-03-2025,Yes,Yes,No,100,No pneumonia,Yes,No,Recovered,13,0
+ARI-0198,Central,UPHC-1,Area-8,14,M,05-07-2025,05-07-2025,Yes,Yes,Yes,95,Pneumonia,Yes,No,Recovered,27,0
+ARI-0199,East,CHC-1,Area-5,4,M,12-08-2025,13-08-2025,Yes,Yes,No,99,No pneumonia,No,No,Recovered,33,1
+ARI-0200,West,CHC-2,Area-6,3,F,21-11-2025,22-11-2025,Yes,Yes,No,91,No pneumonia,No,Yes,Recovered,47,1
+ARI-0201,Central,PHC-B,Area-3,2,F,28-07-2025,30-07-2025,Yes,Yes,No,92,No pneumonia,No,No,Recovered,31,2
+ARI-0202,Central,PHC-A,Area-9,2,M,01-03-2025,03-03-2025,Yes,Yes,No,98,No pneumonia,No,No,Recovered,10,2
+ARI-0203,West,UPHC-2,Area-5,11,F,21-12-2025,21-12-2025,Yes,Yes,No,99,Pneumonia,Yes,No,Recovered,51,0
+ARI-0204,East,DH-1,Area-9,2,M,27-07-2025,28-07-2025,Yes,Yes,No,92,Pneumonia,Yes,No,Recovered,31,1
+ARI-0205,Central,UPHC-2,Area-2,1,F,14-04-2025,14-04-2025,Yes,Yes,No,96,Pneumonia,Yes,No,Recovered,16,0
+ARI-0206,South,PHC-C,Area-6,1,M,28-09-2025,28-09-2025,Yes,No,No,91,Pneumonia,Yes,No,Recovered,39,0
+ARI-0207,South,PHC-C,Area-4,1,F,19-05-2025,20-05-2025,Yes,No,No,95,No pneumonia,No,No,Recovered,21,1
+ARI-0208,West,PHC-C,Area-10,0,M,13-05-2025,13-05-2025,Yes,Yes,No,98,No pneumonia,No,No,Referred,20,0
+ARI-0209,North,UPHC-1,Area-6,1,M,29-10-2025,02-11-2025,Yes,No,Yes,94,Pneumonia,Yes,No,Recovered,44,4
+ARI-0210,East,CHC-2,Area-8,14,F,08-11-2025,09-11-2025,Yes,Yes,Yes,88,Severe pneumonia,Yes,Yes,Recovered,45,1
+ARI-0211,Central,UPHC-2,Area-1,2,M,08-07-2025,08-07-2025,Yes,No,No,92,Pneumonia,Yes,No,Recovered,28,0
+ARI-0212,North,DH-1,Area-7,5,F,14-05-2025,17-05-2025,Yes,Yes,No,93,No pneumonia,No,No,Recovered,20,3
+ARI-0213,Central,CHC-1,Area-2,0,F,06-11-2025,06-11-2025,Yes,No,Yes,100,Pneumonia,Yes,No,Recovered,45,0
+ARI-0214,East,UPHC-1,Area-4,5,M,04-03-2025,05-03-2025,Yes,Yes,No,96,Pneumonia,Yes,No,Recovered,10,1
+ARI-0215,Central,CHC-2,Area-3,2,M,26-09-2025,26-09-2025,Yes,Yes,No,92,Pneumonia,Yes,No,Recovered,39,0
+ARI-0216,West,DH-1,Area-1,1,F,29-07-2025,01-08-2025,Yes,No,No,94,Pneumonia,Yes,No,Recovered,31,3
+ARI-0217,North,PHC-C,Area-6,3,F,03-11-2025,03-11-2025,No,Yes,No,90,No pneumonia,No,No,Admitted,45,0
+ARI-0218,West,PHC-B,Area-3,1,F,31-05-2025,01-06-2025,Yes,Yes,No,92,No pneumonia,No,No,Referred,22,1
+ARI-0219,North,CHC-1,Area-6,0,M,26-10-2025,28-10-2025,Yes,No,No,100,No pneumonia,No,No,Recovered,44,2
+ARI-0220,South,CHC-2,Area-8,7,F,06-01-2025,07-01-2025,Yes,No,No,95,No pneumonia,Yes,No,Recovered,2,1

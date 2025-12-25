@@ -1,0 +1,201 @@
+State,Sex,Age,Hb_g_dl,BMI,Education,Wealth_Quintile
+UP,Female,37,7.6,25.1,Primary,Middle
+MH,Female,16,7.6,21.7,None,Poorest
+Bihar,Female,41,12.3,31.8,Primary,Middle
+MH,Male,16,13.2,25.7,Secondary,Richest
+MH,Male,40,11.8,19.8,Secondary,Richer
+Tamil Nadu,Female,31,15.2,17.6,Primary,Middle
+Bihar,Female,47,9.9,18.4,Primary,Poor
+Bihar,Male,23,9.1,19.9,Primary,Richest
+Bihar,Male,43,14.3,18.6,Higher,Richest
+MH,Female,40,8.5,19.0,None,Middle
+UP,Male,39,15.2,20.6,Primary,Middle
+Bihar,Female,38,6.6,18.8,Primary,Richer
+MH,Female,27,15.2,30.3,Primary,Poorest
+Tamil Nadu,Male,21,6.9,17.3,Secondary,Middle
+UP,Male,34,14.5,24.4,Secondary,Middle
+Tamil Nadu,Female,15,11.2,22.6,Higher,Poor
+UP,Female,22,15.4,31.7,None,Richest
+MH,Male,30,7.2,17.8,Higher,Poorest
+Karnataka,Female,28,11.5,22.4,None,Poor
+UP,Male,26,15.2,31.5,Secondary,Richer
+Tamil Nadu,Female,37,11.2,29.8,Secondary,Richer
+MH,Male,29,12.2,29.1,Secondary,Middle
+UP,Male,42,12.8,20.1,Higher,Middle
+Karnataka,Male,48,10.6,18.7,Primary,Richer
+Karnataka,Female,16,12.1,26.7,Primary,Middle
+Bihar,Female,46,11.8,30.9,Secondary,Poorest
+Bihar,Male,37,14.6,24.9,Primary,Middle
+Tamil Nadu,Female,36,6.9,25.1,Primary,Richest
+UP,Male,39,9.0,20.5,Higher,Middle
+UP,Male,36,15.1,28.3,None,Poor
+Bihar,Female,36,14.5,19.0,Secondary,Poorest
+UP,Female,20,10.6,21.2,Secondary,Poor
+UP,Male,29,12.1,22.8,Higher,Poor
+Karnataka,Female,47,9.0,24.1,Higher,Richest
+Bihar,Female,22,8.2,19.9,Primary,Poorest
+MH,Male,19,10.7,17.8,Secondary,Poorest
+Bihar,Male,18,9.7,25.8,None,Poorest
+MH,Female,20,11.8,20.6,Higher,Poorest
+Karnataka,Male,46,7.2,25.3,None,Poorest
+Tamil Nadu,Male,44,15.3,18.5,None,Richest
+UP,Female,30,15.4,23.7,Secondary,Middle
+Karnataka,Male,27,12.8,24.5,Secondary,Poor
+UP,Male,44,11.3,16.8,Higher,Poorest
+Tamil Nadu,Female,33,9.3,21.4,Secondary,Middle
+Tamil Nadu,Female,31,13.8,18.2,Secondary,Middle
+Karnataka,Male,33,12.7,17.0,Secondary,Poor
+Tamil Nadu,Male,42,8.0,31.8,None,Richest
+MH,Female,40,14.7,21.2,Higher,Richer
+Tamil Nadu,Female,40,13.9,29.0,Primary,Richer
+UP,Female,37,15.0,20.1,None,Middle
+UP,Female,23,13.0,26.9,Secondary,Poor
+UP,Male,26,12.0,28.2,None,Richer
+UP,Female,15,10.3,25.5,Secondary,Middle
+MH,Female,15,14.9,23.5,Secondary,Richest
+Bihar,Male,48,14.3,22.6,None,Richer
+Karnataka,Female,46,6.9,21.6,Higher,Middle
+UP,Male,39,6.7,30.9,Secondary,Middle
+Tamil Nadu,Female,15,9.9,29.3,Higher,Poorest
+UP,Female,30,13.8,31.4,Primary,Richest
+Tamil Nadu,Female,19,15.4,18.0,Secondary,Poorest
+Tamil Nadu,Male,36,7.9,27.7,Higher,Poor
+UP,Male,43,11.8,31.0,Higher,Poorest
+MH,Female,17,9.9,18.9,Primary,Poorest
+Tamil Nadu,Male,26,15.2,17.1,Higher,Richer
+Tamil Nadu,Male,40,14.1,27.9,Higher,Middle
+UP,Male,30,14.0,25.2,Primary,Richest
+Tamil Nadu,Male,36,10.7,29.5,Secondary,Poorest
+Tamil Nadu,Male,43,10.2,18.2,Higher,Richest
+UP,Male,28,9.0,28.7,Higher,Poorest
+UP,Female,42,7.0,19.2,Higher,Poor
+Karnataka,Female,19,14.3,18.6,None,Poorest
+MH,Male,44,13.8,18.6,Primary,Richer
+MH,Female,19,15.5,29.0,None,Middle
+Tamil Nadu,Female,26,15.5,26.6,Primary,Poor
+MH,Female,30,11.5,24.4,Secondary,Poorest
+Tamil Nadu,Female,40,13.4,21.7,Secondary,Richest
+Karnataka,Male,40,15.0,30.0,Higher,Poor
+UP,Female,35,14.1,22.3,Primary,Poor
+UP,Female,47,8.7,29.1,Secondary,Poorest
+UP,Male,44,10.6,23.0,Primary,Poor
+MH,Male,37,7.7,22.0,Secondary,Richest
+Karnataka,Female,24,15.1,23.4,None,Poor
+MH,Female,19,12.0,20.8,Secondary,Richest
+MH,Female,48,8.6,28.0,None,Poorest
+Karnataka,Female,45,12.5,24.0,Secondary,Middle
+Karnataka,Female,24,12.1,19.7,Higher,Poor
+Karnataka,Female,33,9.7,30.4,None,Middle
+Karnataka,Male,46,7.5,22.1,Secondary,Richest
+UP,Female,15,12.5,24.7,Higher,Poor
+Bihar,Female,19,11.2,30.5,None,Richer
+Bihar,Male,18,13.5,26.0,Higher,Middle
+Karnataka,Male,30,11.2,17.9,Primary,Poor
+Bihar,Male,38,14.2,31.0,Primary,Middle
+Bihar,Male,30,11.5,26.0,None,Poor
+Karnataka,Female,16,11.5,21.4,Secondary,Poorest
+Bihar,Female,42,14.4,18.2,None,Middle
+MH,Female,46,10.1,28.7,Higher,Richer
+Tamil Nadu,Female,41,7.7,25.9,Secondary,Richer
+Tamil Nadu,Female,34,6.8,24.5,Primary,Richest
+Karnataka,Female,38,13.3,30.3,Secondary,Poor
+UP,Male,26,12.1,28.6,Primary,Middle
+Karnataka,Female,47,12.8,18.4,Secondary,Richest
+UP,Male,47,8.4,21.0,Secondary,Middle
+Tamil Nadu,Male,26,7.7,20.0,Secondary,Poor
+Karnataka,Female,17,6.6,27.9,Higher,Richer
+MH,Male,15,9.7,16.5,Higher,Poorest
+Bihar,Female,47,11.8,25.1,None,Richer
+UP,Male,24,10.0,28.2,None,Richest
+Bihar,Female,43,10.4,30.0,Primary,Poorest
+Bihar,Male,27,14.6,21.5,Higher,Richest
+Karnataka,Female,26,9.6,29.1,Primary,Poor
+Bihar,Female,45,11.1,17.8,None,Poorest
+MH,Female,16,13.6,29.5,Primary,Richest
+Bihar,Female,37,10.1,18.0,None,Poor
+Karnataka,Female,31,12.1,22.4,Higher,Richer
+MH,Male,40,14.3,28.8,Secondary,Poor
+Tamil Nadu,Male,22,15.0,18.4,Higher,Middle
+Bihar,Male,43,7.8,19.7,Primary,Poor
+Karnataka,Female,40,14.8,27.6,Primary,Poor
+Tamil Nadu,Male,24,10.9,27.5,Higher,Middle
+Tamil Nadu,Female,40,8.8,26.3,Higher,Richest
+UP,Female,48,10.6,27.1,None,Richest
+MH,Male,21,15.3,24.7,Primary,Poor
+Bihar,Male,18,10.9,20.0,Primary,Middle
+Karnataka,Female,25,9.5,21.5,Higher,Middle
+UP,Male,43,12.2,18.9,Secondary,Richer
+MH,Female,39,8.7,30.5,Primary,Richest
+UP,Female,35,7.2,25.3,Secondary,Poorest
+MH,Female,24,7.7,22.4,Higher,Richest
+MH,Female,23,7.7,23.4,Higher,Richest
+Bihar,Female,38,7.9,31.2,None,Richer
+MH,Male,32,7.7,18.5,Primary,Poorest
+UP,Male,46,12.3,25.4,Secondary,Richer
+MH,Female,38,8.1,24.1,None,Poorest
+Bihar,Female,37,9.6,25.8,Primary,Poor
+Bihar,Male,46,14.6,16.3,None,Poorest
+UP,Male,26,10.8,30.0,Higher,Richer
+Tamil Nadu,Female,27,12.5,30.9,Primary,Richest
+Tamil Nadu,Male,37,8.1,25.0,None,Poorest
+MH,Female,39,8.2,27.1,None,Poorest
+Karnataka,Male,44,6.9,30.8,Secondary,Middle
+MH,Female,31,8.0,27.3,None,Richest
+UP,Male,34,9.0,18.4,Primary,Poor
+UP,Female,39,8.1,25.2,Primary,Richer
+UP,Male,36,7.3,25.7,Secondary,Poor
+UP,Male,27,7.6,22.8,Primary,Richest
+UP,Female,33,10.6,27.8,Higher,Poorest
+Bihar,Male,26,8.4,30.9,Primary,Poorest
+Tamil Nadu,Female,33,9.8,30.8,Primary,Richest
+UP,Male,26,11.0,23.2,None,Poorest
+Karnataka,Female,23,12.7,17.8,None,Poorest
+Karnataka,Male,21,6.9,31.8,Primary,Poorest
+Karnataka,Female,42,13.7,29.4,Secondary,Richer
+Karnataka,Male,28,12.2,18.0,None,Richer
+Bihar,Female,45,7.2,30.7,Secondary,Middle
+Karnataka,Male,33,14.4,29.9,Primary,Poor
+UP,Female,30,14.8,24.3,Primary,Richest
+MH,Female,19,7.0,25.5,Higher,Richest
+Karnataka,Female,26,9.0,22.4,None,Richest
+Bihar,Male,39,13.8,16.9,Primary,Middle
+Bihar,Female,35,13.2,21.4,Higher,Richer
+Karnataka,Male,37,8.2,28.8,None,Middle
+MH,Female,30,8.4,16.1,Primary,Richest
+Karnataka,Male,28,9.8,21.3,Primary,Poor
+Bihar,Female,45,10.9,22.4,None,Poorest
+Tamil Nadu,Male,19,12.1,24.6,None,Richer
+UP,Male,37,9.8,30.7,None,Richer
+Bihar,Female,43,10.7,21.5,Primary,Middle
+Karnataka,Male,25,13.2,21.6,Primary,Richer
+UP,Male,32,6.8,27.8,Higher,Richest
+Karnataka,Female,26,8.8,23.2,Secondary,Richest
+Karnataka,Male,23,12.9,19.6,None,Middle
+Tamil Nadu,Male,24,14.6,23.2,Primary,Richest
+UP,Male,31,11.1,18.3,Primary,Poor
+UP,Female,21,11.3,18.8,None,Middle
+Tamil Nadu,Male,27,7.5,24.0,Secondary,Poor
+Bihar,Female,23,10.5,22.7,None,Poorest
+Karnataka,Male,41,11.3,30.6,Secondary,Poor
+MH,Male,16,8.7,21.8,Primary,Poorest
+Karnataka,Male,19,8.9,25.3,Secondary,Poorest
+Karnataka,Female,43,9.9,26.1,Higher,Poor
+Bihar,Male,33,6.7,16.2,Primary,Middle
+Karnataka,Male,22,9.4,26.6,Higher,Richest
+Tamil Nadu,Female,15,8.4,18.8,None,Richest
+Tamil Nadu,Male,36,9.4,31.4,None,Poorest
+UP,Female,31,7.6,18.4,None,Poorest
+MH,Female,21,14.5,22.6,Secondary,Middle
+Karnataka,Male,39,11.8,17.4,Primary,Richer
+Karnataka,Female,18,12.6,31.9,None,Poor
+Bihar,Male,20,13.6,24.0,None,Poorest
+Tamil Nadu,Female,45,11.0,25.5,Primary,Richest
+MH,Female,33,7.3,17.1,None,Middle
+UP,Male,41,11.3,28.0,Higher,Poor
+Tamil Nadu,Female,24,11.8,19.4,Primary,Middle
+UP,Female,40,13.2,30.4,Primary,Poor
+Bihar,Female,33,10.4,19.3,Primary,Poor
+Bihar,Female,17,7.6,19.1,Higher,Poorest
+Karnataka,Female,27,9.1,16.6,Primary,Middle
+MH,Male,42,9.8,23.6,Higher,Middle
+UP,Female,34,12.3,25.0,Primary,Richest

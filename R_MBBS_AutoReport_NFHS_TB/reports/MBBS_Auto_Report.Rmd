@@ -1,0 +1,76 @@
+
+---
+title: "MBBS Biostatistics & Epidemiology Auto-Report"
+author: "Department of Community Medicine"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=TRUE, message=FALSE, warning=FALSE)
+library(tidyverse)
+```
+
+## Load Data
+```{r}
+patients <- read.csv("data/patient_data.csv")
+head(patients)
+```
+
+## Derived Variables
+```{r}
+patients <- patients %>%
+  mutate(
+    BMI = Weight_kg/(Height_m^2),
+    BMI_Category = cut(BMI, c(-Inf,18.5,25,30,Inf),
+                       labels=c("Underweight","Normal","Overweight","Obese")),
+    Anemia_Status = case_when(
+      Hb_g_dl < 7 ~ "Severe",
+      Hb_g_dl < 10 ~ "Moderate",
+      Hb_g_dl < 12 ~ "Mild",
+      TRUE ~ "Normal"
+    ),
+    HTN_Status = ifelse(SBP>=140 | DBP>=90, "High BP", "Normal BP"),
+    Anemia_Bin = ifelse(Hb_g_dl < 12, 1, 0),
+    HTN_Bin = ifelse(HTN_Status=="High BP", 1, 0)
+  )
+```
+
+## Descriptive Statistics
+```{r}
+patients %>% summarise(
+  Mean_Age = mean(Age),
+  SD_Age = sd(Age),
+  Mean_Hb = mean(Hb_g_dl),
+  SD_Hb = sd(Hb_g_dl)
+)
+```
+
+## Prevalence
+```{r}
+c(
+  Anemia_Prevalence = mean(patients$Anemia_Bin)*100,
+  HTN_Prevalence = mean(patients$HTN_Bin)*100
+)
+```
+
+## Association (RR, OR)
+```{r}
+tab <- table(patients$HTN_Bin, patients$Anemia_Bin)
+a <- tab[2,2]; b <- tab[2,1]; c <- tab[1,2]; d <- tab[1,1]
+c(RR=(a/(a+b))/(c/(c+d)), OR=(a*d)/(b*c))
+```
+
+## Hypothesis Testing
+```{r}
+chisq.test(table(patients$Sex, patients$Anemia_Status))
+t.test(Hb_g_dl ~ Sex, data=patients)
+```
+
+## Plots
+```{r}
+ggplot(patients, aes(Sex, fill=Anemia_Status)) + geom_bar()
+```
